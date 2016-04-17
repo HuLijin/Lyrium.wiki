@@ -1,1 +1,1 @@
-Le contenu de ce wiki est la propriété de Maelstorm, créateur initial du projet.
+Le contenu de ce wiki est la propriété de @Minizquest, créateur initial du projet.
