@@ -1,0 +1,31 @@
+# Armes
+
+Voici une liste des types d'armes, toutes les armes peuvent être placées dans ces catégories
+(DDF : Degré De Fabrication)
+
+|Nom|Dégâts|Mode (IR/IIR)|Solidité|Requis|DDF|
+|---|:---:|---|:---:|:---:|:---:|
+|Arme de poing|1D4|tranchant / contondant|5|4 FOR|7|
+|Epée courte|1D6|tranchant / perforant|10|4 FOR|10|
+|Epée à deux mains|1D8|tranchant / perforant|15|5 FOR|15|
+|Massue à une main|1D6|contondant / tranchant|12|5 FOR|10|
+|Massue à deux mains|1D8|contondant / tranchant|17|6 FOR|15|
+|Arme à distance|1D6|perforant|7|5 AGI|13|
+|Arme à allonge|1D8|perforant / tranchant|7|5 AGI - 5 FOR|15|
+|Arme colossale|1D10|contondant / tranchant|20|7 FOR|17|
+
+**Arme de poing** : Tesson de bouteille, Couteau de chasse, dague coup de poing
+
+**Epée courte** : Cimeterre, Fleuret, Tanto, Grande dague
+
+**Epée à deux mains** : Épée bâtarde, Espadon, Claymore, Katana
+
+**Massue à une main** : Marteau, Hache, Bec de corbin
+
+**Massue à deux mains** : Marteau de guerre, Grand bec de corbin, Hache de guerre
+
+**Arme à distance** : Arc, Arbalète, Fronde, Mousquet
+
+**Arme à allonge** : Fouet, Lance, Hallebarde
+
+**Arme colossale** : Massue géante, Épée Monstrueuse, Lance colossale
