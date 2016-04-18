@@ -16,13 +16,11 @@ C’est en déjouant une partie des terribles plans de Xénon qu’ Eole devint 
 
 La fin de cette saga marque la fin de l'âge sombre et commence le **règne des rois** justes avec la **fondation de Val**, une cité-état où logeraient les rois des hommes. Le premier roi fut le compagnon de voyage d’Eole, un des rares humains à avoir jamais posé les yeux sur le grand livre du savoir. Il établit les règles du royaumes avec les conseils de tous les membres des différentes tribus qui peuplaient alors la terre des hommes. Il fut convenu que les terres seraient séparées en **trois comtés** : à l’Ouest **Herganon**, au centre **Célès**, à l’Est **Astos**, du nom des trois grandes villes bâties par les hommes.
 
-### Fin du premier règne des grands rois
-
 Le règne des rois justes se termine en catastrophe, après une longue succession de rois éclairés. **Aldaric le fou**, victime d’une **malédiction**, perdit la raison et n'eut pas de descendance pour succéder au trône. Les trois contés choisirent alors un belliciste comme roi, **Harion le sanguinaire**. Celui-ci entama une **chasse aux monstres** cruelle et sanglante pour exterminer tous les monstres de la terre des hommes. Alors que les hommes s'étaient toujours plus ou moins bien entendus avec les gobelins, peuple plus primitif, plus fragile mais pas moins combatifs, une **guerre** éclata. La **défaite des gobelins** fut totale malgré de grande batailles, le plus gros de la population fut déporté vers l’ouest au delà des **montagnes sombres**, le reste de la population gobeline fut soit massacrée soit obligée de se cacher dans d’obscure grottes. 
 
 Le dernier descendant de Harion, **Galdur le terrible** se rendit même par delà les montagnes sombres pour exterminer tous les gobelins. Il se lança dans une **croisade meurtrière** qui ne lui rapporta que la mort, de manière violente. Ceci mis fin a de longues années de guerres. 
 
-## Avènement et règne du Roi-Sorcier
+### Avènement et règne du Roi-Sorcier
 
 Mais comme si cela ne suffisait pas, les comtés n'arrivèrent pas à se mettre d’accord sur le nouveau roi a élire, chacun des partis préférant son candidat. Une **guerre fratricide** éclata. Une **course** folle **aux armes** était lancée, de plus en plus meurtrières et de plus en plus vicieuses. On inventa des sortilèges tuant en masse et les armes de sièges les plus vicieuses. L’homme rivalisa d’astuce pour s'entre-tuer et emmena son environnement dans son sillage. 
 
