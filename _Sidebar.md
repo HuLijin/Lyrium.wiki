@@ -7,7 +7,7 @@
 ## Navigation rapide
 
 * [Personnage](personnage)
-    * [Statistiques](statistiques)
+    * [Caractéristiques](caracteristiques)
     * [Compétences](competences)
     * [Création de personnage](personnage_creation)
 * [Artisanat](artisanat)
