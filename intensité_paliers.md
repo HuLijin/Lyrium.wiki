@@ -1,0 +1,197 @@
+7.3.1 Palier de dégâts
+
+1 It => 1D4 dégâts
+2 It => 1D6 dégats
+3 It => 1D8 dégâts
+4 It => 1D10 dégâts
+5 It => 1D12 dégâts
+
+6 It => 1D12 + 1D4 dégâts
+7 It => 1D12 + 1D6 dégâts
+8 It => 1D12 + 1D8 dégâts
+9 It => 1D12 + 1D10 dégâts
+etc
+Remarque : Cela fonctionne également de la même manière pour un sort qui annulerait les dégâts ou pour un sort qui redonnerais des points de vie.
+7.3.2 Palier de matière
+On doit dépenser une intensité pour manipuler l’équivalent de 20 litres de matière. La matière peut être classée en fonction de sa densité. On peut donc en déduire l’équivalent en poids de matière qu’on peut manipuler pour chaque point d’intensité alloué au sort.
+Le tableau suivant donne les correspondances pour les matériaux les plus courants.
+
+Eau, bois et chair
+1 It ⇔ 20 kg
+(densité de réf : 1)
+Pierre et os
+1 It ⇔ 10 kg
+(densité de réf : 2)
+Titane et autres métaux légers
+1 It ⇔ 5 kg
+(densité de réf : 4)
+Fer et métaux courants
+1 It ⇔ 2,5 kg
+(densité de réf : 8)
+Or et métaux lourds
+1 It ⇔ 1 kg
+(densité de réf : 20)
+
+7.3.3 Palier d’états spéciaux
+Il existe 5 catégories d’états spéciaux que les sorts peuvent infliger à leur cible. Plus le malus est handicapant, plus le sort nécessite d’intensités. De même, plus la durée du malus est importante, plus le sort nécessite d’intensités.
+Les 5 états spéciaux sont bénin, léger, sérieux, grave et fatal.
+
+Bénin ⇔ 1 It, s’estompe en 1 tour.
+Effet : applique un malus de -1 à une action spécifique basée sur une caractéristique précise.  Ce genre d’état empêche de se concentrer ou détourne l’attention. 
+Ex : poussière dans l’oeil, éternuement, absence.
+
+Léger ⇔ 2 It, s’estompe en 1D3 tours.
+Effet : applique un malus de -1 à une action spécifique basée sur une caractéristique précise. De plus, un test de constitution ou de volonté est requis, si la cible échoue, elle passe son tour. 
+Ex : assoupissement, fou rire, éblouissement.
+
+Sérieux ⇔ 4 It, s’estompe en 1D10 tours.
+Effet : applique un malus de -1 à toutes ses actions. De plus, un test de constitution ou de volonté est requis, si la cible échoue, elle passe son tour.
+Ex : paralysie, frayeur, pris dans la glace, possession faible.
+
+Grave ⇔ 8 It, dure tant que la cible ne reçoit pas de soins.
+Soigner une altération d’état coûte le même nombre d’intensités.
+Effet : applique un malus de -3 à toutes ses actions. De plus, un test de constitution ou de volonté est requis, si la cible échoue, elle passe son tour.
+Ex : pétrification partielle, possession lourde, perte d’un membre
+Note : cette altération d’état peut entrainer des conséquences irréversibles.
+
+Fatal ⇔ 12 It, dure tant que la cible ne reçoit pas de soins.
+Soigner une altération d’état coûte le même nombre d’intensités.
+Effet : applique un malus de -6 à toutes ses actions. De plus, un test de constitution ou de volonté est requis, si la cible échoue, elle meurt.
+Ex : pétrification totale, mort instantanée
+Note : cette altération d’état peut entrainer des conséquences irréversibles.
+
+Cas particuliers
+
+L’altération d’état sérieux peut être remplacée par un des six effets mineurs des modes tranchant, perforant, contondant, gel, chaleur et énergie. De même, l’altération d’état grave peut être remplacée par un des six effets majeurs des modes tranchant, perforant, contondant, gel, chaleur et énergie.
+Si le joueur choisit de procéder ansi pour son sort, il ne tient pas compte de l’effet décrit ici. Il le remplace par l’effet du mode choisi.
+
+L’altération ‘état sérieux et l’altération d’état grave peuvent également être remplacées par un effet de possession (rédaction en cours)
+7.3.4 Paliers de bonus
+Les bonus acquis par les sorts doivent être maintenus à chaque tour, contrairement aux malus dont la gravité détermine la durée. 
+
+Il existe cinq paliers de bonus : léger, moyen, super, ultra et ultime. Chaque palier offre deux à trois bonus. Lors de la création d’un sort, il est possible de sélectionner au choix :
+ un seul bonus d’un palier, 
+plusieurs fois le même bonus d’un palier (s’appliquant à des compétences/statistiques différentes), 
+plusieurs bonus d’un même palier
+des bonus de paliers différents
+La seule règle est de cumuler le coût en intensités de tous les bonus sélectionnés.
+
+Les augmentations doivent être maintenues contrairement aux états spéciaux dont la gravité détermine la durée. 
+
+Palier
+coût
+bonus compétence
+bonus stat.  de combat
+pouvoir de monstre
+modification corporelle
+léger
+2 It
++5 / comp
+-
+-
+modification d’apparence sans changer de forme
+moyen
+4 It
++10 / comp
++5 / stat
+-
+modification d’apparence en changeant de forme
+super
+6 It
++20 / comp
++10 / stat
+pouvoir n.1
+-
+ultra
+8 It
++40 / comp
++20 / stat
+pouvoir n.2
+taille +1
+ultime
+12 It
++60 / comp
++40 / stat
+pouvoir n.3
+taille +3
+
+7.3.5 Palier de distance
+Le sort nécessite une intensité par palier de 3 mètres parcourus.
+Ce palier s’applique également pour les sorts à zone d’effet. La zone d’effet s’étend par paliers de 1,5 mètres.
+Ex : 1 It ⇔ 3m ou 1 It ⇔ 1,5m de diamètre. Un sort de boule de feu de 5 mètres de diamètre qu’on souhaiterait lancer à plus de 10 mètres nécessitera donc 8 intensités (4 pour une distance comprise entre 9 et 12 mètres et 4 pour un diamètre compris entre 4,5 et 6 mètres).
+
+7.3.6 Palier de chaleur
+
+Une intensité de chaleur correspond a une intensité de dégât équivalent (se référer au tableau des paliers de dégâts). Par conséquent, lorsque le joueur crée un sort de chaleur qui inflige des dégâts et qui dégage de la chaleur, il ne dépense qu’une seule fois les intensités, soit en fonction de la quantité minimale de dégâts qu’il veut infliger, soit en fonction de la température minimale qu’il souhaite atteindre.
+
+Brûler
+1 It ⇔ 100°C (température d’ébullition de l’eau) 
+2 It ⇔ 300°C (température à laquelle l’huile ou le papier s’enflamme) 
+4 It ⇔ 800°C (température minimale pour travailler les métaux)
+6 It ⇔ 1600°C (température minimale pour fondre les métaux) 
+8 It ⇔ 2800°C (température minimale pour fondre les matériaux magiques) 
+
+Geler
+1 It ⇔ 0°C (température de solidification de l’eau)
+2 It ⇔ -10°C (température de solidification de l’huile)
+4 It ⇔ -50°C (température à laquelle le métal deviens cassant)
+8 It ⇔ -150°C (tous les matériaux sont cassants comme le verre sauf certains matériaux magiques)
+…
+14 It ⇔ zéro absolu, il n’est donc pas possible de faire plus de dégâts que 14 It de froid.
+7.3.7 Palier de durée
+
+Il faut dépenser des intensités pour maintenir l’effet d’un sort sur plusieurs tours. 
+Pour une zone, les effets du sort seront actifs tant que le sort est maintenu, cependant les personnages présents dans la zone après le lancement du sort n’effectueront qu’un seul jet de défense par tour (en début de tour). Si un personnage veut pénétrer dans la zone, il devra effectuer un jet de défense.
+
+1 It ⇔ 1 D4 tours
+2 It ⇔ 1 D6 tours 
+4 It ⇔ 2 D4 tours
+6 It ⇔ 10 minutes 
+8 It ⇔ une heure
+
+12 It ⇔ une journée
+
+7.3.8 Palier de variation de taille
+
+Une augmentation/diminution de taille se répercute aussi sur le poids et les caractéristiques physiques de la cible (multiplication de la taille, du poids et des caractéristiques par le modificateur de palier, toujours arrondi à l’inférieur).
+
+1 It ⇔ augmentation / diminution de 10 %
+4 It ⇔ augmentation / diminution de 25 %
+6 It ⇔ augmentation / diminution de 50 %
+8 It ⇔ augmentation / diminution de 100%
+12 It ⇔ augmentation / diminution de 250 %
+7.3.9 Palier de cible supplémentaire
+
+Chaque cible supplémentaire coûte 4 It supplémentaires.
+
+Si le sort est un projectile, et uniquement dans ce cas, le sort peut cibler la même cible (cela peut être plus rentable qu’augmenter le palier de dégâts).
+
+Cet effet ne s’applique pas aux sorts de zone. Il est impossible de superposer deux zones d’effet du même sort.
+7.3.10 Palier de camouflage
+
+Pour lancer un sort, en général une attaque mentale, sans se faire repérer, il est possible d’ajouter des intensités de camouflage pour rendre le sort moins facile à détecter par un mage avisé. Chaque intensité dépensée augmente de 1 le DD de détection du sort. 
+7.3.11 Exemple
+
+Je fais face à la situation suivante : trois ennemis à une quinzaine de mètres approchent à vive allure. Je souhaite lancer un sort de projectiles enflammés avec les caractéristiques suivantes pour les affaiblir :
+mode : chaleur
+médium : projectile
+portée : 12 à 15 mètres
+dégâts : 1D10
+effet spécial : sérieux
+cibles : 3
+
+Note 1 : ce sort dépend du mode chaleur. Par conséquent, je peux choisir d’appliquer non pas l’effet décrit pour l’état spécial sérieux, mais l’effet du critique mineur équivalent du mode chaleur.
+Note 2 : le palier de dégâts correspond à une température de 800°C, suffisante pour enflammer la végétation dans les environs immédiats des trois ennemis.
+
+Le coût en intensités d’un tel sort est de 4 It (portée) + 4 It (dégâts) + 4 It (effet spécial) + 8 It (deux cibles supplémentaires), soit un coût total de 20 intensités.
+Cela donne un DDS de 10 (base) + 20 (intensités) + 0 (modificateur de médium) = 30 et un coût en PM de 20 (intensités) + 2 (base) = 22.
+
+Après réflexion, je me dis que ce sort est un peu trop gourmand en intensités, j’attends donc que les ennemis se rapprochent encore un peu pour diminuer la portée du sort. Je revois également les dégâts à la baisse, mon but étant surtout de leur infliger un état spécial. Ces deux modifications permettent de baisser le DDS.
+
+Je déclare donc que je vais passer mon tour (pour laisser les ennemis avancer) et au tour suivant je déclare que je vais lancer ce sort pour un DDS de 25 et 17 PM :
+mode : chaleur
+médium : projectile
+portée : 3 mètres
+dégâts : 1D6 (équivalent en chaleur : 300°C)
+effet spécial : brûlure légère (perte de dés de mae) avec 1D6 dégâts sur le temps pendant 1D10 tours
+cibles : 3
