@@ -1,16 +1,34 @@
-# Navigation rapide
+# Lyrium - JdR papier
 
-* [Démarrage rapide](demarrage_rapide)
+* [Présentation]()
+    * [Matériel utilisé](materiel)
+    * [D10 et tests](gameplay_tests)
+
+## Navigation rapide
+
 * [Personnage](personnage)
-* [Création de personnage](personnage_creation)
-* [Armes](armes)
-* [Armures](armures)
+    * [Statistiques](statistiques)
+    * [Compétences](competences)
+    * [Création de personnage](personnage_creation)
 * [Artisanat](artisanat)
+    * [Armes](armes)
+    * [Armures](armures)
+    * [Objets communs](objets)
+    * [Création d'objets](objets_creation)
+    * [Usure des objets](usure)
 * [Magie](magie)
-* [Création de sorts](sorts)
+    * [Domaines de magie](magie_domaines)
+    * [Écoles de magie](magie_types)
+    * [Média](magie_media)
+    * [Création de sorts](sorts)
 * [Combats](combat)
+    * [Déroulement du combat](gameplay_combat)
+    * [Coups critiques](gameplay_critiques)
+    * [Modes des armes et des sorts](modes)
+    * [Manoeuvres](manoeuvres)
+    * [La visée](visee)
 
 ## Liens utiles
 
-* [Feuille de personnage]()
-* [Calculateur de sorts]()
+* [Feuille de personnage](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing)
+* [Calculateur de sorts](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing) (temporaire)
