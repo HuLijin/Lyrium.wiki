@@ -1,6 +1,12 @@
 # Liste des manoeuvres physiques
 
-##### Interruption (action simple)
+###### Table des matières
+* [Interruption](#interruption)
+* [Railler](#railler)
+
+---
+##### Interruption 
+(action simple)
 * Prérequis : aucun
 * Coût : 1 PF
 * Effet : interrompre une action complexe de la cible en sacrifiant un dé de Mae 
@@ -8,7 +14,8 @@
 * Bonus : 1 interruption supplémentaire par point investi
 
 ---
-##### Railler (action simple)
+##### Railler
+ (action simple)
 * Prérequis : aucun
 * Coût : 1 PF
 * Effet : attire la cible sur soi ? fait perdre un tour ?
