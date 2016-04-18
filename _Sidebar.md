@@ -30,6 +30,7 @@
 
 ## Histoire du jeu
 * [Lore](lore)
+* [livre de sorts](sorts_exemples)
 
 ## Liens utiles
 
