@@ -21,6 +21,7 @@
     * [Écoles de magie](magie_types)
     * [Média](magie_media)
     * [Création de sorts](sorts)
+    * [La convocation](convocation)
 * [Combats](combat)
     * [Déroulement du combat](gameplay_combat)
     * [Coups critiques](gameplay_critiques)
@@ -30,9 +31,8 @@
 
 ## Histoire du jeu
 * [Lore](lore)
-* Grimoires magiques
-    * [Livre des sorts](sorts_grimoire)
-    * [Manuel de convocation](convocation)
+* [Livre des sorts](sorts_grimoire)
+* [Précis d'arts martiaux](arts_martiaux_grimoire)
 
 ## Liens utiles
 
