@@ -28,6 +28,9 @@
     * [Manoeuvres](manoeuvres)
     * [La visée](visee)
 
+## Histoire du jeu
+* [Lore](lore)
+
 ## Liens utiles
 
 * [Feuille de personnage](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing)
