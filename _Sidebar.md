@@ -30,7 +30,9 @@
 
 ## Histoire du jeu
 * [Lore](lore)
-* [livre de sorts](sorts_exemples)
+* Grimoires magiques
+    * [Livre des sorts](sorts_grimoire)
+    * [Manuel de convocation](convocation)
 
 ## Liens utiles
 
