@@ -130,4 +130,4 @@ Resistance au critiques : -1 aux marges pour calculer un critique reçu (2 pts)
 Résistance physique : +1 dé pour se défendre contre le mode physique (2 pts)
 Resistance magique : +1 dé pour se défendre contre les modes d’énergie (2 pts ) 
 
-Voir aussi [Pouvoirs de monstres](monstres_pouvoir).
+Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).
