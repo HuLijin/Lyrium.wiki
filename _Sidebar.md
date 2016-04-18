@@ -1,6 +1,6 @@
 # Lyrium - JdR papier
 
-* [Présentation]()
+* [Présentation](Home)
     * [Matériel utilisé](materiel)
     * [D10 et tests](gameplay_tests)
 
