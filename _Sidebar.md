@@ -33,6 +33,7 @@
 * [Lore](lore)
 * [Livre des sorts](sorts_grimoire)
 * [Précis d'arts martiaux](arts_martiaux_grimoire)
+* [Bestiaire](monstres_grimoire)
 
 ## Liens utiles
 
