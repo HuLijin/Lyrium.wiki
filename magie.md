@@ -27,3 +27,5 @@ Les sorts d’enchantements ont un malus de -4 d’intensité pour être attach�
 6.2.4 La Magie élémentaire
 La magie élémentaire est la façon de lancer des sorts la plus évidente, elle utilise les éléments que l’on trouve dans la nature pour pouvoir être lancé. Un Mage élémentaire ne peut lancer ses sorts que s’il est en présence de son élément, par exemple pour lancer un sort du domaine de l’eau, l’air doit être a minima humide, pour lancer un sort du domaine de l’air il faut pouvoir respirer de l’air, pour lancer un sort du domaine de la terre il faut avoir les deux pieds au sol, pour lancer un sort du domaine du feu il faut être conscient.
 Un mage élémentaire ne peut utiliser le domaine de l’arcane.  
+
+Lien vers les [fumbles](fumbles)
