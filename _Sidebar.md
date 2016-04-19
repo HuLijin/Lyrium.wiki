@@ -37,5 +37,6 @@
 
 ## Liens utiles
 
+* [Cimetière des PJ](cimetiere)
 * [Feuille de personnage](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing)
 * [Calculateur de sorts](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing) (temporaire)
