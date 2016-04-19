@@ -10,8 +10,8 @@
 ---
 
 ###### Accès rapide
-* [Caractéristiques](PJ_template#caracteristiques)
-* [Compétences spéciales](PJ_template#competences-speciales)
+* [Caractéristiques](PJ_template#caractéristiques)
+* [Compétences spéciales](PJ_template#compétences-spéciales)
 * [Inventaire](PJ_template#inventaire)
 * [Remarques](PJ_template#remarques)
 
