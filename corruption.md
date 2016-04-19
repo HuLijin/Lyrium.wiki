@@ -1,0 +1,3 @@
+**Corruption** (PC) : plus le score de corruption est haut et plus le personnage est susceptible d’être possédé par un démon qui dévorera son âme et attaquera les gens autour de lui. Ne peut que monter. Une fois le maximum atteint, le personnage a des chances d’être tué par le démon.
+
+La jauge de corruption est une jauge particulière car elle ne peut que monter. Cependant, il est possible d'en faire augmenter le maximum avec des objets et de repousser le moment où le démon tuera le personnage.
