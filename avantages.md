@@ -116,7 +116,7 @@ Coût
 Modificateur
 Effet
 Thèse
-3
+2
 général
 Grâce a des recherches poussées, le personnage peut se vanter d'avoir fait progressé l'humanité dans un domaine.
 Il est expert dans un domaine choisi.
@@ -130,4 +130,9 @@ Resistance au critiques : -1 aux marges pour calculer un critique reçu (2 pts)
 Résistance physique : +1 dé pour se défendre contre le mode physique (2 pts)
 Resistance magique : +1 dé pour se défendre contre les modes d’énergie (2 pts ) 
 
+10 PV suplémentaires, 1pt d'avantage
+10 PF suplémentaires, 1pt d'avantage
+10 PM suplémentaires, 1pt d'avantage
+
 Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).
+Voir aussi [Traits raciaux](traits_raciaux).
