@@ -1,0 +1,109 @@
+
+
+## Les archétypes 
+
+Bien qu'il n'existe pas de classe à proprement parler, voici quelques exemples d'aventuriers.
+Le voleur est donné à titre d’exemple sur la Feuille de Personnage en annexe.
+
+### Mage
+Un lanceur de sort, rodé à la vie et à l'aventure.  
+Il est très courant d'en rencontrer dans les villages. Les mages sont très souvent cultivés et au service du peuple. Plus hommes de terrain que hommes de laboratoire, ils possèdent souvent un esprit vif, de très bonnes connaissances générales mais pèchent fréquemment par leur manque d’endurance et de force physique. Selon leur domaine de prédilection, ils canalisent leurs sort par le biais d’une arme ou de bijoux.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Guerrier
+Un combattant hors pair, robuste et fort, remplissant diverses tâches à travers le pays, de chasseur de prime à garde du corps.  
+Les guerriers sont souvent très forts et très résistants, et même s'il arrive d'en voir certains lire ou réciter des vers c'est chose rare. Ils sont formés à manier toutes les armes, et le plus souvent ils portent fièrement une armure lourde qui les protègent des coups.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Voleur
+Un as de la dissimulation, malin et agile.  
+Ne trouvant pas toujours leur place en société, le plus souvent les voleurs vivent en clan dans les forets et attaquent les voyageurs pour les détrousser. Ils sont très agiles et plutôt intelligents même si leurs connaissances générales sont souvent leur point faible. Ils préfèrent les armes à distance ou les armes courtes qu’ils peuvent dissimuler facilement.
+
+> _Traits de caractère :_ +2 AGI, +1 INT, +1 CHA, -2 CON, -2 VOL  
+> _Avantages / Désavantages :_ Des mains d’or, Récupération rapide  
+> _Compétences :_ Acrobaties, Discrétion, Escamotage, Psychologie, Attention  
+> _Manoeuvres :_ domaine de l’Esquive  
+> _Domaines magiques :_		
+
+### Mage rouge
+Mage vagabond, il voue sa vie a aider son prochain.  
+Pour atteindre leur but, les mages rouges choisissent d’être moyen en tout. Ce sont souvent d’excellents touche-à-tout (ce qui est d’ailleurs un pré-requis pour jouer cette classe). Ils sont doués dans le maniement de toutes les armes et peuvent lancer de nombreux sorts mais ils n'égaleront jamais un spécialiste. Ils sont caractérisés par un grand manteau marron et un chapeau en cuir surmonté d'une plume blanche, ils affectionnent les protections de cuir rouge, d’où leur nom.
+
+> _Traits de caractère :_ aucun trait (moyen en tout)  
+> _Avantages / Désavantages :_ Touche a tout et Vice/Pauvre  
+> _Compétences :_ aucune en particulier  
+> _Manoeuvres :_ domaine de la magie + désarmement, feinte, viser  
+> _Domaines magiques :_		
+
+### Vagabond (reprendre lecture ici)
+Souvent les vagabonds sont d'anciens guerrier, des vétérans de guerre qui ne trouvent plus leurs place dans le monde. Ils sont très résistants aussi bien sur le plan moral que physique, mais ils ne développent pas leur intellects plus que le commun des mortel. Ils sont bien souvent pauvres et vagabondent avec leur animal de compagnie.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Érudit
+Un grand spécialiste des connaissances, ils sortent rarement de leurs laboratoire, néanmoins ils possèdent certains passe droit accordé après avoir fait progressé la science dans un domaine en particulier. Les érudits ne cultivent que leur esprit et ont a cœur de l'améliorer.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Dragonnier
+Un dragonnier ne se sépare jamais de son Drake. Il sait le monter, s'en occuper par cœur. Ce n'est pas un archétype courant, principalement du au fait qu'il n'y a pas beaucoup de Drake, mais aussi parce que les dragonniers ont une espérance de vie très courte. Souvent les dragonniers sont de très bons orateurs, ils portent des armures légères et manient la lance comme personne.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Hurl
+La brute par excellence, ultimement robuste, le Hurl se bat sans armure dans la neige et arbore de fiers tatouages colorés qui racontent les hauts faits de ses descendants. Le Hurl est un bourrin, il ne sais ni lire ni écrire, même si la plupart de ces guerrier savent tatouer comme personne.
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Barde
+Les bardes font circuler les informations a travers le pays, ce sont de grands voyageurs, très souvent d'insatiables parleurs. On reconnaît les bardes a leur grandes connaissances, a leur faculté a résister a l’alcool comme personne, et a leur petit chapeau rouge a plume blanche. 
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Assassin
+Les assassins sont un clan de nomades du désert de l’est qui se sont installés a l’ouest, ils ont perfectionnés l’art de tuer jusqu'à son paroxysme. Ils sont bien souvent cruels et pratiquent la nécromancie. Il est rare de croiser un Assassin de plein jour dans la rue, mais on les reconnaît facilement a leurs grande robes exotiques sans manches et au long col. Les meilleurs assassins sont immunisés aux poisons et sont très cultivés. 
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
+
+### Chung-gen
+Les guerriers de Chun-gen sont de redoutables maîtres des arts martiaux, ils ont passé leurs vies a l’étudier et sont imbattables au combat a main nue. Originaire des îles du même nom, ce sont souvent des athlètes confirmés. 
+
+> _Traits de caractère :_  
+> _Avantages / Désavantages :_  
+> _Compétences :_  
+> _Manoeuvres :_  
+> _Domaines magiques :_
