@@ -1,34 +1,92 @@
 #  La création de personnage
 
-:grey_exclamation: Avis aux lecteurs : n'est plus à jour !
+##  :one: Donner une ébauche de personnalité à son personnage
 
-##  Les statistiques de base
-###  Statistiques principales
+Cette étape est facultative. Il est possible d'assigner un [domaine de magie](magie_domaines) à un personnage, en fonction de sa personnalité.
 
-Tout personnage commence avec 5 points dans chacune des caractéristiques principales. Il est possible de modifier cela grâce au traits de caractères mais nous y reviendrons dans la section suivante.
+> Yeoun a été prévue pour être un personnage solitaire, posé et réfléchi. Elle n'a pas un mauvais fond mais elle n'est pas à l'aise avec les autres et parait hautaine. Si on la contrarie, elle peut se montrer particulièrement insolente pour manifester son agacement. Elle n'agira pas pour autant de manière impulsive. Au contraire, on pourrait lui reprocher de prendre trop de temps à réfléchir aux conséquences d'actions qu'elle ne fera jamais...  
+Une personne dotée d'un tel caractère est naturellement attirée par le domaine de l'eau.
+
+##  Les caractéristiques
+
+### :two: Caractéristiques principales
+
+Tout personnage commence avec 5 points dans chacune des caractéristiques principales. Il a **deux points** à répartir librement.
+
+> Yeoun est naturellement dotée d'un cerveau performant, ce qui l'a amenée à s'intéresser à la magie. Ses statistiques de base sont 6 en INT et en MEM et 5 pour les autres.
+
+Puis le personnage peut choisir jusqu'à quatre traits de caractères : un trait de caractère modifie deux caractéristiques principales en ajoutant un point à l'une et enlevant un point à l'autre. Chaque trait de caractère doit être justifié dans le background du personnage.  
+**Règle importante : à l'issue de cette opération, les caractéristiques doivent toutes êtres comprises entre 3 et 7.**
+
+> Yeoun a toujours été de nature solitaire. Jouer avec les autres enfants ne l'a jamais spécialement intéressée. Elle préférait de loin étudier seule (+1 MEM et +1 INT). Ses parents, fiers de la grande intelligence de leur fille, la traitaient comme une petite princesse, lui évitant au maximum les tâches domestiques (-1 FOR) et la protégeant de situations de stress (-1 VOL). Certes, Yeoun est aujourd'hui une lanceuse de sorts assez compétente, mais elle est devenue une adulte distante et hautaine, peu douée pour les relations sociales. Pour tout avouer, elle sait se montrer franchement pénible.  
+Au niveau des chiffres, ceci se traduit par 4 en FOR et VOL, 5 en AGI, CON et CHA et 7 en INT et MEM.
 
 :exclamation: **À chaque montée de niveau, si le niveau est un multiple de 3, le personnage gagne 1 point de caractéristique principale.**
 
-### Statistiques secondaires
+### :three: Caractéristiques secondaires
 
-Les caractéristiques secondaires (PV, PM et PF) et les caractéristiques de combat (MAE, POU et ADA) sont déterminées grâce aux formules fournies dans la partie précédente. 
+#### Calcul des scores
 
-La base utilisée dans ces formules est déterminée à partir des règles suivantes :
-* à la création d’un personnage, 45 points de base sont attribués
-* ces 45 points sont à distribuer librement dans chacune des 6 caractéristiques, ce qui constitue la base utilisée dans les formules
-* pour rappel, le personnage gagne 1D10 supplémentaire pour ses jets par tranche de 10 points attribués dans la base d’une caractéristique de combat
+Pour rappel, les formules sont les suivantes : 
+* Maestria : `FOR + AGI`
+* Pouvoir : `INT + MEM`
+* Adaptabilité : `INT + AGI`
 
-:exclamation: **À chaque montée de niveau, le personnage gagne 20 points de base supplémentaires.**
+> Yeoun a donc des scores de 9 en Maestria, 14 en Pouvoir et 12 en Adaptabilité.  
+On voit de suite que le combat à main armée ne risque pas d'être la situation idéale pour elle.
 
-##  Compétences
+#### Attribution des réserves de dés
 
-Lors de la création de personnage, le joueur dispose de 20 points de compétence à répartir librement entre toutes ses compétences. Pour débloquer une compétence, le joueur doit investir au moins 1 point dans cette compétence.
+À la création, le personnage dispose d'un dé dans chacune des trois caractéristiques secondaires. Puis il peut librement répartir **40 points** (par tranche de 10, un dé = 10 points) entre les trois caractéristiques.
 
-Pour rappel, si un joueur doit effectuer un test une compétence non débloquée, il se fatiguera obligatoirement (voir la section Accumulation de fatigue). Par ailleurs, le personnage gagne 1D10 supplémentaire pour ses jets de compétence par tranche de 10 points attribués dans une compétence.
+Pour rappel : 
+* les dés de Maestria sont utilisés pour les manoeuvres physiques, les attaques avec une arme et les défenses physiques
+* les dés de Pouvoir sont utilisés pour lancer des sorts, les manoeuvres magiques et se protéger d'une attaque magique ou mentale
+* les dés d'adaptabilité sont utilisés pour améliorer son initiative, pour quelques manoeuvres basées sur l'agilité et pour se déplacer.
 
-:exclamation: **À chaque montée de niveau, le personnage gagne un nombre de points de compétence égal à la somme de ses caractéristiques mentales** (`INT + VOL + MEM`).
+> Yeoun n'a pas vraiment la carrure pour briller en combat classique, avec des armes, des parades et toutes ces techniques basées sur le physique. Tout miser sur le pouvoir serait dangereux aussi : un mage qui n'est ni mobile, ni rompu au corps à corps est un mage mort ! Par conséquent elle dépense 20 points en pouvoir et 20 points en adaptabilité, soit deux dés bonus pour ces deux caractéristiques.  
+Ses réserves de dés sont donc : 1 en maestria, 3 en pouvoir et 3 en adaptabilité.
 
-## Manoeuvres et sorts
+:exclamation: **À chaque montée de niveau, le personnage gagne 20 points (= 2 dés) supplémentaires**
+
+### :four: Les jauges (sauf la corruption)
+
+Le personnage commence avec un nombre de PV, PF et PM défini par les formules suivantes : 
+* Points de vie : `CON + FOR + VOL`
+* Points de Fatigue physique : `CON + AGI + VOL`
+* Points de fatigue Mentale : `MEM + INT + VOL`
+
+Le personnage doit ensuite répartir **45 points** supplémentaires entre les trois jauges.
+
+> Toujours dans la même logique, Yeoun va privilégier les PM, pour pouvoir lancer plus de sorts par jour. Entre les valeurs initiales calculées à partir des caractéristiques et les points supplémentaires, ses jauges sont à 25 PV (13+12), 17 PF (14+3) et 38 PM (18+30).
+
+:exclamation: **À chaque montée de niveau, le personnage gagne 15 points supplémentaires à répartir entre les jauges**
+
+## Compétences spéciales
+
+###  :five: Compétences
+
+#### Calcul des scores
+
+Une compétence est rattachée à une caractéristique principale. Il suffit de reporter sur la fiche de personnage la valeur de la caractéristique associée pour chaque compétence.
+
+#### Déblocage de compétences et attribution des réserves de dés
+
+À la création, le personnage dispose de **40 points** de compétence à répartir librement entre les 17 compétences. Il gagne un dé de réserve tous les 10 points dépensés dans une compétence.
+
+**Règle importante : pour débloquer une compétence, le joueur doit investir au moins 1 point dans cette compétence.**
+Pour rappel, si un personnage doit effectuer un test une compétence non débloquée, il se [fatiguera](404) obligatoirement. 
+
+_Conseil de répartition :_ Il existe globalement deux écoles : 
+* soit vois dépensez un point dans chaque compétence pour toutes les débloquer et vous dépensez vos 23 points restants comme vous l'entendez (en montant deux compétences à 10 ou une compétence à 20 et une dernière à 6) ; 
+* soit vous dépensez 30 points dans une à trois compétences et vous débloquez dix autres compétences avec vos 10 points restants.
+
+> Au cours de son enfance, Yeoun a beaucoup mis à contribution son sens de l'analyse. Par conséquent, elle dispose de 10 points (= un dé de réserve) en Perception et Perception magique. Par ailleurs, en dehors de la magie de l'eau, elle s'est beaucoup intéressée à la botanique, plus particulièrement aux plantes médicinales. Elle dispose également de 10 points en Culture spécifique, avec une spécialisation en herboristerie (ce qui lui permet également de repérer si des plantes sont propres à la consommation ou non).  
+Les domaines où elle ne brille absolument pas en revanche sont la Puissance, l'Escamotage, Convaincre et Psychologie. Toutes les autres compétences sont débloquées avec 1 point attribué.
+
+:exclamation: **À chaque montée de niveau, le personnage gagne un nombre de points de compétence égal à 4 fois son Intelligence.**
+
+### :six: Manoeuvres et sorts
 
 À sa création, le personnage dispose également de son score de MEM + 1 points de manoeuvre à dépenser librement dans les quatre champs de manoeuvres. Investir plusieurs points dans une manoeuvre renforce les effets de celle-ci. 
 
@@ -40,22 +98,17 @@ Il est possible d’utiliser un point de manoeuvre pour apprendre un sort au lie
 
 :exclamation: **Si sa valeur de MEM venait à augmenter de manière permanente, pour chaque point de MEM gagné, il gagne également 1 point de manoeuvre.**
 
+### :seven: Sorts
+
 ## L’expérience 
 
 Cette partie concerne le gain d'expérience pour les personnages. Ce jeu de rôle n’a pas pour but d'être contraignant au niveau de la progression des personnages, aussi l'attribution est laissée libre  au MdJ. Un personnage monte de niveau tous les 100 points d'expériences, une séance classique rapportera 25 points en moyenne. 
 
 Plus les actions réalisées par les personnages seront hors du commun et plus la séance rapportera de points d'expériences, un bonus/malus pourra être appliqué si des efforts pour jouer le personnages ont été fait ou non. 
 
-## Personnalisation
+## Finalisation
 
-Lors de la création de personnage, on a vu que ses statistiques principales sont dans la moyenne. Il est possible de personnaliser son personnage grâce aux traits de caractère.
-
-> Joyce est un mec sympa. Il fait partit d'un cirque où il est funambule. Il y a beaucoup travaillé son agilité (+1 en AGI) mais ça ne lui a pas laissé suffisamment de temps pour étudier correctement. Du coup, il possède moins de connaissances générales que la moyenne (-1 en MEM).
-
-Un Trait de caractère modifie deux caractéristiques principales (for, agi, con, int, mem, vol, cha) en ajoutant un point a l'une et en diminuant une autre.
-Un personnage peut avoir jusqu’à 4 traits de caractère, pour un maximum de +2 et -2. Chaque trait doit être justifié.
-
-### Les avantages
+### :eight: Avantages et désavantages
 
 Il est possible de personnaliser davantage le personnage en lui attribuant des avantages et des désavantages innés. Ils viennent en complément des traits de caractère pour bien définir le personnage.
 
@@ -64,114 +117,12 @@ Il est possible de personnaliser davantage le personnage en lui attribuant des a
 Voir la [liste des avantages](avantages).  
 Voir la [liste des désavantages](desavantages).
 
-### La corruption (pas relu)
+### :nine: La corruption (pas relu)
 
 Comme expliqué plus haut, la corruption représente le degré de vice du personnage, c'est a dire s'il est plutôt quelqu'un de mauvais ou non. En effet on gagne des PC en faisant des actions mauvaises, tuer quelqu'un, le torturer, le voler etc, le nombre de PC attribués sont a la discrétion du MJ, plus la volontés de faire le mal est grande plus le gain de PC sera grand.
 
-## Les archétypes 
+### :keycap_ten: L'équipement
 
-Bien qu'il n'existe pas de classe à proprement parler, voici quelques exemples d'aventuriers.
-Le voleur est donné à titre d’exemple sur la Feuille de Personnage en annexe.
+## En manque d'idées ?
 
-### Mage
-Un lanceur de sort, rodé à la vie et à l'aventure.  
-Il est très courant d'en rencontrer dans les villages. Les mages sont très souvent cultivés et au service du peuple. Plus hommes de terrain que hommes de laboratoire, ils possèdent souvent un esprit vif, de très bonnes connaissances générales mais pèchent fréquemment par leur manque d’endurance et de force physique. Selon leur domaine de prédilection, ils canalisent leurs sort par le biais d’une arme ou de bijoux.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Guerrier
-Un combattant hors pair, robuste et fort, remplissant diverses tâches à travers le pays, de chasseur de prime à garde du corps.  
-Les guerriers sont souvent très forts et très résistants, et même s'il arrive d'en voir certains lire ou réciter des vers c'est chose rare. Ils sont formés à manier toutes les armes, et le plus souvent ils portent fièrement une armure lourde qui les protègent des coups.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Voleur
-Un as de la dissimulation, malin et agile.  
-Ne trouvant pas toujours leur place en société, le plus souvent les voleurs vivent en clan dans les forets et attaquent les voyageurs pour les détrousser. Ils sont très agiles et plutôt intelligents même si leurs connaissances générales sont souvent leur point faible. Ils préfèrent les armes à distance ou les armes courtes qu’ils peuvent dissimuler facilement.
-
-> _Traits de caractère :_ +2 AGI, +1 INT, +1 CHA, -2 CON, -2 VOL  
-> _Avantages / Désavantages :_ Des mains d’or, Récupération rapide  
-> _Compétences :_ Acrobaties, Discrétion, Escamotage, Psychologie, Attention  
-> _Manoeuvres :_ domaine de l’Esquive  
-> _Domaines magiques :_		
-
-### Mage rouge
-Mage vagabond, il voue sa vie a aider son prochain.  
-Pour atteindre leur but, les mages rouges choisissent d’être moyen en tout. Ce sont souvent d’excellents touche-à-tout (ce qui est d’ailleurs un pré-requis pour jouer cette classe). Ils sont doués dans le maniement de toutes les armes et peuvent lancer de nombreux sorts mais ils n'égaleront jamais un spécialiste. Ils sont caractérisés par un grand manteau marron et un chapeau en cuir surmonté d'une plume blanche, ils affectionnent les protections de cuir rouge, d’où leur nom.
-
-> _Traits de caractère :_ aucun trait (moyen en tout)  
-> _Avantages / Désavantages :_ Touche a tout et Vice/Pauvre  
-> _Compétences :_ aucune en particulier  
-> _Manoeuvres :_ domaine de la magie + désarmement, feinte, viser  
-> _Domaines magiques :_		
-
-### Vagabond (reprendre lecture ici)
-Souvent les vagabonds sont d'anciens guerrier, des vétérans de guerre qui ne trouvent plus leurs place dans le monde. Ils sont très résistants aussi bien sur le plan moral que physique, mais ils ne développent pas leur intellects plus que le commun des mortel. Ils sont bien souvent pauvres et vagabondent avec leur animal de compagnie.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Érudit
-Un grand spécialiste des connaissances, ils sortent rarement de leurs laboratoire, néanmoins ils possèdent certains passe droit accordé après avoir fait progressé la science dans un domaine en particulier. Les érudits ne cultivent que leur esprit et ont a cœur de l'améliorer.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Dragonnier
-Un dragonnier ne se sépare jamais de son Drake. Il sait le monter, s'en occuper par cœur. Ce n'est pas un archétype courant, principalement du au fait qu'il n'y a pas beaucoup de Drake, mais aussi parce que les dragonniers ont une espérance de vie très courte. Souvent les dragonniers sont de très bons orateurs, ils portent des armures légères et manient la lance comme personne.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Hurl
-La brute par excellence, ultimement robuste, le Hurl se bat sans armure dans la neige et arbore de fiers tatouages colorés qui racontent les hauts faits de ses descendants. Le Hurl est un bourrin, il ne sais ni lire ni écrire, même si la plupart de ces guerrier savent tatouer comme personne.
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Barde
-Les bardes font circuler les informations a travers le pays, ce sont de grands voyageurs, très souvent d'insatiables parleurs. On reconnaît les bardes a leur grandes connaissances, a leur faculté a résister a l’alcool comme personne, et a leur petit chapeau rouge a plume blanche. 
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Assassin
-Les assassins sont un clan de nomades du désert de l’est qui se sont installés a l’ouest, ils ont perfectionnés l’art de tuer jusqu'à son paroxysme. Ils sont bien souvent cruels et pratiquent la nécromancie. Il est rare de croiser un Assassin de plein jour dans la rue, mais on les reconnaît facilement a leurs grande robes exotiques sans manches et au long col. Les meilleurs assassins sont immunisés aux poisons et sont très cultivés. 
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
-
-### Chung-gen
-Les guerriers de Chun-gen sont de redoutables maîtres des arts martiaux, ils ont passé leurs vies a l’étudier et sont imbattables au combat a main nue. Originaire des îles du même nom, ce sont souvent des athlètes confirmés. 
-
-> _Traits de caractère :_  
-> _Avantages / Désavantages :_  
-> _Compétences :_  
-> _Manoeuvres :_  
-> _Domaines magiques :_
+[Liste d'archétypes](404)
