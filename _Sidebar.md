@@ -3,6 +3,7 @@
 * [Présentation](Home)
     * [Matériel utilisé](materiel)
     * [D10 et tests](gameplay_tests)
+    * [Réserves de dés](gameplay_reserve)
 
 ## Navigation rapide
 
