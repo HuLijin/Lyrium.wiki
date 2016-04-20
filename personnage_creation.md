@@ -1,5 +1,17 @@
 #  La création de personnage
 
+###### Accès rapide
+* [Personnalité](personnage_creation#one-donner-une-ébauche-de-personnalité-à-son-personnage)
+* [Caractéristiques principales](personnage_creation#two-caractéristiques-principales)
+* [Caractéristiques secondaires](personnage_creation#three-caractéristiques-secondaires)
+* [Jauges de PV, PF, PM](personnage_creation#four-les-jauges-sauf-la-corruption)
+* [Compétences](personnage_creation#five-les-compétences)
+* [Manoeuvres](personnage_creation#six-les-manoeuvres)
+* [Sorts](personnage_creation#six-les-sorts)
+* [Avantages/désavantages et traits raciaux](personnage_creation#eight-avantages-et-désavantages)
+* [Corruption](personnage_creation#nine-la-corruption)
+* [Équipement](personnage_creation#keycap_ten-léquipement)
+
 ##  :one: Donner une ébauche de personnalité à son personnage
 
 Cette étape est facultative. Il est possible d'assigner un [domaine de magie](magie_domaines) à un personnage, en fonction de sa personnalité.
@@ -62,9 +74,9 @@ Le personnage doit ensuite répartir **45 points** supplémentaires entre les tr
 
 :exclamation: **À chaque montée de niveau, le personnage gagne 15 points supplémentaires à répartir entre les jauges**
 
-## Compétences spéciales
+## Personnalisation des actions
 
-###  :five: Compétences
+###  :five: Les compétences
 
 #### Calcul des scores
 
@@ -86,7 +98,7 @@ Les domaines où elle ne brille absolument pas en revanche sont la Puissance, l'
 
 :exclamation: **À chaque montée de niveau, le personnage gagne un nombre de points de compétence égal à 4 fois son Intelligence.**
 
-### :six: Manoeuvres et sorts
+### :six: Les manoeuvres
 
 À sa création, le personnage dispose également de son score de MEM + 1 points de manoeuvre à dépenser librement dans les quatre champs de manoeuvres. Investir plusieurs points dans une manoeuvre renforce les effets de celle-ci. 
 
@@ -98,13 +110,7 @@ Il est possible d’utiliser un point de manoeuvre pour apprendre un sort au lie
 
 :exclamation: **Si sa valeur de MEM venait à augmenter de manière permanente, pour chaque point de MEM gagné, il gagne également 1 point de manoeuvre.**
 
-### :seven: Sorts
-
-## L’expérience 
-
-Cette partie concerne le gain d'expérience pour les personnages. Ce jeu de rôle n’a pas pour but d'être contraignant au niveau de la progression des personnages, aussi l'attribution est laissée libre  au MdJ. Un personnage monte de niveau tous les 100 points d'expériences, une séance classique rapportera 25 points en moyenne. 
-
-Plus les actions réalisées par les personnages seront hors du commun et plus la séance rapportera de points d'expériences, un bonus/malus pourra être appliqué si des efforts pour jouer le personnages ont été fait ou non. 
+### :seven: Les sorts
 
 ## Finalisation
 
@@ -117,12 +123,21 @@ Il est possible de personnaliser davantage le personnage en lui attribuant des a
 Voir la [liste des avantages](avantages).  
 Voir la [liste des désavantages](desavantages).
 
-### :nine: La corruption (pas relu)
+### :nine: La corruption
 
 Comme expliqué plus haut, la corruption représente le degré de vice du personnage, c'est a dire s'il est plutôt quelqu'un de mauvais ou non. En effet on gagne des PC en faisant des actions mauvaises, tuer quelqu'un, le torturer, le voler etc, le nombre de PC attribués sont a la discrétion du MJ, plus la volontés de faire le mal est grande plus le gain de PC sera grand.
 
 ### :keycap_ten: L'équipement
 
+## L’expérience et le gain de niveau
+
+Ce jeu de rôle n’a pas pour but d'être contraignant au niveau de la progression des personnages, aussi l'attribution des points d'expérience est laissée libre  au MdJ. 
+
+Le système de base prévoit qu'un personnage monte de niveau tous les 100 points d'expériences et qu'une séance classique rapporte 25 points en moyenne.  
+Plus les actions réalisées par les personnages seront hors du commun et plus la séance rapportera de points d'expériences, un bonus/malus pourra être appliqué si des efforts pour jouer le personnages ont été fait ou non.
+
+:exclamation: **Lors de la montée de niveau, ne pas oublier de répercuter l'éventuelle amélioration de caractéristique principale sur les scores de compétences, les scores de caractéristiques secondaires et les valeurs maximales des jauges.**
+
 ## En manque d'idées ?
 
-[Liste d'archétypes](404)
+[Liste d'archétypes](personnage_archetypes)
