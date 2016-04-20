@@ -95,7 +95,7 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : gagne la maîtrise d'un type d'arme supplémentaire
 
 ---
-##### **Maître des arts martiaux**
+##### **Maitre des arts martiaux**
 * _Coût_ : 2
 * _Modificateur_ : manoeuvres
 * _Effet_ : a accès a un art martial dès la création
