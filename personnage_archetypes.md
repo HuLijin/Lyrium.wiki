@@ -99,7 +99,7 @@ Les assassins sont un clan de nomades du désert de l’est qui se sont install�
 > _Manoeuvres :_  
 > _Domaines magiques :_
 
-### Chung-gen
+### Chun-gen
 Les guerriers de Chun-gen sont de redoutables maîtres des arts martiaux, ils ont passé leurs vies a l’étudier et sont imbattables au combat a main nue. Originaire des îles du même nom, ce sont souvent des athlètes confirmés. 
 
 > _Traits de caractère :_  
