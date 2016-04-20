@@ -1,138 +1,159 @@
+# Avantages
 
-Nom
-Coût
-Modificateur
-Effet
-Athlète
-2
-comp physiques
-perte de PF réduite de 50% lors d’échecs
-Esprit complet
-1
-comp intel
-perte de PM réduite de 50% lors d’échecs
-Don mystique
-1
-comp mystiques
-perte de PM réduite de 50% lors d’échecs
+---
+##### **Athlète**
+* _Coût_ : 2
+* _Modificateur_ : compétences
+* _Effet_ : perte de PF réduite de 50% lors d'échec sur les compétences physiques
 
+---
+##### **Esprit complet**
+* _Coût_ : 1
+* _Modificateur_ : compétences
+* _Effet_ : perte de PM réduite de 50% lors d'échec sur les compétences intellectuelles
 
-Nom
-Coût
-Modificateur
-Effet
-Savant
-1
-connaissances
-connaissances Expert (peut être pris 2 fois)
-Beau parleur
-1
-comp sociales
-1D10 supplémentaire (même sans point)
-Des mains d’or
-1
-comp furtives
-1D10 supplémentaire (même sans point)
-Affinité magique
-2
-comp mystiques
-1D10 supplémentaire (même sans point)
-1 sort supplémentaire attribué à la création
-Touche à tout
-3
-toutes compétences
-le personnage ne gagne pas de point de compétence quand il monte de niveau et à la création, cependant il gagne 1D10 dans toutes les compétences au niveau un et tous les trois niveaux suivants
+---
+##### **Don mystique**
+* _Coût_ : 1
+* _Modificateur_ : compétences
+* _Effet_ : perte de PM réduite de 50% lors d'échec sur les compétences mystiques
 
+---
+##### **Savant**
+* _Coût_ : 1
+* _Modificateur_ : compétences
+* _Effet_ : le personnage possède un domaine de culture spécifique supplémentaire (peut être pris 2 fois)
 
-Nom
-Coût
-Modificateur
-Effet
-Résistance à l’épuisement
-2
-test épuisement
-réduit la difficulté du test d’épuisement physique de 5 points
-Volonté de fer
-1
-test épuisement
-réduit la difficulté du test d’épuisement mental de 5 points
+---
+##### **Beau parleur**
+* _Coût_ : 1
+* _Modificateur_ : compétences
+* _Effet_ : un dé de réserve supplémentaire pour les compétences sociales (même si la compétence n'est pas débloquée)
 
+---
+##### **Des mains d’or**
+* _Coût_ : 1
+* _Modificateur_ : compétences
+* _Effet_ : un dé de réserve supplémentaire pour les compétences furtives (même si la compétence n'est pas débloquée)
 
-Nom
-Coût
-Modificateur
-Effet
-Récupération rapide
-1
-récupération 
-de la fatigue
-augmente la vitesse de récupération :
-6h de sommeil pour récupérer 80%
-10h de repos au calme pour récupérer 100%
+---
+##### **Affinité magique**
+* _Coût_ : 2
+* _Modificateur_ : compétences
+* _Effet_ : un dé de réserve supplémentaire pour les compétences mystiques (même si la compétence n'est pas débloquée) et un emplacement de sort supplémentaire à la création
 
+---
+##### **Touche à tout**
+* _Coût_ : **3**
+* _Modificateur_ : compétences
+* _Effet_ : Le personnage ne gagne pas de point de compétence quand il monte de niveau. En revanche, il gagne un dé de réserve pour toutes ses compétences à la création. Il gagne encore un dé supplémentaire aux niveaux 4, 7, 10, 13, 16 et 19.
 
-Nom
-Coût
-Modificateur
-Effet
-Bibelot magique
+---
+##### **Résistance à l’épuisement**
+* _Coût_ : 2
+* _Modificateur_ : degré de difficulté
+* _Effet_ : réduit la difficulté du test d’épuisement physique de 5 points
 
-un objet
-le personnage possède un objet particulier qui possède des pouvoirs plus ou moins puissants. En accord avec le MdJ l'objet peut être une arme, une armure ou tout autre objet. Ce dernier possédera un pouvoir utilisable une fois par jour ou un pouvoir passif.
+---
+##### **Volonté de fer**
+* _Coût_ : 1
+* _Modificateur_ : degré de difficulté
+* _Effet_ : réduit la difficulté du test d’épuisement mental de 5 points
 
+---
+##### **Récupération rapide**
+* _Coût_ : 1
+* _Modificateur_ : régénération des jauges
+* _Effet_ : augmente la vitesse de récupération : 6h de sommeil au lieu de 8 pour récupérer 80%, 10h de repos au calme au lieu de 12 pour récupérer 100%
 
-Nom
-Coût
-Modificateur
-Effet
-Animal de compagnie
-²
-compagnon
-Le personnage possède un compagnon animal avec lequel il possède des liens très forts. Il commence le jeu avec, et devra s'en occuper. Si l'animal devais mourir le joueur perd un tiers de ses PM maximum.
-Petit : Chouette, Furet, Chat, Chien (petit), Iguane, Serpent (petit)
-Moyen : Chien-loup, Lynx, Panthère, Salamandre (moyen)
-Grand : Cheval, Aurochs, Crabe de terre, Drake
+---
+##### **Bibelot magique**
+* _Coût_ : variable
+* _Modificateur_ : équipement
+* _Effet_ : le personnage possède un objet particulier qui possède des pouvoirs plus ou moins puissants. En accord avec le MdJ l'objet peut être une arme, une armure ou tout autre objet. Ce dernier possédera un pouvoir utilisable une fois par jour ou un pouvoir passif.
 
+---
+##### **Animal de compagnie**
+* _Coût_ : selon la taille
+* _Modificateur_ : compagnon
+* _Effet_ : Le personnage possède un compagnon animal avec lequel il possède des liens très forts. Il commence le jeu avec, et devra s'en occuper. Si l'animal devais mourir le joueur perd un tiers de ses PM maximum.
+    * Petit : Chouette, Furet, Chat, Chien (petit), Iguane, Serpent (petit)
+    * Moyen : Chien-loup, Lynx, Panthère, Salamandre (moyen)
+    * Grand : Cheval, Aurochs, Crabe de terre, Drake
 
-Nom
-Coût
-Modificateur
-Effet
-Connaissance innée d’un sort
-1
-général
-Le personnage connaît un sort supplémentaire à la création
-Ascendance
-3
-PM et domaine 
-de magie
-Le personnage possède un parent, ou est la réincarnation d'un esprit élémentaire.
-Par conséquent, le coût en PM de tout sort du domaine de magie choisi est réduit de moitié.
-Mais le coût en PM de tout sort d’un autre domaine est doublé et le personnage ne peut pas apprendre les tours de passe-passe appartenant à un autre domaine.
+---
+##### **Connaissance innée d’un sort**
+* _Coût_ : 1
+* _Modificateur_ : sorts
+* _Effet_ : Le personnage connaît un sort supplémentaire à la création
 
+---
+##### **Ascendance**
+* _Coût_ : **3**
+* _Modificateur_ : sorts
+* _Effet_ : Le personnage possède un parent, ou est la réincarnation d'un esprit élémentaire. Par conséquent, le coût en PM de tout sort du domaine de magie choisi est réduit de moitié. Mais le coût en PM de tout sort d’un autre domaine est doublé et le personnage ne peut pas apprendre les tours de passe-passe appartenant à un autre domaine.  
+   _À l'exception des tours de passe-passe des Corrompus ou des Coeurs-Purs._
 
-Nom
-Coût
-Modificateur
-Effet
-Thèse
-2
-général
-Grâce a des recherches poussées, le personnage peut se vanter d'avoir fait progressé l'humanité dans un domaine.
-Il est expert dans un domaine choisi.
-Il a un passe droit qui lui permet de couvrir ses dépenses pour les besoins courants.
+---
+##### **Thèse**
+* _Coût_ : 2
+* _Modificateur_ : général
+* _Effet_ : Grâce a des recherches poussées, le personnage peut se vanter d'avoir fait progressé l'humanité dans un domaine. Il est expert dans un domaine choisi. Il a un passe droit qui lui permet de couvrir ses dépenses pour les besoins courants.
 
-Immunité au poison : ne peut etre affecté par un poison (2 pts)
-Immunité a l’alcool :  ne peut etre affecté par les effets de l’alcool (1 pts) 
-Maître des arts martiaux : a accès a un art martial dès la création ( 2 pts )
+---
+##### **Immunité au poison**
+* _Coût_ : 2
+* _Modificateur_ : résistances
+* _Effet_ : ne peut etre affecté par un poison
 
-Resistance au critiques : -1 aux marges pour calculer un critique reçu (2 pts)
-Résistance physique : +1 dé pour se défendre contre le mode physique (2 pts)
-Resistance magique : +1 dé pour se défendre contre les modes d’énergie (2 pts ) 
+---
+##### **Immunité à l’alcool**
+* _Coût_ : 1
+* _Modificateur_ : résistances
+* _Effet_ : ne peut etre affecté par les effets de l’alcool
 
-10 PV suplémentaires, 1pt d'avantage
-10 PF suplémentaires, 1pt d'avantage
-10 PM suplémentaires, 1pt d'avantage
+---
+##### **Maître des arts martiaux**
+* _Coût_ : 2
+* _Modificateur_ : manoeuvres
+* _Effet_ : a accès a un art martial dès la création
 
-Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).
+---
+##### **Résistance au critiques**
+* _Coût_ : 2
+* _Modificateur_ : résistances
+* _Effet_ : -1 aux marges pour calculer un critique reçu
+
+---
+##### **Résistance physique**
+* _Coût_ :  2
+* _Modificateur_ : compétences secondaires
+* _Effet_ : +1 dé pour se défendre contre les modes physiques
+ :  (2 pts)
+
+---
+##### **Résistance magique**
+* _Coût_ : 2
+* _Modificateur_ : compétences secondaires
+* _Effet_ : +1 dé pour se défendre contre les modes d’énergie (chaleur, gel, énergie)
+
+---
+##### **Résistant aux coups**
+* _Coût_ : 1
+* _Modificateur_ : jauges
+* _Effet_ : 10 PV suplémentaires
+
+---
+##### **Débordant d'énergie**
+* _Coût_ : 1
+* _Modificateur_ : jauges
+* _Effet_ : 10 PF suplémentaires
+
+---
+##### **Mental d'acier**
+* _Coût_ : 1
+* _Modificateur_ : jauges
+* _Effet_ : 10 PM suplémentaires
+
+Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).  
 Voir aussi [Traits raciaux](traits_raciaux).
