@@ -1,36 +1,41 @@
-Objets courants :
-Pour simplifier 1 point de solidité = 1 piece d’or
-1Niveau de qualité au dessus de normal  = prix x 2 
+# Liste d'objets
 
-Torche 
-Lanterne
-Corde
-Gourde
-Fiole vide
-Sac a dos
-Sac sans fond
-Sac de couchage
+## Petit rappel des règles
 
-Parchemin
-Livre vierge
-Encre
+1. 1 point de solidité = 1 pièce d'or
+1. pour chaque niveau de qualité au-dessus de moyen, le prix de l'objet est doublé
 
-Tente (petite) 
-Pavillon (moyen) 
-Maison de voyage (grand) 
+## Objets courants
+* Torche 
+* Lanterne
+* Corde
+* Gourde (en peau)
+* Fiole vide (en verre)
+* Parchemin
+* Livre vierge
+* Encre
 
-Rations (1 semaine )
-Miche de pain
-Jambon
-Bouteille de vin 
-Tonneau de bière
-Pinte de bière
-Cochon à la broche
-Repas cuisiné
+## Objets de voyage
+* Sac à dos
+* Sac sans fond
+* Sac de couchage
+* Tente (petite) 
+* Pavillon (moyen) 
+* Maison de voyage (grand) 
 
-Lingot de fer 
-Cuir 
+## Nourriture
+* Rations (1 semaine)
+* Miche de pain
+* Jambon
+* Bouteille de vin 
+* Tonneau de bière
+* Pinte de bière
+* Cochon à la broche
+* Repas cuisiné
 
-Outils (divers)
-Outils de crochetage 
-Noyaux d'êtres magiques
+## Artisanat
+* Lingot de fer 
+* Cuir 
+* Outils (divers)
+* Outils de crochetage 
+* Noyaux d'êtres magiques
