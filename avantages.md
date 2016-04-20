@@ -1,5 +1,8 @@
 # Avantages
 
+Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).  
+Voir aussi [Traits raciaux](traits_raciaux).
+
 ---
 ##### **Athlète**
 * _Coût_ : 2
@@ -154,6 +157,3 @@
 * _Coût_ : 1
 * _Modificateur_ : jauges
 * _Effet_ : 10 PM suplémentaires
-
-Voir aussi [Pouvoirs de monstres](monstres_pouvoirs).  
-Voir aussi [Traits raciaux](traits_raciaux).
