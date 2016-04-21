@@ -53,25 +53,9 @@ Il est également possible d’utiliser des manoeuvres (actions simples ou compl
 
 Contrairement aux test de MAE des attaques ou de POU des sorts, il est impossible de sacrifier des dés pour obtenir un bonus aux tests des manoeuvres. Pour en savoir plus sur les tests à effectuer, se référer à la partie consacrée aux Manoeuvres.
 
-#### Visée (ça a sa place ici du coup !)
-Le joueur doit indiquer quelle zone du corps de son adversaire il va viser, soit en l’annonçant avant de jeter son dé pour toucher, soit après la résolution des dégâts la zone sera tirée aléatoirement au D6 ( en suivant le tableau, 1 pour la tête, 6 pour les pieds). Chaque zone a un pourcentage de réussite de visée différent, indépendant du mode de l’arme. 
-S’il n’y apas de points dans la manoeuvre “viser” pour les armes a distance ou les projectiles il y a un malus de -3 pour toucher. 
+#### Visée
 
-Le tableau indique également les effets supplémentaires appliqués en cas de critique sur certaines parties du corps. Ils s’ajoutent aux effets classiques des critiques.
-
-|Zone|Malus|Effet supplémentaire|Description de l’effet|
-|---|---|---|---|
-|Tête|-2|mode tranchant|-1sur jets de MAE / POU / ADA|
-|Tête|-2|mode contondant|inconscient si jet de CON échoué*|
-|Torse|-1| | |
-|Abdomen|0| | |
-|Bras|0| | |
-|Cuisses|-1| | |
-|Pieds|-2|mode perforant|immobilisé si jet de CON échoué*|
-
-* Pour le détail des tests et la durée des effets, voir la partie sur les Modes.
-
-**Tirer sur une cible a couvert** : Pour tirer sur une personne a couvert il faut faire un test pour localiser la cible.
+:grey_exclamation: ne pas répéter ce qu'il y a sur la page visée
 
 ### :four: résolution des effets néfastes ou positifs (trop court)
 A la fin du tour du personnage on effectue les test relatif à sa condition, résolution des résistance aux critiques etc. 
