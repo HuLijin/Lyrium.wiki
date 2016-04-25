@@ -4,12 +4,12 @@
 
 ##### Mode tranchant
 
-Critique mineur : **Saignement **
+Critique mineur : **Saignement**
 * _Effet :_ le personnage perd 5% de ses PV (max ? actuels ?) par tour
 * _Guérison :_ réussir un jet de CON (DDD = 5 + marge d'échec), à tenter une fois par tour
 * _Évolution :_ si le saignement n'est pas stoppé au bout de 5 tours, évolue en **Hémorragie**
 
-Critique majeur : **Hémorragie **
+Critique majeur : **Hémorragie**
 * _Effet :_ le personnage perd 10% de ses PV (max? actuels?) par tour
 * _Guérison :_  réussir un jet de CON (DDD = 5 + marge d'échec), à tenter une fois par tour
 
@@ -17,12 +17,12 @@ Critique majeur : **Hémorragie **
 
 ##### Mode contondant
 
-Critique mineur : **Contusion **
+Critique mineur : **Contusion**
 * _Effet :_ le personnage perd 20% des PM max immédiatement, risque d'être **inconscient** si le coup visait la tête
 * _Guérison :_ réussir un jet de CON (DDD = 5 + FOR de l'attaquant), à tenter sur le coup si le coup visait la tête
 * _Évolution :_ _pas d'évolution_
 
-Critique majeur : **Fracture **
+Critique majeur : **Fracture**
 * _Effet :_ le personnage perd 40% des PM max immédiatement, risque d'être **inconscient** si le coup visait la tête
 * _Guérison :_ réussir un jet de CON (DDD = 5 + FOR de l'attaquant), à tenter immédiatement si le coup visait la tête
 
@@ -30,12 +30,12 @@ Critique majeur : **Fracture **
 
 ##### Mode perforant
 
-Critique mineur : **Engourdissement **
+Critique mineur : **Engourdissement**
 * _Effet :_ le personnage perd 20% des PF max immédiatement, risque d'être **immobilisé** si le coup visait les pieds
 * _Guérison :_ réussir un jet de AGI (DDD = 5 + marge d'échec), à tenter immédiatement si le coup visait les pieds
 * _Évolution :_ _pas d'évolution_
 
-Critique majeur : **Paralysie **
+Critique majeur : **Paralysie**
 * _Effet :_ le personnage perd 40% des PF max immédiatement, risque d'être **immobilisé** si le coup visait les pieds
 * _Guérison :_ réussir un jet de AGI (DDD = 5 + marge d'échec), à tenter immédiatement si le coup visait les pieds
 
@@ -71,7 +71,7 @@ Critique majeur : **Congélation**
 
 ##### Mode énergie
 
-Critique mineur : **Allergie magique **
+Critique mineur : **Allergie magique**
 * _Effet :_ le personnage ne peut pas faire plus que son score de INT lors des tests de POU
 * _Guérison :_ réussir un jet de VOL (DDD = 5 + marge d'échec)
 * _Évolution :_ _pas d'évolution_
