@@ -12,3 +12,11 @@ Les zones suivantes du corps peuvent être protégées par une pièce d’armure
 |Bijou|0|3|aucun|0|
 
 Certains matériaux sont suffisamment résistants pour octroyer un ou plusieurs dés de MAE supplémentaires utilisables pour se défendre. Ces dés supplémentaires ne peuvent pas être utilisés en attaque. Voir la partie sur le déroulement d’un Combat pour en savoir plus sur leur utilisation.
+
+Les Boucliers
+
+|Nom|Dé de res|Solidité|Requis|Res aux critiques|Dégâts|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|Petit bouclier|1|5|CON 5|2|1D4|
+|Bouclier standard|2|10|CON 6|3|1D6|
+|Grand bouclier|3|15|CON 7|4|1D8|
