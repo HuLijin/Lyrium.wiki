@@ -15,6 +15,8 @@ Certains matériaux sont suffisamment résistants pour octroyer un ou plusieurs 
 
 Les Boucliers
 
+Les boucliers sont a la fois une pièce d'armure particulière et une arme. Une règle particulière s'applique, un personnage qui défend avec un bouclier sera automatiquement ciblé aux bras, les pièces d'armures en dessous ne comptent pas sauf si le personnage n'utilise pas son bouclier ou est pris par surprise. 
+
 |Nom|Dé de res|Solidité|Requis|Res aux critiques|Dégâts|
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |Petit bouclier|1|5|CON 5|2|1D4|
