@@ -53,7 +53,7 @@ Il existe trois types d’améliorations :
 **Placer une châsse pour une gemme** (coûte 6 points de solidité) : permet de fixer une châsse pour sertir une gemme magique sur l’équipement. Une gemme est une pierre contenant un sort d’enchantement.
 Lorsque la gemme est sertie, elle confère l’effet du sort à l’équipement. L’effet disparaît dès qu’elle est retirée de l’équipement. Une gemme retirée perd son sort d’enchantement et n’est plus utilisable en sertissage, mais elle peut toujours être revendue.
 
-Pour les boucliers : 
+### Pour les boucliers : 
 
 On augmente la résistance au critiques et non pas les dégats critiques  
 On ne peut pas passer sur un mode magique  
