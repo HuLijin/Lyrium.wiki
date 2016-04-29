@@ -42,8 +42,18 @@ Il existe trois types d’améliorations :
 **Augmenter les dégâts** (coûte 3 points de solidité) : gain 1 dé supplémentaire dans la catégorie d’arme.
 > Ex : une épée courte améliorée en dégâts infligera désormais 2D6 de dégâts et aura 3 points de solidité en moins.
 
-**Changer le mode de l'arme** (coûte 5 points de solidité) : permet de passer le mode principal de l'arme en un autre mode physique.
+**Changer le mode de l'arme** (coûte 5 points de solidité) : permet de passer un des modes de l'arme en un autre mode.
 > Ex : un club auquel on fixe des clous obtient le mode perforant en mode principal et conserve le mode contondant en mode secondaire.
+
+**Augmenter les critiques** (solidité a définir) : permet d'augmenter les critiques infligés avec le mode principal 
+> Ex : Rendre la lame courbée augmente les saignements.
+
+**Augmenter les dégâts minimaux** (solidité a définir) : permet d'augmenter les dégâts mini infligé avec une arme. Elle fera toujours les dégats minimaux, même si les dés donnent un résultat plus bas. Cela ne change rien concernant les dégâts maximaux. 
 
 **Placer une châsse pour une gemme** (coûte 6 points de solidité) : permet de fixer une châsse pour sertir une gemme magique sur l’équipement. Une gemme est une pierre contenant un sort d’enchantement.
 Lorsque la gemme est sertie, elle confère l’effet du sort à l’équipement. L’effet disparaît dès qu’elle est retirée de l’équipement. Une gemme retirée perd son sort d’enchantement et n’est plus utilisable en sertissage, mais elle peut toujours être revendue.
+
+Pour les boucliers : 
+
+On augmente la résistance au critiques et non pas les dégats critiques  
+On ne peut pas passer sur un mode magique  
