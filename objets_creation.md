@@ -31,6 +31,8 @@ La solidité est également déterminée par les matériaux choisis. Par ailleur
 |Mod DDF|-5|-3|0|+2|+5|+10|
 |Solidité|-5|-3|+2|+3|+5|+10|
 
+Ce tableau n'est pas définitif et certainement pas exhaustif. 
+
 ## L'amélioration
 
 Cette dernière étape n'est pas obligatoire. L’artisan peut choisir d’utiliser des points de solidité pour améliorer une arme, une armure ou un objet.
