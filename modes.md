@@ -10,7 +10,7 @@ Critique mineur : **Saignement**
 * _Évolution :_ si le saignement n'est pas stoppé au bout de 5 tours, évolue en **Hémorragie**
 
 Critique majeur : **Hémorragie**
-* _Effet :_ le personnage perd 10% de ses PV (max? actuels?) par tour
+* _Effet :_ le personnage perd 10% de ses PV actuels par tour
 * _Guérison :_  réussir un jet de CON (DDD = 5 + marge d'échec), à tenter une fois par tour
 
 ---
