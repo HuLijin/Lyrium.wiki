@@ -3,6 +3,7 @@
 Les règles qui suivent ne sont pas obligatoires mais peuvent etres appliquées si le MdJ le désire.
 
 **La détermination** 
+
 Chaque personnage joueur a une jauge supplémentaire, la jauge de détermination, définie par le niveau du joueur plus son score de volonté.  
 La détermination permet plusieurs choses, mais elle est présente pour donner une seconde chance aux joueurs malchanceux.  
 
