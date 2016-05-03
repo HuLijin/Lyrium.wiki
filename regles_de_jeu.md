@@ -1,11 +1,11 @@
 ### Règles supplémentaires 
 
-Les règles qui suivent ne sont pas obligatoires mais peuvent etres appliquées si le MdJ le désire.
+Les règles qui suivent ne sont pas obligatoires mais peuvent êtres appliquées si le MdJ le désire.
 
 **La détermination** 
 
 Chaque personnage joueur a une jauge supplémentaire, la jauge de détermination, définie par le niveau du joueur plus son score de volonté.  
-La détermination permet plusieurs choses, mais elle est présente pour donner une seconde chance aux joueurs malchanceux.  
+La détermination permet plusieurs choses, elle est présente pour donner une seconde chance aux joueurs malchanceux.  
 
 Un point de détermination permet de :  
 - Regagner 1D6 point de vie si le joueur passe en dessous de 0
