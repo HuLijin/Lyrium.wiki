@@ -45,11 +45,11 @@ Avantages :
 - Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils y sont insensibles, aucuns dégâts de sorts du domaine de l'arcane ne peut leur infliger des dégâts.  
 - Absence d'émotions : Les homoncules ne possèdent pas d'émotions, il est donc impossible d'agir sur ceux-ci, mais le personnage reste sujet a la démoralisation, et pourra toujours être sujet au test d'épuisement mental. 
 
-
 Prérequis : 
 - Les Homoncules sont par nature moins attachés au monde et de ce fait ils commencent la partie avec un 4 en volonté au lieu d'un 5
 - Les Homoncules sont par nature des des puits de connaissances, ils commencent la partie avec un 6 en mémoire au lieu d'un 5
- 
+- Absence de besoins vitaux, les Homoncules n'ont pas besoin de se nourrir ni de dormir, cependant une periode d'inactivité leur est essentiel pour récupérer leur énergie. la régénération de PM/PF se fait normalement.
+- Contact mortel : mercure, en contact de mercure les homoncules fondent, si un homoncule devais entrer en contact avec du mercure, il doit faire un test de Constitution opposé a un degré de difficulté de 18, sinon il se dissous et meurt. 
 
 ##### Les Non morts
 (peuvent mourir et réssuciter mais perdent la mémoire)
