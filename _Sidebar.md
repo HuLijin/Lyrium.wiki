@@ -36,6 +36,9 @@
 * [Précis d'arts martiaux](arts_martiaux_grimoire)
 * [Bestiaire](monstres_grimoire)
 
+## Règles supplémentaires
+* [Règles de jeu](regles_de_jeu)
+
 ## Liens utiles
 
 * [Cimetière des PJ](cimetiere)
