@@ -42,9 +42,14 @@ Prérequis :
 Un etre magique d'une incroyable puissance magique vis a l’extrême nord du royaume de Val, entouré de ses serviteur il patiente et observe le monde. Ses serviteurs, les homoncules sont des êtres très semblables aux humains, excepté le fait qu'ils soit incapables d'utiliser l'arcane et en sont également insensible. Ils n'ont besoin ni de manger ni de dormir mais en contrepartie ils ne doivent jamais etre exposés a du mercure, ce qui les fait fondre instantanément. 
 
 Avantages : 
-- Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils sont insensibles 
-- Absence d'émotions : 
+- Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils y sont insensibles, aucuns dégâts de sorts du domaine de l'arcane ne peut leur infliger des dégâts.  
+- Absence d'émotions : Les homoncules ne possèdent pas d'émotions, il est donc impossible d'agir sur ceux-ci, mais le personnage reste sujet a la démoralisation, et pourra toujours être sujet au test d'épuisement mental. 
+- 
+
 Prérequis : 
+- Les Homoncules sont par nature moins attachés au monde et de ce fait ils commencent la partie avec un 4 en volonté au lieu d'un 5
+- Les Homoncules sont par nature des des puits de connaissances, ils commencent la partie avec un 6 en mémoire au lieu d'un 5
+ 
 
 ##### Les Non morts
 (peuvent mourir et réssuciter mais perdent la mémoire)
