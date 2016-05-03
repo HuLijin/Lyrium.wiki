@@ -44,7 +44,7 @@ Un etre magique d'une incroyable puissance magique vis a l’extrême nord du ro
 Avantages : 
 - Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils y sont insensibles, aucuns dégâts de sorts du domaine de l'arcane ne peut leur infliger des dégâts.  
 - Absence d'émotions : Les homoncules ne possèdent pas d'émotions, il est donc impossible d'agir sur ceux-ci, mais le personnage reste sujet a la démoralisation, et pourra toujours être sujet au test d'épuisement mental. 
-- 
+
 
 Prérequis : 
 - Les Homoncules sont par nature moins attachés au monde et de ce fait ils commencent la partie avec un 4 en volonté au lieu d'un 5
