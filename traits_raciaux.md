@@ -22,24 +22,29 @@ Avantages :
 Prérequis :  
 - Les ondins ne peuvent vivre sans eau, le désavantage "Trouble du comportement" est requis pour jouer cette race. Les ondins ne supportent pas d'avoir la peau sèche, ils s'aspergent régulièrement d'eau lorsqu'ils sont a l'air libre. c'est un trait qu'ils gardent même s'ils changent de forme. 
 - Les ondins sont plus agiles que les humains, ils commencent donc avec un 6 au lieu d'un 5 en Agilité
-- Les ondins sont un peuple plus primitif que les humains, ils commencent donc avec un 4 au lieu d'un 5 en Memoire 
-- Les Ondines sont cappable de changer de forme tres facilement, on considère donc l'avantage ascendance pour les sorts de changement de forme.
+- Les ondins sont un peuple plus primitif que les humains, ils commencent donc avec un 4 au lieu d'un 5 en Mémoire 
+- Les Ondines sont capable de changer de forme très facilement, on considère donc l'avantage ascendance pour les sorts de changement de forme.
 
 ##### Les Fées
 Les fées sont un peuple de petite taille, créé par Gaïa en même temps que les animaux et les plantes. Les fées sont en général craintives mais espiègles, elles n'aiment pas être aperçues des humains car on donne souvent la réputation a leur chair de guérir les maladies ( ce qui est absolument faux ), cette réputation est surement due a une mauvaise blague.
 Les fées sont capable de léviter, les légendes racontent qu'elles ont des ailes mais c'est en réalité faux. En général elles détestent s'approcher des humains mais certaines peuvent se lier d'amitié avec des humains qui n'ont pas de mauvaises intentions a leurs égards. Il y a autant de femmes que d'hommes mais la différence est subtile aussi on préfère se référer aux fées comme un peuple purement féminin, les mâles étant atrocement androgynes. 
 
 Avantages :  
-- Lévitation
-- Sens de la nature 
+- Lévitation : Les fées peuvent léviter au dessus du sol. Dans certaines condition un test d'endurance ou d'acrobatie peut être demandé. 
+- Sens de la nature : Les fées ressentent naturellement les émotions des animaux, dans certains cas elles peuvent sonder l'esprit d'un animal pour connaitre son état d'esprit. 
 Prérequis :  
-- moins - force (capée a 4) 
-- plus ++ agilité 
-- Phobie : peur de la foule. 
-- petite taille
+- Les fées sont des êtres fragiles, elles commence donc avec 4 en force au lieu de 5
+- Les fées sont très rusées et leur esprit espiègle est bien supérieur aux humains, elles commencent donc avec 6 en intelligence au lieu de 5. 
+- La phobie "peur de la foule" est obligatoire, mais ne s'applique que aux foules d'etres humains. 
+- Les fées sont des êtres de petite taille, mesurant entre 50 et 70 cm de haut. 
 
 ##### Les Homoncules
-(création de l'archimage)
+Un etre magique d'une incroyable puissance magique vis a l’extrême nord du royaume de Val, entouré de ses serviteur il patiente et observe le monde. Ses serviteurs, les homoncules sont des êtres très semblables aux humains, excepté le fait qu'ils soit incapables d'utiliser l'arcane et en sont également insensible. Ils n'ont besoin ni de manger ni de dormir mais en contrepartie ils ne doivent jamais etre exposés a du mercure, ce qui les fait fondre instantanément. 
+
+Avantages : 
+- Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils sont insensibles 
+- Absence d'émotions : 
+Prérequis : 
 
 ##### Les Non morts
 (peuvent mourir et réssuciter mais perdent la mémoire)
