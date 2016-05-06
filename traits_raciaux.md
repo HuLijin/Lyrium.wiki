@@ -17,8 +17,9 @@ Contrairement aux humains les Ondins sont tous plus ou moins capables d'utiliser
 Les femmes Ondins ont la particularité de pouvoir changer facilement de forme, du a la proximité de leur espèce avec le domaine magique de l'eau. Elles sont plutôt rares mais en général elles occupent de grandes places dans les tribus, souvent de grandes prêtresses ou des sages reconnues. 
 
 Avantages : 
-- Vision dans le noir
-- Respiration aquatique
+- Vision dans le noir, les ondins peuvent voir dans le noir a la condition qu'il ne soit pas un noir magique. 
+- Respiration aquatique, les ondins respirent aussi bien sous l'eau qu'a la surface. 
+
 Prérequis :  
 - Les ondins ne peuvent vivre sans eau, le désavantage "Trouble du comportement" est requis pour jouer cette race. Les ondins ne supportent pas d'avoir la peau sèche, ils s'aspergent régulièrement d'eau lorsqu'ils sont a l'air libre. c'est un trait qu'ils gardent même s'ils changent de forme. 
 - Les ondins sont plus agiles que les humains, ils commencent donc avec un 6 au lieu d'un 5 en Agilité
@@ -52,7 +53,14 @@ Prérequis :
 - Contact mortel : mercure, en contact de mercure les homoncules fondent, si un homoncule devais entrer en contact avec du mercure, il doit faire un test de Constitution opposé a un degré de difficulté de 18, sinon il se dissous et meurt. 
 
 ##### Les Non morts
-(peuvent mourir et réssuciter mais perdent la mémoire)
+Les non-morts sont une énigme, lorsqu'un humain meurt de façon violente il peut être amené a devenir un non-mort, c'est a dire que ce dernier se voit dans l'incapacité de mourir. Le mécanisme reste très peu connu, on dit que si l’âme refuse de quitter le corps c'est parce qu'il reste au non-mort encore des choses importantes a faire. 
+Malgré le fait qu'ils ne puissent pas mourir, leur sort n'est pas enviable, car a chaque fois que le non-mort est soumis a la mort il perd une partie de ses souvenirs, jusqu’à devenir une loque sans aucune volonté. 
+
+Avantages : 
+Régénération post-mortem, le corps du non-mort se régénère très lentement, l’âme du personnage rassemble son corps. Il récupère donc ses points de vies au rythme d'une intensité par jour et par dé de pouvoir. En contrepartie il ne peut régénérer ses points de vie autrement.  
+Résistance au critiques accrus,  
+
+Prérequis : 
 
 ##### Les Gobelins
 (peuple shamanique, les chefs de guerre sont appelés Orks) 
