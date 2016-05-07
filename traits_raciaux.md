@@ -40,16 +40,16 @@ Prérequis :
 - Les fées sont des êtres de petite taille, mesurant entre 50 et 70 cm de haut. 
 
 ##### Les Homoncules
-Un etre magique d'une incroyable puissance magique vis a l’extrême nord du royaume de Val, entouré de ses serviteur il patiente et observe le monde. Ses serviteurs, les homoncules sont des êtres très semblables aux humains, excepté le fait qu'ils soit incapables d'utiliser l'arcane et en sont également insensible. Ils n'ont besoin ni de manger ni de dormir mais en contrepartie ils ne doivent jamais etre exposés a du mercure, ce qui les fait fondre instantanément. 
+Un etre magique d'une incroyable puissance magique vis a l’extrême nord du royaume de Val, entouré de ses serviteur il patiente et observe le monde. Ses serviteurs, les homoncules sont des êtres très semblables aux humains, excepté le fait qu'ils soit incapables d'utiliser l'arcane et en sont également insensible. Ils n'ont besoin ni de manger ni de dormir mais en contrepartie ils ne doivent jamais être exposés a du mercure, ce qui les fait fondre instantanément. 
 
 Avantages : 
-- Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils y sont insensibles, aucuns dégâts de sorts du domaine de l'arcane ne peut leur infliger des dégâts.  
+- Magie étanche : Les Homoncules sont incapables d'utiliser le domaine de l'arcane mais en contrepartie ils y sont insensibles, aucuns sorts du domaine de l'arcane ne peut les affecter.  
 - Absence d'émotions : Les homoncules ne possèdent pas d'émotions, il est donc impossible d'agir sur ceux-ci, mais le personnage reste sujet a la démoralisation, et pourra toujours être sujet au test d'épuisement mental. 
 
 Prérequis : 
 - Les Homoncules sont par nature moins attachés au monde et de ce fait ils commencent la partie avec un 4 en volonté au lieu d'un 5
 - Les Homoncules sont par nature des des puits de connaissances, ils commencent la partie avec un 6 en mémoire au lieu d'un 5
-- Absence de besoins vitaux, les Homoncules n'ont pas besoin de se nourrir ni de dormir, cependant une periode d'inactivité leur est essentiel pour récupérer leur énergie. la régénération de PM/PF se fait normalement.
+- Absence de besoins vitaux, les Homoncules n'ont pas besoin de se nourrir ni de dormir, cependant une période d'inactivité leur est essentiel pour récupérer leur énergie. la régénération de PM/PF se fait normalement.
 - Contact mortel : mercure, en contact de mercure les homoncules fondent, si un homoncule devais entrer en contact avec du mercure, il doit faire un test de Constitution opposé a un degré de difficulté de 18, sinon il se dissous et meurt. 
 
 ##### Les Non morts
@@ -57,10 +57,15 @@ Les non-morts sont une énigme, lorsqu'un humain meurt de façon violente il peu
 Malgré le fait qu'ils ne puissent pas mourir, leur sort n'est pas enviable, car a chaque fois que le non-mort est soumis a la mort il perd une partie de ses souvenirs, jusqu’à devenir une loque sans aucune volonté. 
 
 Avantages : 
-Régénération post-mortem, le corps du non-mort se régénère très lentement, l’âme du personnage rassemble son corps. Il récupère donc ses points de vies au rythme d'une intensité par jour et par dé de pouvoir. En contrepartie il ne peut régénérer ses points de vie autrement.  
-Résistance au critiques accrus,  
+
+-Régénération post-mortem, le corps du non-mort se régénère très lentement, l’âme du personnage rassemble son corps. Il récupère donc ses points de vies au rythme d'une intensité par jour et par dé de pouvoir. En contrepartie il ne peut régénérer ses points de vie autrement.  
+-Résistance aux critiques accrue, les non-morts ne ressentent pas la douleur comme les humains, ils sont donc moins sensibles aux critiques physiques, la résistance aux critiques est augmentée d'un point tous les deux niveaux. 
 
 Prérequis : 
+- Pour devenir un non-mort il faut être humain.
+- Les caractéristiques physiques sont les mêmes que pour les humains.
+- A chaque fois qu'un non-mort doit mourir, il perd un point de mémoire a la place, il perd donc un point de manouevre. De plus il lui est impossible d'augmenter son score de mémoire en montant de niveau.
+- Les non-morts ont mauvaise réputation, ils ne sont pas les bienvenus dans les villes en général. 
 
 ##### Les Gobelins
 (peuple shamanique, les chefs de guerre sont appelés Orks) 
