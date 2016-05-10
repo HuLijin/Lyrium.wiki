@@ -1,17 +1,31 @@
 #  La création de personnage
 
+La création du personnage suit l'ordre des rubriques présentées sur la [feuille de personnage](feuille-de-personnage). 
+
+La feuille de personnage se présente sous la forme d'un petit livret A5, avec la page de garde (**recto**) qui contient toutes les informations définissant le personnage, la **double page centrale** qui contient l'essentiel des données nécessaires pour participer à l'aventure et la quatrième de couverture (**verso**) qui contient la liste des sorts du personnage.
+
 ###### Accès rapide
-* [Personnalité et Race](personnage_creation#one-donner-une-ébauche-de-personnalité-à-son-personnage)
-* [Caractéristiques principales](personnage_creation#two-caractéristiques-principales)
-* [Caractéristiques secondaires](personnage_creation#three-caractéristiques-secondaires)
-* [Jauges de PV, PF, PM](personnage_creation#four-les-jauges-sauf-la-corruption)
-* [Compétences](personnage_creation#five-choix-des-compétences)
-* [Points de manoeuvre](personnage_creation#dépenser-les-points-de-manoeuvre)
-    * [Manoeuvres](personnage_creation#six-les-manoeuvres)
-    * [Sorts](personnage_creation#six-les-sorts)
-* [Avantages/désavantages et traits raciaux](personnage_creation#eight-avantages-et-désavantages)
-* [Corruption](personnage_creation#nine-la-corruption)
-* [Équipement](personnage_creation#keycap_ten-léquipement)
+* **recto**
+    * définition du concept (nom et description)
+    * choix avantages/désavantages
+    * calcul stat principales
+    * définition niveau de corruption
+    * calcul des jauges
+    * l'inventaire est laissé de coté jusqu'à la fin
+* **double page centrale**
+    * reporter jauges max (coin haut droit)
+    * calcul des stats de combat
+    * calcul des compétences
+    * détermination des points de manoeuvre et leur répartition entre manoeuvres, maitrises d'arme et sorts
+    * choix des manoeuvres
+    * choix des maitrises d'arme
+    * choix/création des armes
+    * choix/création des armures
+* **verso**
+    * création des sorts
+    * reporter les sorts les plus utilisés en page 2 (coin bas droit)
+* **recto**
+    * choix des objets à emporter dans l'inventaire
 
 _Note_ : :sparkles: marque les modifications à apporter à la [feuille de personnage](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing) en montant de niveau.
 
