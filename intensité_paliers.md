@@ -146,8 +146,23 @@ Pour lancer un sort, en général une attaque mentale, sans se faire repérer, i
 
 1 Evocation
 -> l'évocation est un type de sort qui ne s'inscrit pas dans la durée, une boule de feu, une explosion, un soin etc ...
+Les paliers d'intensités s'appliquent normalement
+
 2 Convocation
--> voir convocation objet/serviteur/Es
+-> voir convocation objet/serviteur/Esprit magique 
+Les paliers d'intensités sont spécifiques, voir section convocation.
 3 Manipulation
+-> Manipule la matière sans changer son essence 
+Ne peut causer de dégats physique (sinon c'est de l'évocation) 
 4 Transformation
+-> Manipule l'essence sans changer la forme
+3 règles : 
+- la transformation ne nécessite pas de durée, elle est permanante.
+- la transformation ne cause ni dégats, ni malus, ne peut pas tuer (sinon c'est de l'évocation).
+- la transformation est toujours réversible par le sort qui l'a causé.
+
 5 Divination
+-> permet les détections, augmente les connaissances
+Augmente les connaissances uniquement
+les durées sont augmentées d'un palié (1 D6 au lieu d'1D4 au premier palier etc) 
+les distances sont triplées 1 It distance pour divination = 12 m 
