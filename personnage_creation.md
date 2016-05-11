@@ -27,7 +27,7 @@ La feuille de personnage se présente sous la forme d'un petit livret A5, avec l
 * **recto**
     * choix des objets à emporter dans l'inventaire
 
-_Note_ : :sparkles: marque les modifications à apporter à la [feuille de personnage](https://docs.google.com/spreadsheets/d/1YUr_Xqs6z3qlYUw19NXzdJyp8tlga1vs9P6EWX9aHwQ/edit?usp=sharing) en montant de niveau.
+_Note_ : un guide de création de personnage est disponible [ici ](https://docs.google.com/document/d/1dsmrYUtFN0Z_VVn4XoIUjXFhPl_JrxKGjZ_4C6hMr84/edit?usp=sharing)(en cours de rédaction). Il est plus complet et il est illustré avec un exemple de personnage.
 
 ##  :one: Donner une ébauche de personnalité à son personnage
 
