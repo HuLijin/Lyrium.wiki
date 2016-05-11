@@ -15,3 +15,6 @@ Un point de détermination permet de :
 Le total des points de déterminations sont connus du maître du jeu uniquement, ils se récupèrent une fois la séance finie. 
 
 **La montée de niveau alternative**
+**Maîtrise d'arme**
+Pour chaque point investi dans une maîtrise d'arme, un bonus de 1 point a la visée est attribué.  
+
