@@ -153,11 +153,14 @@ Les paliers d'intensités s'appliquent normalement
 2 Convocation
 -> voir convocation objet/serviteur/Esprit magique 
 Les paliers d'intensités sont spécifiques, voir section convocation.
+
 3 Manipulation
 -> Manipule la matière sans changer son essence 
 Ne peut causer de dégats physique (sinon c'est de l'évocation) 
+
 4 Transformation
 -> Manipule l'essence sans changer la forme
+
 3 règles : 
 - la transformation ne nécessite pas de durée, elle est permanante.
 - la transformation ne cause ni dégats, ni malus, ne peut pas tuer (sinon c'est de l'évocation).
