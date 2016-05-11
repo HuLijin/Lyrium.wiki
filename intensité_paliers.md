@@ -144,6 +144,8 @@ Cet effet ne s’applique pas aux sorts de zone. Il est impossible de superposer
 Pour lancer un sort, en général une attaque mentale, sans se faire repérer, il est possible d’ajouter des intensités de camouflage pour rendre le sort moins facile à détecter par un mage avisé. Chaque intensité dépensée augmente de 1 le DD de détection du sort.
 
 
+***
+
 1 Evocation
 -> l'évocation est un type de sort qui ne s'inscrit pas dans la durée, une boule de feu, une explosion, un soin etc ...
 Les paliers d'intensités s'appliquent normalement
