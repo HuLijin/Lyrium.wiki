@@ -29,33 +29,31 @@ La feuille de personnage se présente sous la forme d'un petit livret A5, avec l
 
 _Note_ : un guide de création de personnage est disponible [ici ](https://docs.google.com/document/d/1dsmrYUtFN0Z_VVn4XoIUjXFhPl_JrxKGjZ_4C6hMr84/edit?usp=sharing)(en cours de rédaction). Il est plus complet et il est illustré avec un exemple de personnage.
 
-##  :one: Donner une ébauche de personnalité à son personnage
+## Guide rapide de création de personnage et de montée de niveau
 
-Cette étape est facultative. Il est possible d'assigner un [domaine de magie](magie_domaines) à un personnage, en fonction de sa personnalité.
+Ce guide a pour vocation de rappeler le nombre de points alloués à la création et à la montée de niveau. Il suit l'ordre des rubriques de la feuille de personnage.
 
-> Yeoun a été prévue pour être une humaine solitaire, posée et réfléchie. Elle n'a pas un mauvais fond mais elle n'est pas à l'aise avec les autres et parait hautaine. Si on la contrarie, elle peut se montrer particulièrement insolente pour manifester son agacement. Elle n'agira pas pour autant de manière impulsive. Au contraire, on pourrait lui reprocher de prendre trop de temps à réfléchir aux conséquences d'actions qu'elle ne fera jamais...  
-Une personne dotée d'un tel caractère est naturellement attirée par le domaine de l'eau.
+#### Recto
+|Section|Création de personnage|Montée de niveau|
+|:--:|---|---|
+|Nom| | |
+|Description|Concept du personnage, portrait physique et/ou mental| |
+|Avantages et désavantages|**2 points** à la création du personnage, un avantage coûte des points, un désavantage donne des points| |
+|Affinité élémentaire|(optionnel) compatible avec le caractère du personnage ou sa magie élémentaire (par défaut : Arcane)| |
+|Statistiques principales|Méthode : de base chaque caractéristique vaut 5, **2 points supplémentaires** à répartir librement, puis possibilité d'enlever un point d'une caractéristique et l'ajouter à une autre, quatre fois. Les statistiques finales doivent être comprises entre 3 et 7.|**1 point supplémentaire pour chaque niveau multiple de 3**. Une caractéristique ne peut pas dépasser 9.|
+|Points de corruption|valeur aléatoire entre 10 et 20, sauf pour les Coeurs Purs (0) et les Corrompus (50+)| |
+|Jauges|Méthode : calculer la somme des caractéristiques pour chacune des jauges, puis répartir librement **45 points de base** entre les trois jauges, puis calculer le total|**15 points de base** à répartir librement|
 
-C'est aussi le moment de se pencher sur la [race](traits_raciaux) de son personnage. Le plus souvent, le personnage sera un [humain](traits_raciaux#les-humains). Si ce n'est pas le cas, lire le descriptif des races permettra d'affiner l'apparence et la personnalité du personnage.
+#### Double page centrale
 
-##  Les caractéristiques
+|Section|Création de personnage|Montée de niveau|
+|:--:|---|---|
+|Caractéristiques de combat|Méthode : calculer le score de chacune des caractéristiques, 1 dé de base pour chaque caractéristique, puis répartir librement **4 dés supplémentaires** entre les trois caractéristiques|**2 dés supplémentaires** à répartir librement|
 
-### :two: Caractéristiques principales
 
-Tout personnage commence avec 5 points dans chacune des caractéristiques principales. Il a **deux points** à répartir librement.
 
-:exclamation: **Attention aux prérequis de caractéristiques pour jouer certaines races.**
 
-> Yeoun est naturellement dotée d'un cerveau performant, une des raisons qui l'ont amenée à s'intéresser à la magie. Ses statistiques de base sont 6 en INT et en MEM et 5 pour les autres.
 
-Puis le personnage peut choisir jusqu'à quatre traits de caractères : un trait de caractère modifie deux caractéristiques principales en ajoutant un point à l'une et enlevant un point à l'autre. Chaque trait de caractère doit être justifié dans le background du personnage.
-
-:exclamation: **À l'issue de cette opération, les caractéristiques doivent toutes êtres comprises entre 3 et 7.**
-
-> Yeoun a toujours été de nature solitaire. Jouer avec les autres enfants ne l'a jamais spécialement intéressée. Elle préférait de loin étudier seule (+1 MEM et +1 INT). Ses parents, fiers de la grande intelligence de leur fille, la traitaient comme une petite princesse, lui évitant au maximum les tâches domestiques (-1 FOR) et la protégeant de situations de stress (-1 VOL). Certes, Yeoun est aujourd'hui une lanceuse de sorts assez compétente, mais elle est devenue une adulte distante et hautaine, peu douée pour les relations sociales. Pour tout avouer, elle sait se montrer franchement pénible.  
-Au niveau des chiffres, ceci se traduit par 4 en FOR et VOL, 5 en AGI, CON et CHA et 7 en INT et MEM.
-
-:sparkles: **À chaque montée de niveau, si le niveau est un multiple de 3, le personnage gagne 1 point de caractéristique principale.**
 
 ### :three: Caractéristiques secondaires
 
