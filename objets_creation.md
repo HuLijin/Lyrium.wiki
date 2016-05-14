@@ -22,7 +22,7 @@ On passe maintenant à la création physique de l’objet. Le personnage effectu
 |Qualité|Cassé|Médiocre|Moyen|Bon|Excellent|Légendaire|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 |**Marge au DDF**|-6 et moins|-5 à -1|0 à 4|5 à 9|10 à 14|15 et plus|
-|**Solidité**|-6|-3|0|+3|+6|+9|
+|**Solidité**|-12|-6|0|+6|+12|+18|
 
 La solidité est également déterminée par les matériaux choisis. Par ailleurs, la difficulté à travailler le matériau en question modifie le DDF de l’objet, en l’abaissant pour les matériaux les plus simples à travailler ou en l’augmentant pour les matériaux les plus complexes à travailler.
 
