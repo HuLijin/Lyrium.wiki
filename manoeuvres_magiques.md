@@ -87,3 +87,11 @@ Dissipation de zone (action simple)
 * Condition : le personnage doit se tenir dans la zone pour pouvoir la dissiper.
 * Test : jet de défense
 * Bonus : +1 dé de défense utilisable pour cette manoeuvre par point investi, n’augmente pas le total naturel de dés de défenses disponibles du personnage.
+
+---
+Réduction de fumble
+Réduit de 1 palier pour les fumbles par point investi dans cette manoeuvre
+
+---
+anulation d'échec 
+Dépense un dé de pouvoir pour anuler un fumble, 1 dé point par dé investi. 
