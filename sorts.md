@@ -45,3 +45,5 @@ Ils sont présents pour permettre d’équilibrer les sorts.
 Linker la table de la [convocation](convocation)
 Linker la table des sorts communs
 Linker la table des tours de passe passe
+
+Lorsque l'on lance un sort avec succès, il est rendu au lanceur de sort la moitié de la marge de réussite en temps que PM. 
