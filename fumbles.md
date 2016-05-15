@@ -1,4 +1,4 @@
-Lors d’un échec magique ( un 1 naturel sur un lancé de dé pour un sort) on déclenche un fumble, ce dernier a des conséquences imprévisible, pour représenter cela on lance un D10 et on se reporte a la table suivante.
+Lors d’un échec magique ( un 1 naturel sur un lancé de dé pour un sort) on relance le dé, et sur un trois ou moins on déclanche un fumble, ce dernier a des conséquences imprévisible, pour représenter cela on lance un D10 et on se reporte a la table suivante.
 
 1 Il ne se passe rien 
 
@@ -21,3 +21,4 @@ Lors d’un échec magique ( un 1 naturel sur un lancé de dé pour un sort) on 
 10 Un effet entropique majeur a lieu, la réalité est modifiée a grande échelle, entrainant des conséquences graves voir catastrophiques ( une attaque de monstres sur une grande citée, la libération d’une Engeance, un cataclysme tuant des milliers de personnes )
 On réduit de deux paliers les fumbles causés par des tours de passe passe et d’un palier les sorts qui manipulent moins de 10 intensitées. 
 Généralement les grandes villes sont protégées des effets entropiques par des moyens magiques.
+
