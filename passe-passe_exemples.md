@@ -5,29 +5,30 @@ Les tours de passe passe coûtent 2 PM et n'ont pas besoin de dés pour être je
 Exemples de tour de passe passe : 
 
 Air : 
-+
-+
-+
++ brise
++ étincelles
++ conseil
 
 Eau : 
 + Création d'eau : crée un petit volume d'eau potable ( environ 10 litres )
-+
-+
++ Geler
++ vaporiser
 
 Feu
 + Flammèche : crée une petite flamme dans le creux de la main, agis comme la flamme d'un briquet. 
-+
-+
++ Calmer : 
++ effrayer : 
+
 
 Terre
-+
-+
-+
++ 
++ Germination
++ Espoir : rends 2 PM a un personnage et soigne 
 
 Arcane
 +
-+
-+
++ hasard
++ Gné ? 
 
 Temps
 +
