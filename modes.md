@@ -1,6 +1,11 @@
 # Modes
 
-## Modes physiques
+###### Accès rapide
+* modes physiques : mode [tranchant](#mode-tranchant), mode [contondant](#mode-contondant), mode [perforant](#mode-perforant)
+* modes magiques : mode [chaleur](#mode-chaleur), mode [gel](#mode-gel), mode [énergie](#mode-énergie)
+* [malus de sort](#malus-de-sort)
+
+## Liste des modes
 
 ##### Mode tranchant
 
@@ -41,8 +46,6 @@ Critique majeur : **Paralysie**
 
 ---
 
-## Modes magiques
-
 ##### Mode chaleur
 
 Critique mineur : **Brûlure légère**
@@ -82,6 +85,17 @@ Critique majeur : **Silence**
 
 ---
 
-## Malus de sort
+##### Malus de sort
 
-:grey_exclamation: expliquer/rappeler ce cas particulier ici
+Lien vers le [palier de malus](intensite_paliers_malus)
+
+Critique mineur : **Malus sérieux**
+* _Effet :_ le personnage applique un malus de -1 à toutes ses actions. De plus, un test de CON ou de VOL est requis, si la cible échoue, elle passe son tour.
+* _Guérison :_ s'estompe en 1D10 tours 
+* _Évolution :_ _pas d'évolution_
+
+Critique majeur : **Malus grave**
+* _Effet :_ le personnage applique un malus de -3 à toutes ses actions. De plus, un test de CON ou de VOL est requis, si la cible échoue, elle passe son tour.
+* _Guérison :_ le personnage doit recevoir un soin de 8 intensités minimum
+
+---
