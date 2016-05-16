@@ -1,15 +1,14 @@
 # Lyrium
 
-Idées en vrac : 
-* système simplifié pour les tests
-* création de persos non aléatoire
-* pas de restrictions de classes
-* création libre de sorts
-* prise en compte de l'expérience et du savoir-faire dans les tests
-* gestion de ressources habituelles (PV, PM, PF)
-* gestion de ressources moins courantes (réserve de dés)
-* compétences suffisamment génériques pour s'adapter à différents mondes
-* système de dommages basé sur des critiques
-* système utilisant à peu près tous les dés existants
+## Idées principales
+* Système de tests basé sur le D10 qui prend en compte l'expérience du personnage
+* Création de personnages très libre, sans classes prédéfinies
+* Système de création de sorts et d'objets (artisanat) basé sur des propriétés à ajouter
+* Combats tactiques basés sur la gestion de coups critiques
+* Un monde complet en construction
 
-Le tout à classer, hiérarchiser et développer
+|Création de personnage|Création de sorts|Création d'objets|
+|---|---|---|
+|Feuille de personnage (tableur), feuille de rencontre|Tableur|Tableur|
+|Guide de création de personnage (version complète imprimable)|Guide de création de sorts|Guide de l'artisanat|
+|Caractéristiques (primaires, secondaires, jauges, jauge de corruption), avantages et inconvénients, manoeuvres|Domaines et sous-domaines, écoles de magie, média, types de sorts, intensités|Tables des armes, des armures et des objets|
