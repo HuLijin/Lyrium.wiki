@@ -62,7 +62,7 @@ Les dégats c'est forcément de l'évocation
 
 Les sorts qui n’utilisent pas d’intensités sont appelé des tours de passe-passe, ces derniers ne peuvent pas affecter ce qu’affecte normalement une intensité. Les intensités fonctionnent par palier sauf si le contraire est précisé. 
 
-Les différents [paliers d'intensités](intensité_paliers) sont : les dégâts, la matière, les malus ou les bonus, la durée, la distance, la température, la taille, le camouflage et quelques autres.  
+Les différents [paliers d'intensités](intensite_paliers) sont : les dégâts, la matière, les malus ou les bonus, la durée, la distance, la température, la taille, le camouflage et quelques autres.  
 Ils sont présents pour permettre d’équilibrer les sorts.
 
 Linker la table de la [convocation](convocation)  
