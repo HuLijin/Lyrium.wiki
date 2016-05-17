@@ -132,3 +132,12 @@ Note : pour détruire un mur le test de maestria n'est pas nécessaire, néanmoi
 * Effet : permet au personnage d'arracher les membres de ses adversaires.
 * Test : en premier, MAE contre MAE, en deuxième, test de puissance. La manoeuvre est réussie si la marge est supérieure à 5. Sinon, si le test de puissance est réussi, appliquer la manoeuvre Maîtriser.
 * Bonus : +1 au test de puissance par point investi
+
+---
+#####  Tenir a distance
+(action simple)
+* Prérequis : Arme longue, mode perçant requis
+* Coût : 1 PF
+* Effet :  Le personnage tient a distance un adversaire, ce qui lui permet de ne pas être attaqué par ce dernier. 
+* Condition : Test de MAE contre MAE, si le test est réussi, la cible ne peut pas attaquer le lanceur
+* Bonus : +1 au test de MAE, a 5 point investi une cible supplémentaire 
