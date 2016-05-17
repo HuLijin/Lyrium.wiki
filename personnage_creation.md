@@ -5,13 +5,6 @@ La création du personnage suit l'ordre des rubriques présentées sur la [feuil
 La feuille de personnage se présente sous la forme d'un petit livret A5, avec la page de garde (**recto**) qui contient toutes les informations définissant le personnage, la **double page centrale** qui contient l'essentiel des données nécessaires pour participer à l'aventure et la quatrième de couverture (**verso**) qui contient la liste des sorts du personnage.
 
 ###### Accès rapide
-* **recto**
-    * définition du concept (nom et description)
-    * choix avantages/désavantages
-    * calcul stat principales
-    * définition niveau de corruption
-    * calcul des jauges
-    * l'inventaire est laissé de coté jusqu'à la fin
 * **double page centrale**
     * reporter jauges max (coin haut droit)
     * calcul des stats de combat
@@ -27,22 +20,26 @@ La feuille de personnage se présente sous la forme d'un petit livret A5, avec l
 * **recto**
     * choix des objets à emporter dans l'inventaire
 
-_Note_ : un guide de création de personnage est disponible [ici ](https://docs.google.com/document/d/1dsmrYUtFN0Z_VVn4XoIUjXFhPl_JrxKGjZ_4C6hMr84/edit?usp=sharing)(en cours de rédaction). Il est plus complet et il est illustré avec un exemple de personnage.
+## Synthèse de création et de montée de niveau
 
-## Guide rapide de création de personnage et de montée de niveau
+Cette synthèse a pour vocation de rappeler le nombre de points alloués à la **création du personnage** et à la **montée de niveau**. Elle suit l'ordre de remplissage des rubriques de la feuille de personnage.
 
-Ce guide a pour vocation de rappeler le nombre de points alloués à la création et à la montée de niveau. Il suit l'ordre des rubriques de la feuille de personnage.
+Un guide de création de personnage en version imprimable et plus détaillé est disponible [ici](https://docs.google.com/document/d/1dsmrYUtFN0Z_VVn4XoIUjXFhPl_JrxKGjZ_4C6hMr84/edit?usp=sharing)(en cours de rédaction). Il est illustré avec l'exemple de Yeoun, l'archère du froid changeforme.
 
 #### Recto
+
+Cette page sert à voir en un coup d'oeil le concept de votre personnage, ses principales forces et faiblesses, son orientation physique ou magique, son niveau de corruption et ce qu'il transporte dans son inventaire.
+
 |Section|Création de personnage|Montée de niveau|
 |:--:|---|---|
-|Nom| | |
-|Description|Concept du personnage, portrait physique et/ou mental| |
-|Avantages et désavantages|**2 points** à la création du personnage, un avantage coûte des points, un désavantage donne des points| |
-|Affinité élémentaire|(optionnel) compatible avec le caractère du personnage ou sa magie élémentaire (par défaut : Arcane)| |
-|Statistiques principales|Méthode : de base chaque caractéristique vaut 5, **2 points supplémentaires** à répartir librement, puis possibilité d'enlever un point d'une caractéristique et l'ajouter à une autre, quatre fois. Les statistiques finales doivent être comprises entre 3 et 7.|**1 point supplémentaire pour chaque niveau multiple de 3**. Une caractéristique ne peut pas dépasser 9.|
-|Points de corruption|valeur aléatoire entre 10 et 20, sauf pour les Coeurs Purs (0) et les Corrompus (50+)| |
-|Jauges|Méthode : calculer la somme des caractéristiques pour chacune des jauges, puis répartir librement **45 points de base** entre les trois jauges, puis calculer le total|**15 points de base** à répartir librement|
+|Nom|**Définition du concept 1/4**<br/>Inscrire le nom dans la case en haut à gauche| |
+|Description|**Définition du concept 2/4**<br/>Décrire le portrait physique et/ou mental du personnage| |
+|Avantages et désavantages|**Définition du concept 3/4**<br/>**2 points** à la création du personnage, un avantage coûte 1 à 3 points, un désavantage donne 1 point| |
+|Affinité élémentaire|**Définition du concept 4/4**<br/>(optionnel) compatible avec le caractère du personnage ou sa magie élémentaire (par défaut : Arcane)| |
+|Statistiques principales|1. de base chaque caractéristique vaut 5<br/>2. **2 points supplémentaires** à répartir librement<br/>3. possibilité d'enlever un point d'une caractéristique et l'ajouter à une autre, quatre fois.<br/> :exclamation: Les statistiques finales doivent être comprises entre 3 et 7.|**1 point supplémentaire pour chaque niveau multiple de 3**.<br/> :exclamation: Une caractéristique ne peut pas dépasser 9.|
+|Points de corruption|valeur aléatoire entre 10 et 20, sauf pour<br/>- les Coeurs Purs (0)<br/>- les Corrompus (50+)| |
+|Jauges|1. calculer la somme des caractéristiques pour chacune des jauges<br/>`Points de vie : CON + FOR + VOL`<br/>`Points de Fatigue physique : CON + AGI + VOL`<br/>`Points de fatigue Mentale : MEM + INT + VOL`<br/>2. répartir librement **45 points de base** entre les trois jauges<br/>3. calculer le total<br/>_Reporter les totaux dans le coin haut droit de la double page centrale_|**15 points de base** à répartir librement|
+|Inventaire|laissé de coté pour le moment| |
 
 #### Double page centrale
 
