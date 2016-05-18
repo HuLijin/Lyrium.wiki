@@ -4,16 +4,18 @@
 
 1. 1 point de solidité = 1 pièce d'or
 1. pour chaque niveau de qualité au-dessus de moyen, le prix de l'objet est doublé
+1. A chaque utilisation normale l'objet il perd un point de solidité. 
 
 ## Objets courants
-* Torche 
-* Lanterne
-* Corde
-* Gourde (en peau)
-* Fiole vide (en verre)
-* Parchemin
-* Livre vierge
-* Encre
+* Torche  5 solidité
+* Lanterne 10 solidité
+* Corde 10 solidité
+* Gourde (en peau) 10 solidité
+* Fiole vide (en verre) 15 solidité (fragile) 
+* Parchemin 5 solidité
+* Livre vierge 20 solidité
+* Encre 2 solidité
+* Plume 1 solidité
 
 ## Objets de voyage
 * Sac à dos
