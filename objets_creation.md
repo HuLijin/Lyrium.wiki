@@ -26,12 +26,13 @@ On passe maintenant à la création physique de l’objet. Le personnage effectu
 
 La solidité est également déterminée par les matériaux choisis. Par ailleurs, la difficulté à travailler le matériau en question modifie le DDF de l’objet, en l’abaissant pour les matériaux les plus simples à travailler ou en l’augmentant pour les matériaux les plus complexes à travailler.
 
+[Table des matériaux](table_materiaux)
+
 |Matériau|Peau|Bois|Os|Pierre|Métal|Alliage|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Mod DDF|-5|-3|0|+2|+5|+10|
 |Solidité|-5|-3|+2|+3|+5|+10|
 
-Ce tableau n'est pas définitif et certainement pas exhaustif. 
 
 ## L'amélioration
 
