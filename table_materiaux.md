@@ -27,3 +27,9 @@
 |Argent|+4|+4|maille ou plaque||Rare|
 |Titane|+5|+7|maille ou plaque|Une plaque sera considéré comme légère; -1 au malus de fatigue sur un échec d'attaque|Très Rare|
 |Ectofer|-5|-5|Maille ou plaque|Imunité a l'arcane (armure); -1 dé de dégât (arme)|Commun|
+
+Rareté : 
+ + Très commun : trouvable dans le commerce, a des pris résonnables
+ + commun : trouvable dans le commerce
+ + Rare : souvent cher dans le commerce et dans les grandes villes 
+ + Très rare : introuvable dans le commerce
