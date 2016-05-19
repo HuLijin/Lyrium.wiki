@@ -19,6 +19,8 @@ Le test peut être réduit (à l'appréciation du MdJ) si le personnage possède
 ## La maîtrise des matériaux
 On passe maintenant à la création physique de l’objet. Le personnage effectue un test d'habileté manuelle dont la difficulté est égale au Degré De Fabrication (DDF) de l'objet. La marge de réussite au test détermine la qualité de l’objet, ce qui se traduit par un gain (ou une perte en cas d’échec) de solidité.
 
+DDF = 10 + modificateur de DDF (matériau) + modificateur lié a la catégorie de l'objet 
+
 |Qualité|Cassé|Médiocre|Moyen|Bon|Excellent|Légendaire|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 |**Marge au DDF**|-6 et moins|-5 à -1|0 à 4|5 à 9|10 à 14|15 et plus|
