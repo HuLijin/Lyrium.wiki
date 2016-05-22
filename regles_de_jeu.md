@@ -26,6 +26,7 @@ Pour chaque point investi dans une maîtrise d'arme, un bonus de 1 point a la vi
 Voici la table des effets obtenus lorsqu'un echec critique de sort est obtenu :
 
 **Mineur**
+
 |Résultat du dé|effet|
 |:---:|:---:|
 |1|Un personnage du groupe gagne un dé de compétence qui ne lui est pas utile (par exemple un Hurl deviens soudainement expert en philatélie)|
