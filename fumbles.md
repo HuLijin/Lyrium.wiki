@@ -19,6 +19,7 @@ Lors d’un échec magique ( un 1 naturel sur un lancé de dé pour un sort) on 
 9 Un effet entropique moyen a lieu, la réalité est modifiée a moyenne échelle, n'entraînant pas de conséquences graves mais pouvant causer un petit cataclysme ( un village voisin a été frappé par une tornade, les chèvres sur quelques kilomètres se transforment en etres magiques d’eau, etc ...)
 
 10 Un effet entropique majeur a lieu, la réalité est modifiée a grande échelle, entrainant des conséquences graves voir catastrophiques ( une attaque de monstres sur une grande citée, la libération d’une Engeance, un cataclysme tuant des milliers de personnes )
-On réduit de deux paliers les fumbles causés par des tours de passe passe et d’un palier les sorts qui manipulent moins de 10 intensitées. 
+
+On réduit d’un palier les sorts qui manipulent moins de 10 intensitées. 
 Généralement les grandes villes sont protégées des effets entropiques par des moyens magiques.
 
