@@ -12,7 +12,7 @@ Lors d’un échec magique ( un 1 naturel sur un lancé de dé pour un sort) on 
 
 6 Le mage se trompe dans son incantation et se brûle gravement lors du lancer du sort, il subit un critique majeur sur le mode de l’arcane (du froid ou de la chaleur si le sort utilisait ses modes a la place) 
 
-7 Un sort aléatoire est lancé a la place du sort initial ( peut causer de la corruption ) 
+7 Un sort aléatoire est lancé a la place du sort initial, de même intensité, il est lancé comme pour le sort initial mais peut être sur un sous-domaine différent mais sur le même domaine. 
 
 8 Un effet entropique mineur a lieu, la réalité est modifiée a petite échelle, n’entrainant pas de conséquences graves mais causant un petit désagrément (exemple un personnage du groupe deviens laid, ou le lanceur du sort devient allergique a la farine, etc … )
 
