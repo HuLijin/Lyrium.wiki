@@ -77,6 +77,12 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : perte de PM réduite de 50% lors d'échec sur les compétences intellectuelles
 
 ---
+##### **Infatigable**
+* _Coût_ : 2
+* _Modificateur_ : Fatigue
+* _Effet_ : Réduit la perte de fatigue physique lors d'échecs sur les attaques physiques de 1 point.
+
+---
 ##### **Immunité à l’alcool**
 * _Coût_ : 1
 * _Modificateur_ : résistances
