@@ -33,3 +33,11 @@ Sens des pièges (passif)
 * Condition : coûte 2 PM par détection
 * Test : (déclenché par le MJ) jet d’ada ?
 * Bonus : +1D10 Ada pour esquiver les pièges par point investi
+
+---
+Coup dans le dos (action complexe)
+* Prérequis : etre dans le dos de son adversaire
+* Coût : 1 PF
+* Effet : Effectue une attaque dans le dos d'un adversaire en visant un point faible. 
+* Test : Un jet de discrétion est opposé a un jet d'attention, si le test est réussi pour le lanceur, il prend par surprise son adversaire et ses dégâts sont doublés. 
+* Bonus : +1 au test de discretion par point investi
