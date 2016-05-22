@@ -12,15 +12,15 @@ Deviner le sort (passif)
 Attaque magique (action simple)
 * Prérequis : aucun
 * Coût : 1 PM
-* Effet : Le personnage peut remplacer un jet d'attaque contre un jet de pouvoir. Le mode de l'attaque correspond au domaine choisi. En terme de jeu, il attaque en utilisant un pouvoir au corps a corps, ce qui équivaut a une arme infligeant des dégâts égaux au niveau du personnage converti en intensité de dégâts (voir table)
-* Bonus : 1 point investi permet d’échanger un dé d’attaque, dans la limite des dés d’attaque disponibles.
+* Effet : Le personnage peut utiliser ses pouvoirs pour attaquer ses ennemis en utilisant de la magie brute, il consomme un jet de Mae mais utilise son score de Pou. Le mode de l'attaque correspond au domaine principal choisi a la création. En terme de jeu, il attaque en utilisant un pouvoir au corps a corps, ce qui équivaut a une arme infligeant des dégâts égaux au niveau du personnage converti en intensité de dégâts (voir table) 
+* Bonus : 1 point investi permet d'effectuer une attaque, dans la limite des dés d’attaque disponibles.
 
 ---
 Parade magique (action simple)
 * Prérequis : aucun
 * Coût : 1 PM
-* Effet : Le personnage peut remplacer un jet de défense contre un jet de pouvoir. En terme de jeu, il se protège en utilisant un pouvoir magique, comme une barrière de terre ou une bourrasque de vent ou encore un bouclier d'arcane, cette capacité n'utilise pas de PM si elle est réussie.
-* Bonus : 1 point investi permet d’échanger un dé de défense, dans la limite des dés de défense disponibles.
+* Effet : Le personnage peut se défendre en utilisant de la magie brute, il consomme un jet de Mae mais utilise son Pou. En terme de jeu, il se protège en utilisant un pouvoir magique, comme une barrière de terre ou une bourrasque de vent ou encore un bouclier d'arcane, cette capacité n'utilise pas de PM si elle est réussie.
+* Bonus : 1 point investi permet d'effectuer une défense, dans la limite des dés de défense disponibles.
 
 ---
 Rituel rapide (action simple)
