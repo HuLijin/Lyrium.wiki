@@ -32,8 +32,8 @@ La solidité est également déterminée par les matériaux choisis. Par ailleur
 
 |Matériau|Tissus|Peau|Bois|Os|Pierre|Métal|Alliage|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Mod DDF|-7|-5|-3|0|+2|+5|+10|
-|Solidité|-7|-5|-3|+2|+3|+5|+10|
+|Mod DDF|-5|-4|-3|0|+2|+5|+10|
+|Solidité|-5|-4|-3|+2|+3|+5|+10|
 
 
 ## L'amélioration
