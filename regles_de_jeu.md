@@ -41,6 +41,7 @@ Voici la table des effets obtenus lorsqu'un echec critique de sort est obtenu :
 |10|Le lanceur est persuadé d’être pourchassé par une licorne violette intangible qui veut l'encorner|
 
 **Moyen**
+
 |Résultat du dé|effet|
 |:---:|:---:|
 |1||
@@ -55,6 +56,7 @@ Voici la table des effets obtenus lorsqu'un echec critique de sort est obtenu :
 |10||
 
 **Majeur**
+
 |Résultat du dé|effet|
 |:---:|:---:|
 |1||
