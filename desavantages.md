@@ -26,8 +26,8 @@ Vice
 1
 PM (et PC)
 Le personnage possède un vice, plus ou moins caché, il doit consommer un produit ou faire une action particulière pour assouvir ses pulsions.
--1 PM par jour où le vice n’est pas assouvi
-Si le vice est particulièrement malsain, des PC peuvent être gagnés.
+-1 PM max par jour où le vice n’est pas assouvi
+Si le vice est particulièrement malsain, des PC peuvent être gagnés. 
 
 Phobie
 1
