@@ -22,10 +22,14 @@ S’il y a égalité, le personnage qui a le plus d’ADA commence. Si c’est e
 Chaque personnage peut se déplacer de 5 mètres par tour.
 
 Le personnage a la possibilité de dépenser une partie de ses dés supplémentaires d’ADA. Il peut avancer de 5 mètres supplémentaires par dé dépensé.
-8.1.3 Déclaration des attaques
-Le personnage peut attaquer autant de fois (actions simples) qu’il a de dés de MAE pendant son tour. En gros : attaque > lance le dé de Mae + le score de Mae + modificateur (visée) 
+
+### Déclaration des attaques
+Le personnage peut attaquer autant de fois (actions simples) qu’il a de dés de MAE pendant son tour.
+
+En gros : attaque > lance le dé de Mae + le score de Mae + modificateur (visée) 
 défense > lance le dé de Mae + le score de Mae 
-ensuite si l’attaque est supérieure a la défense on fait les dégats de l’arme et on calcule la marge, si la marge est suffisante pour faire un critique on en applique les effets. 
+
+Ensuite si l’attaque est supérieure a la défense on fait les dégats de l’arme et on calcule la marge, si la marge est suffisante pour faire un critique on en applique les effets. si le résultat du lanceur est inférieur a celui du défenseur alors c'est un échec. Pour chaque échec le joueur perds un nombre de points de fatigue égal a sa catégorie d'arme. 
 
 Chaque jet de MAE en attaque est opposé à un jet de MAE de la cible en défense. Si jamais le défenseur ne possède plus de dé de MAE, le jet de dé est remplacé par son score de MAE 
 
