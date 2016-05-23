@@ -50,3 +50,5 @@ Illettré
 1
 Le personnage ne sais pas ou très peu lire, et est incapable d'écrire.
 S’il doit lire, il doit faire un test de connaissances générales. Le DDD dépend de ses aptitudes. S’il échoue, il perd autant de PM que la marge d’échec.
+
+Peu endurant : Le personnage perds un point de fatigue suplémentaire lors d'échec au attaques avec les armes. 
