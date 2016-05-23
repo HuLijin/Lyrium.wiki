@@ -47,6 +47,12 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : le personnage possède un objet particulier qui possède des pouvoirs plus ou moins puissants. En accord avec le MdJ l'objet peut être une arme, une armure ou tout autre objet. Ce dernier possédera un pouvoir utilisable une fois par jour ou un pouvoir passif.
 
 ---
+##### **Chanceux**
+* _Coût_ : 2
+* _Modificateur_ : divers
+* _Effet_ : La chance du personnage est hors norme, il n'est jamais la cible d'un effet aléatoire. La chance a tout de même des limites et cela ne marche pas pour les jeux de hasard. 
+
+---
 ##### **Connaissance innée d’un sort**
 * _Coût_ : 1
 * _Modificateur_ : sorts
