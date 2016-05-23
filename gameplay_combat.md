@@ -23,7 +23,7 @@ Chaque personnage peut se déplacer de 5 mètres par tour.
 
 Le personnage a la possibilité de dépenser une partie de ses dés supplémentaires d’ADA. Il peut avancer de 5 mètres supplémentaires par dé dépensé.
 
-### Déclaration des attaques
+#### Déclaration des attaques
 Le personnage peut attaquer autant de fois (actions simples) qu’il a de dés de MAE pendant son tour.
 
 En gros : attaque > lance le dé de Mae + le score de Mae + modificateur (visée) 
