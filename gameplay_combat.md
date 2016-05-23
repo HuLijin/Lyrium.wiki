@@ -6,7 +6,7 @@
 
 ### :one: Régénération des réserves
 
-Les personnages peuvent effectuer une seule action complexe par tour. Ils peuvent effectuer autant d’action simples qu’ils ont de lancés de dés pour ces actions. Si le personnage tombe a 0 dés dans une catégorie il fini son tour. 
+Les personnages  peuvent effectuer autant d’action simples qu’ils ont de lancés de dés pour ces actions, ou une action complexe qui consommera 3 dés. Si le personnage tombe a 0 dés dans une catégorie il fini son tour. 
 
 Récupération des dés d’ADA, de MAE et de POU
 Les dés dépensés par un personnage pendant son tour ne sont pas regagnés à la fin de son tour. Ils sont regagnés seulement une fois que tous les personnages ont fini leur tour.
@@ -21,7 +21,7 @@ S’il y a égalité, le personnage qui a le plus d’ADA commence. Si c’est e
 #### Déplacement
 Chaque personnage peut se déplacer de 5 mètres par tour.
 
-Le personnage peut utiliser son action complexe pour se déplacer de 10 mètres supplémentaires (pour un total de 15 mètres). Il a également la possibilité de dépenser une partie de ses dés supplémentaires d’ADA. Il peut avancer de 5 mètres supplémentaires par dé dépensé.
+Le personnage a la possibilité de dépenser une partie de ses dés supplémentaires d’ADA. Il peut avancer de 5 mètres supplémentaires par dé dépensé.
 8.1.3 Déclaration des attaques
 Le personnage peut attaquer autant de fois (actions simples) qu’il a de dés de MAE pendant son tour. En gros : attaque > lance le dé de Mae + le score de Mae + modificateur (visée) 
 défense > lance le dé de Mae + le score de Mae 
