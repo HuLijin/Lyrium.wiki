@@ -48,4 +48,4 @@ Il va alors déclarer l’**indépendance d’Herganon**, suivi par toutes les p
 
 Parmis les fidèles de Delmétir qui l’ont suivis il y a **Marhen, l’assassin**. Marhen est très certainement l’assassin le plus redoutable que le royaume ait jamais connu, mais c’est aussi le plus cruel et il a très vite oublié le code des assassins. 
 
-Pendant quelques mois il fera infiltrer des cavaliers qui auront pour but de piller les villages aux alentours de **Célès**.
+Pendant quelques mois il fera infiltrer des cavaliers qui auront pour but de piller les villages aux alentours de **Célès**. Ne pouvant rester impassible Celes envoya une délégation de diplomates qui ne revirent jamais le jour, enfermés dans les geôles obscures d'Herganon sous prétexte d'espionnage, Delmétir avais réellement l’intention de faire basculer le royaume dans un conflit. 
