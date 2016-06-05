@@ -29,15 +29,30 @@ Les mauvais traitements infligés a la créature peuvent dégrader les bonus au 
 #### En caravane : (12 km/h)
 
 En tant que passager d'une caravane ou tout autre engin roulant, l'immobilisme fatigue le corps bien moins vite que l'effort physique que représente la marche ou le fait de monter un animal. Le test reste le même que pour la marche, cependant les distances parcourues peuvent être plus grandes, on multiplie les distances que l'on peut parcourir par trois. C'est a dire que pour un trajet de 30 km le test d'endurance est de 10 (toujours arrondir au supérieur pour le test). 
-Contrairement aux autres moyens de transports il n'est pas possible de rabaisser le test. Même avec une caravane légendaire, non, ce n'est vraiment pas possible ! désolé. 
+
+Contrairement aux autres moyens de transports il n'est pas possible de rabaisser le test. Même avec une caravane légendaire, non, ce n'est vraiment pas possible, désolé. 
 
 
-#### Sur une monture volante
+#### Sur une monture volante (30 km/h)
 
-#### En barque 
+Les créatures volantes répondent au mêmes critères que les créatures non volantes, elles sont simplement plus rares et plus rapides. 
 
-#### En bateau 
 
-#### En volant
+#### En barque (6 km/h)
 
-#### Par transport magique
+La barque ou tout autre moyen de se déplacer sur l'eau en utilisant des rames utilisent les mêmes contraintes que pour la marche a pieds. Un test d'endurance est requis dont la difficulté est équivalent a la distance parcourue en km. Si un passager n'utilise pas les rames il est soumis au règles décrites dans la section des caravanes de cette même page 
+
+#### En bateau (12 km/h)
+
+Le bateau est soumis aux mêmes règles que pour les caravanes, cependant une règle s'ajoute pour les voyages en mer, pour résister au mal des transports il faut réussir un jet de volonté opposé a 10, en cas d'échec le personnage est considéré comme nauséeux (traité comme un état léger) - 1 sur ses jets de perception.
+
+#### En volant (12 km/h) 
+
+Des moyens magiques peuvent permettre au joueur de voler de lui même, ajout d'ailes, effets magiques divers etc. Comme pour la marche le joueur doit réussir un test d'endurance opposé a la distance parcourue, le bonus accordé au déplacement est égal au pouvoir du lanceur de sort.
+
+Par exemple : un mage lance un sort pour se donner des ailes, il possède 12 en pouvoir, s'il veut parcourir 30 km il devra donc passer un test d'endurance égal a 18. 
+
+#### Par transport magique ( ?§! )
+
+Le transport magique est la manière la plus imprévisible qu'il soit. Pour se déplacer via transport magique le sous domaine de l'espace est obligatoirement utilisé. 
+Les personnages doivent passer un test de pouvoir contre le DDS du sort. Si le transport est fait via un objet alors le test est de 30. 
