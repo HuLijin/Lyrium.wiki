@@ -33,6 +33,7 @@
     * [Modes d'attaque](modes)
     * [Manoeuvres](manoeuvres)
     * [La visée](visee)
+    * [Règles spécifiques](regles_specifiques)
 * [La vie d'un voyageur](voyage)
     * [Règles sur le voyage](voyage_regles)
     * [Coût des objets et des services](voyage_cout)
