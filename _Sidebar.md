@@ -36,6 +36,7 @@
 * [La vie d'un voyageur](voyage)
     * [Règles sur le voyage](voyage_regles)
     * [Coût des objets et des services](voyage_cout)
+
 ## Histoire du jeu
 * [Lore](lore)
 * [Livre des sorts](sorts_grimoire)
