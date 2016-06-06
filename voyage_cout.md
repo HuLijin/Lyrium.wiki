@@ -1,5 +1,6 @@
-Les objets pour le voyage : 
+## Les objets pour le voyage : 
 
+Pour chaque niveau de qualité au-dessus de moyen, le prix de l'objet est doublé
 Ils se divisent en trois catégories 
 
 ### Les consomables : 
