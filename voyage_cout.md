@@ -25,15 +25,20 @@ Remarque : les prix peuvent varier en fonction de la région
 |Rations|500 g|10 a 20 pièces|Un assortiment de viande, de fromage et de pain pour le voyage|
 
 
-Ustensiles : 
+#### Consommables : 
+
 |Nom|Poids|Prix|Description|
 |:---:|:---:|:---:|---|
-|Huile||||
-|Plume||||
-|Pierre d'arcanes||||
-|Potion de soins||||
-|Extrait d'énergie||||
-
+|Huile|50 cl|10 a 20 Pièces|Permet d'entretenir une lanterne a huile pendant 2 h, plus la qualité est élevée moins la fumée dégagée sera épaisse|
+|Plume|25 g|1 a 5 pièce|Permet d'écrire sur des parchemins, il en faut souvent plusieurs dizaines pour écrire un livre|
+|Encre|25 cl|25 a 50 pièces|Permet d'écrire sur un support, 25 cl permettent d'écrire sur une dizaine de parchemins ou pour un rituel |
+|Pierre d'arcanes|50 g|100 a 250 pièces|Une pierre d'arcane permet de retrouver des points de fatigue mentale en se consumant, le montant rendu est égal a sa qualité (+10 par qualité au dessus de cassé)|
+|Potion de soins|12 cl|100 a 250 pièces|Une potion de soins permet de retrouver des points de vie en s'ingérant, le montant rendu est égal a sa qualité (+10 par qualité au dessus de cassé)|
+|Extrait d'énergie|12 cl|100 a 250 pièces|Un extrait d'énergie permet de retrouver des points de fatigue en s'ingérant, le montant rendue est égal a sa qualité (+10 par qualité au dessus de cassé)|
+|Cire|100 g|5 a 25 pièces|Principale façon de s'éclairer dans les chaumières, permet d'éclairer pendant 4 h (sur une zone d'environ 4 m), peut servir pour un rituel|
+|Craie|50 g|1 a 10 pièces|Principalement utilisé par les mages pour leurs rituels, on s'en sert également pour écrire sur les ardoises dans les commerces|
+|Torche|1 kg|5 a 10 pièces|Principale façon de s'éclairer en aventure, permet d'éclairer pendant 4 h (sur une zone de 12 m)|
 
 - Les objets communs : 
+
 - L'équipement : 
