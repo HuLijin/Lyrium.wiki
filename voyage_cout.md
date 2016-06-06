@@ -2,7 +2,7 @@ Les objets pour le voyage :
 
 Ils se divisent en trois catégories 
 
-- Les consomables : 
+### Les consomables : 
 
 Les consommables sont des objet dont la solidité est négligeable, par exemple une ration de nourriture ou de l'huile pour une lampe a huile. Ces objets ne sont définis que par un poids et leur qualité n'a pas forcément d'effet supplémentaires. Ils possèdent un nombre d'utilisation limité, en fonction de la tache a accomplir, mais en général on considère que l'objet est consumé après son utilisation. 
 
@@ -39,6 +39,29 @@ Remarque : les prix peuvent varier en fonction de la région
 |Craie|50 g|1 a 10 pièces|Principalement utilisé par les mages pour leurs rituels, on s'en sert également pour écrire sur les ardoises dans les commerces|
 |Torche|1 kg|5 a 10 pièces|Principale façon de s'éclairer en aventure, permet d'éclairer pendant 4 h (sur une zone de 12 m)|
 
-- Les objets communs : 
+Les consommables regroupent également les objets pour l'artisanat.  
 
-- L'équipement : 
+
+### Les objets communs : 
+
+Les objets communs sont des objets utilisés dans la vie de tous les jours, ils sont plus chers que les consommables mais ils sont utilisables plus longtemps. L'usure des objets communs suit la règle suivante, ils perdent un point s'ils sont utilisés de manière intensives. 
+
+|Nom|Poids|Prix|Description|Solidité|
+|:---:|:---:|:---:|---|---|
+|Corde|1 kg/5 m|20 a 50 pièces|Une corde solide qui permet de multiples usages, peut supporter un poids de 150 kg avant d’être utilisé de manière intensive |10|
+|Grappin|2.5 kg|50 a 75 pièces|Une tête de fer qui se fixe sur une corde pour grimper, nécessite un jet d’habileté manuel en fonction de la situation|15|
+|Fiole|500 g (vide)|10 a 20 pièces|Un petit récipient en terre ou en |3|
+|Gourde|1 kg (vide)|10 a 20 pièces||5|
+|Sac a dos|1 kg|50 a 100 pièces||10|
+|Sac sans fond|500 g|1000 a 2500 pièces||25|
+|Petite tente|2.5 kg|10 a 50 pièces||20|
+|Grande tente|10 kg|50 a 150 pièces||30|
+|Pavillon|50 kg|150 a 1000 pièces||40|
+|Livre vierge|2.5 kg|100 a 250 pièces||10|
+|Lanterne|500 g|10 a 25 pièces||10|
+
+### L'équipement : 
+
+Armes : 
+
+Armures : 
