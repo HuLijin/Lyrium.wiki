@@ -5,10 +5,10 @@ Ces caractéristiques varient souvent lors d’une partie. Elles représentent l
 **Points de vie** (PV) : gauge de santé. Le personnage tombe inconscient si elle tombe à zéro.  
 Total : `base + CON + FOR + VOL`
 
-**Fatigue physique** (PF) : jauge d'épuisement physique. Effectuer des manœuvres consomme des points de fatigue. Si la jauge tombe à zéro, le personnage ne peut plus agir.  
+**Fatigue physique** (PF) : jauge d'épuisement physique. Effectuer des manœuvres consomme des points de fatigue. 
 Total : `base + CON + AGI + VOL`
 
-**Fatigue mentale** (PM) : Jauge d'épuisement mental. Lancer des sorts ou utiliser des capacités mentales consomme des points de mental. Si la jauge tombe à zéro, le personnage a des chances de subir des lésions irréversibles à la psyché.  
+**Fatigue mentale** (PM) : Jauge d'épuisement mental. Lancer des sorts ou utiliser des capacités mentales consomme des points de mental.  
 Total : `base + MEM + INT + VOL`
 
 #### Régénération des jauges
