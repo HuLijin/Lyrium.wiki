@@ -15,7 +15,6 @@
     * Tables des objets
         * [Armes](armes)
         * [Armures](armures)
-        * [Objets communs](objets)
     * [Création d'objets](objets_creation)
     * [Usure des objets](usure)
 * [Magie](magie)
