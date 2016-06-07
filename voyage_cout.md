@@ -51,15 +51,18 @@ Les objets communs sont des objets utilisés dans la vie de tous les jours, ils 
 |:---:|:---:|:---:|---|---|
 |Corde|1 kg/5 m|20 a 50 pièces|Une corde solide qui permet de multiples usages, peut supporter un poids de 150 kg avant d’être utilisé de manière intensive |10|
 |Grappin|2.5 kg|50 a 75 pièces|Une tête de fer qui se fixe sur une corde pour grimper, nécessite un jet d’habileté manuel en fonction de la situation|15|
-|Fiole|500 g (vide)|10 a 20 pièces|Un petit récipient en terre ou en |3|
-|Gourde|1 kg (vide)|10 a 20 pièces||5|
-|Sac a dos|1 kg|50 a 100 pièces||10|
-|Sac sans fond|500 g|1000 a 2500 pièces||25|
-|Petite tente|2.5 kg|10 a 50 pièces||20|
-|Grande tente|10 kg|50 a 150 pièces||30|
-|Pavillon|50 kg|150 a 1000 pièces||40|
-|Livre vierge|2.5 kg|100 a 250 pièces||10|
-|Lanterne|500 g|10 a 25 pièces||10|
+|Fiole|500 g (vide)|10 a 20 pièces|Un petit récipient en terre ou en verre, refermable, qui peut contenir un liquide, se brise si lancé au sol|3|
+|Gourde|1 kg (vide)|10 a 20 pièces|Une Poche en peau qui peut contenir du liquide, principalement des liquides potables|5|
+|Sac a dos|1 kg|50 a 100 pièces|Un grand sac en cuir étudié pour le voyage|10|
+|Sac sans fond|500 g|1000 a 2500 pièces|Une petite sacoche enchantée, très prisée par les aventuriers, tout ce qui peut rentrer dans le sac est conservé sans tenir compte du poids|25|
+|Petite tente|2.5 kg|10 a 50 pièces|Une petite tente une place, il faut 30 minutes pour la monter|20|
+|Grande tente|10 kg|50 a 150 pièces|Une tente de taille moyenne qui permet de faire dormir jusqu’à 4 personnes|30|
+|Pavillon|50 kg|150 a 1000 pièces|Un petit chapiteau, permet d'abriter jusqu’à 10 personnes, très utilisé en campagne militaire|40|
+|Livre vierge|2.5 kg|100 a 250 pièces|Un livre dont toutes les pages sont vierges, prêt a être remplis|10|
+|Lanterne|500 g|10 a 25 pièces|Une lanterne qui permet d'éclairer les environs sans éblouir son porteur, éclaire pendant 2 h dans un cône de 8 m devant le porteur |10|
+|Trousse de forge|5 kg|50 a 100 pièces|Petite trousse de voyage qui permet l'entretient des armes et des armures (donne un bonus de +2 aux tests de réparations)|25|
+|Trousse de crochetage|1 kg|50 a 100 pièces|Petite sacoche qui contient tout le matériel pour crocheter les mécanismes, indispensable pour crocheter|20|
+|Trousse de soins|2.5 kg|50 a 100 pièces|Petite trousse de voyage qui contient le matériel nécessaire pour effectuer les premiers soins, son utilisation permet au blessé de reprendre conscience et de passer a 0 PV s'ils étaient négatifs|15|
 
 ### L'équipement : 
 
