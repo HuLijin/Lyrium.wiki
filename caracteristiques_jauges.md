@@ -38,7 +38,7 @@ La récupération de PF se fait de la manière suivante :
 La perte de PM : Lorsque l'on lance un sort on consomme des PM, On peut également consommer des PM pour augmenter le résultat d'un test Intellectuel ou Mystique dans la limite de 3 PM, il gagne un point sur le résultat du test par point consommé.
 Si le test échoue, de la même façon que pour les compétences physiques, le personnage perd un nombre de PM égal à la marge d'échec du test. Si le personnage ne possède pas de points dans la compétence qu'il souhaite utiliser, ce dernier perds automatiquement 3 PM même si le test est réussi (Mystique et Intellectuelles uniquement)
 
-Si les PM tombent en dessous de 0, le personnage doit faire un test de volonté pour savoir s'il tombe inconscient. La difficulté du test est égal a 10 plus le score de PM en dessous du zéro. Si le score de fatigue atteint un score en dessous de zéro dépassant la volonté du personnage alors ce dernier subit une séquelle mentale irréversible (voir table).
+Si les PM tombent en dessous de 0, le personnage doit faire un test de volonté pour savoir s'il tombe inconscient. La difficulté du test est égal a 10 plus le score de PM en dessous du zéro. Si le score de fatigue atteint un score en dessous de zéro dépassant la volonté du personnage alors ce dernier subit un [état mental provisoir](table_etat_mental) (voir table).
 
 Les PM représentent aussi le moral du personnage, même s'il n'a pas lancé de sorts ou passé un test Intellectuel ou Mystique, un personnage peut être amené a perdre des PM s'il vit quelque chose de traumatisant (souvent a l'appréciation du MJ)
 
