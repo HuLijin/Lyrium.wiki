@@ -55,4 +55,4 @@ Par exemple : un mage lance un sort pour se donner des ailes, il possède 12 en 
 #### Par transport magique ( ?§! )
 
 Le transport magique est la manière la plus imprévisible qu'il soit. Pour se déplacer via transport magique le sous domaine de l'espace est obligatoirement utilisé. 
-Les personnages doivent passer un test de pouvoir contre le DDS du sort. Si le transport est fait via un objet alors le test est de 30. 
+Les personnages doivent passer un test de pouvoir contre le DDS du sort. Si le transport est fait via un objet alors le test est de 30. La marge d'échec fera perdre des PM dans ce cas uniquement, au lieu de PF comme pour les autres déplacements. 
