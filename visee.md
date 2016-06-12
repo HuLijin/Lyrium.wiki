@@ -7,19 +7,22 @@ Le tableau indique également les effets supplémentaires appliqués en cas de c
 
 |Zone|Malus|Effet supplémentaire|Description de l’effet|
 |---|---|---|---|
-|Tête|-2|mode tranchant|-1sur jets de MAE / POU / ADA|
-|Tête|-2|mode contondant|inconscient si jet de CON échoué*|
+|Tête|-2| | |
+|Tête|-2| | |
 |Torse|-1| | |
 |Abdomen|0| | |
 |Bras|0| | |
 |Cuisses|-1| | |
-|Pieds|-2|mode perforant|immobilisé si jet de CON échoué*|
+|Pieds|-2| | |
 
 * Pour le détail des tests et la durée des effets, voir la partie sur les Modes.
 
-**Tirer sur une cible a couvert** : Pour tirer sur une personne a couvert il faut faire un test pour localiser la cible. Un test de perception est nécessaire opposé a un jet de discrétion. 
+**Tirer sur une cible a couvert** : 
+Pour tirer sur une personne a couvert il faut faire un test pour localiser la cible. Un test de perception est nécessaire opposé a un jet de discrétion.   
 Si le test est un échec, le tir échoue, s'il réussis alors l'attaque se déroule normalement. 
+
 Un bonus peut être attribué selon le type de couvert lors de la défense. On considère deux types de couverts : Les couverts lourds (les murs en dur, les gros rochers etc) et les couverts légers ( un buisson, une barricade de fortune, un petit muret) 
+
 Pour les couverts lourds on attribue un bonus égal a 1/4 de la solidité du couvert. Un mur a 20 de solidité, et suit la règle de fabrication des objets, on ajoute donc le matériau et la qualité, plus un multiplicateur pour la taille, voir les tailles pour plus d'information)
 Pour les couverts légers, le bonus est fixe, quelque soit le couvert on attribue un bonus de +2, est considéré un couvert léger tout couvert qui protège plus de la moitié du corps du personnage. (les boucliers ne peuvent pas servir de couverts légers, les bonus de couvertures sont déjà comptés) 
 Remarque : le bonus attribué au couvert est annulé si le tireur utilise la manœuvre rebond. 
