@@ -68,4 +68,4 @@ Voici la table des effets obtenus lorsqu'un echec critique de sort est obtenu :
 |7||
 |8||
 |9||
-|10 Il ne se passe rien||
+|10 |Il ne se passe rien|
