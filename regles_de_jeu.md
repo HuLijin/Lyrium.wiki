@@ -45,7 +45,7 @@ Voici la table des effets obtenus lorsqu'un echec critique de sort est obtenu :
 |Résultat du dé|effet|
 |:---:|:---:|
 |1|A la place du sort initial, le mage lance le sort "Jet de guimauve fondue" qui inflige 2D10 dégats dans une zone en cône de 4 m de diamètre pour 8 m de distance. le résultat du jet de pouvoir est égal au score du lanceur + 12, c'est une attaque sur le mode chaleur|
-|2|A la place |
+|2||
 |3||
 |4||
 |5||
