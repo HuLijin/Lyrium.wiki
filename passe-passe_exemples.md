@@ -17,7 +17,7 @@ Les tours de passe passe coûtent 2 PM et n'ont pas besoin de dés pour être je
 ## Tours de passe-passe liés à la jauge de corruption
 
 ##### Sanctuaire
-_Effet :_ établie une zone de 9m qui protège des individus corrompus. Tout personnage ayant plus de 50 % de corruption sera effrayé et pour chaque tranche de 10 points de corruption au dessus de 50 subira une intensité de dégâts.
+_Effet :_ établie une zone de 8 m qui protège des individus corrompus. Tout personnage ayant plus de 50 % de corruption sera effrayé et pour chaque tranche de 10 points de corruption au dessus de 50 subira une intensité de dégâts.
 
 ***
 ##### Bouclier Pur
@@ -25,19 +25,19 @@ _Effet :_ Protège le lanceur des tours de passe-passe corrompus ( Démoraliser,
 
 ***
 ##### Détection du mal
-_Effet :_ Le lanceur peut détecter le mal, de connaître l'état de corruption d'un personnage, dans une zone de 9m autour de lui. Fonctionne uniquement sur les personnages avec un seuil de corruption supérieur a 50 %.
+_Effet :_ Le lanceur peut détecter le mal, de connaître l'état de corruption d'un personnage, dans une zone de 8 m autour de lui. Fonctionne uniquement sur les personnages avec un seuil de corruption supérieur a 50 %.
 
 ***
 ##### Démoraliser 
-_Effet :_ Retire a la cible des PM, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât. Si la cible passe en dessous de 25 % de ses PM Max elle est prise de frayeur.
+_Effet :_ Retire a la cible au contact des PM, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât. Si la cible passe en dessous de 25 % de ses PM Max elle est prise de frayeur.
 
 ***
 ##### Épuisement 
-_Effet :_ Retire a la cible des PF, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât. Si une blessure physique devais être infligé a cause de l'épuisement, il cible automatiquement la tête.
+_Effet :_ Retire a la cible au contact des PF, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât. Si une blessure physique devais être infligé a cause de l'épuisement, il cible automatiquement la tête.
 
 ***
 ##### Corrompre 
-_Effet :_ Le lanceur corromps sa cible, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât, il récupère ensuite la moitié du montant infligé en PV.
+_Effet :_ Le lanceur corromps sa cible au contact, pour chaque tranche de 10 PC au dessus de 50 le montant est augmenté d'une intensité de dégât, il récupère ensuite la moitié du montant infligé en PV.
 
 ***
 
