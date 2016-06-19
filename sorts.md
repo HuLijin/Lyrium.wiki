@@ -78,4 +78,4 @@ Lorsque l'on lance un sort avec succès, il est rendu au lanceur de sort la moit
 
 ### Cas des tours de passe-passe
 
-Le sort peut être un tour de passe passe s’il affecte moins d’une intensité dans ce cas le degré de difficulté est de 10. 
+Le sort peut être un tour de passe passe s’il affecte moins d’une intensité.
