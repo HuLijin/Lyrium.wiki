@@ -38,80 +38,17 @@ Cette page sert à voir en un coup d'oeil le concept de votre personnage, ses pr
 |Affinité élémentaire|**Définition du concept 4/4**<br/>(optionnel) compatible avec le caractère du personnage ou sa magie élémentaire (par défaut : Arcane)| |
 |Statistiques principales|1. de base chaque caractéristique vaut 5<br/>2. **2 points supplémentaires** à répartir librement<br/>3. possibilité d'enlever un point d'une caractéristique et l'ajouter à une autre, quatre fois.<br/> :exclamation: Les statistiques finales doivent être comprises entre 3 et 7.|**1 point supplémentaire pour chaque niveau multiple de 3**.<br/> :exclamation: Une caractéristique ne peut pas dépasser 9.|
 |Points de corruption|valeur aléatoire entre 10 et 20, sauf pour<br/>- les Coeurs Purs (0)<br/>- les Corrompus (50+)| |
-|Jauges|1. calculer la somme des caractéristiques pour chacune des jauges<br/>`Points de vie : CON + FOR + VOL`<br/>`Points de Fatigue physique : CON + AGI + VOL`<br/>`Points de fatigue Mentale : MEM + INT + VOL`<br/>2. répartir librement **45 points de base** entre les trois jauges<br/>3. calculer le total<br/>_Reporter les totaux dans le coin haut droit de la double page centrale_|**15 points de base** à répartir librement|
+|Jauges|1. calculer la somme des caractéristiques pour chacune des jauges<br/>`Points de vie : CON + FOR + VOL`<br/>`Points de Fatigue physique : CON + AGI + VOL`<br/>`Points de fatigue Mentale : MEM + INT + VOL`<br/>2. répartir librement **45 points de base** entre les trois jauges<br/>3. calculer le total<br/>_Reporter les totaux dans le coin haut droit de la double page centrale_|**16 points de base** à répartir librement<br/>_Variante : 4 points de base à répartir par tranche de 25 xp_|
 |Inventaire|laissé de coté pour le moment| |
 
 #### Double page centrale
 
 |Section|Création de personnage|Montée de niveau|
 |:--:|---|---|
-|Caractéristiques de combat|Méthode : calculer le score de chacune des caractéristiques, 1 dé de base pour chaque caractéristique, puis répartir librement **4 dés supplémentaires** entre les trois caractéristiques|**2 dés supplémentaires** à répartir librement|
+|Caractéristiques de combat|1. calculer le score de chacune des caractéristiques<br/>`Maestria : FOR + AGI`<br/>`Pouvoir : INT + MEM`<br/>`Adaptabilité : INT + AGI`<br/>2. 1 dé de base pour chaque caractéristique<br/>3. répartir librement **4 dés supplémentaires** entre les trois caractéristiques|**2 dés supplémentaires** à répartir librement<br/>_Variante : 1 dé supplémentaire par tranche de 50 xp_|
+|Compétences|1. calculer le score de chacune des caractéristiques<br/>2. choisir sa méthode de répartition :<br/>- tout débloquer et maxer 2 compétences<br/>- débloquer 10 compétences et maxer 3 compétences<br/>3. répartir les **40 points de compétence** selon la méthode de répartition<br/>4. calculer le nombre de dés dans les réserves<br/>_Il faut investir 1 point pour débloquer une compétence et 10 points pour gagner 1 dé de réserve._|**X points de compétence** à répartir librement, :grey_exclamation: X étant égal à 4 x Mem|
 
-
-
-
-
-
-### :three: Caractéristiques secondaires
-
-#### Calcul des scores
-
-Pour rappel, les formules sont les suivantes : 
-* Maestria : `FOR + AGI`
-* Pouvoir : `INT + MEM`
-* Adaptabilité : `INT + AGI`
-
-> Yeoun a donc des scores de 9 en Maestria, 14 en Pouvoir et 12 en Adaptabilité.  
-On voit de suite que le combat à main armée ne risque pas d'être la situation idéale pour elle.
-
-#### Attribution des réserves de dés
-
-À la création, le personnage dispose d'un dé dans chacune des trois caractéristiques secondaires. Puis il peut librement répartir **40 points** (par tranche de 10, un dé = 10 points) entre les trois caractéristiques.
-
-Pour rappel : 
-* les dés de Maestria sont utilisés pour les manoeuvres physiques, les attaques avec une arme et les défenses physiques
-* les dés de Pouvoir sont utilisés pour lancer des sorts, les manoeuvres magiques et se protéger d'une attaque magique ou mentale
-* les dés d'adaptabilité sont utilisés pour améliorer son initiative, pour quelques manoeuvres basées sur l'agilité et pour se déplacer.
-
-> Yeoun n'a pas vraiment la carrure pour briller en combat classique, avec des armes, des parades et toutes ces techniques basées sur le physique. Tout miser sur le pouvoir serait dangereux aussi : un mage qui n'est ni mobile, ni rompu au corps à corps est un mage mort ! Par conséquent elle dépense 20 points en pouvoir et 20 points en adaptabilité, soit deux dés bonus pour ces deux caractéristiques.  
-Ses réserves de dés sont donc : 1 en maestria, 3 en pouvoir et 3 en adaptabilité.
-
-:sparkles: **À chaque montée de niveau, le personnage gagne 20 points (= 2 dés) supplémentaires à répartir.**
-
-### :four: Les jauges (sauf la corruption)
-
-Le personnage commence avec un nombre de PV, PF et PM défini par les formules suivantes : 
-* Points de vie : `CON + FOR + VOL`
-* Points de Fatigue physique : `CON + AGI + VOL`
-* Points de fatigue Mentale : `MEM + INT + VOL`
-
-Le personnage doit ensuite répartir **45 points** supplémentaires entre les trois jauges.
-
-> Toujours dans la même logique, Yeoun va privilégier les PM, pour pouvoir lancer plus de sorts par jour. Entre les valeurs initiales calculées à partir des caractéristiques et les points supplémentaires, ses jauges sont à 25 PV (13+12), 17 PF (14+3) et 38 PM (18+30).
-
-:sparkles: **À chaque montée de niveau, le personnage gagne 15 points supplémentaires à répartir entre les jauges.**
-
-##  :five: Choix des compétences
-
-#### Calcul des scores
-
-Une compétence est rattachée à une caractéristique principale. Il suffit de reporter sur la fiche de personnage la valeur de la caractéristique associée pour chaque compétence.
-
-#### Déblocage de compétences et attribution des réserves de dés
-
-À la création, le personnage dispose de **40 points** de compétence à répartir librement entre les 17 compétences. Il gagne un dé de réserve tous les 10 points dépensés dans une compétence.
-
-:exclamation: **Pour débloquer une compétence, le joueur doit investir au moins 1 point dans cette compétence.**  
-Pour rappel, si un personnage doit effectuer un test une compétence non débloquée, il se [fatiguera](404) obligatoirement. 
-
-_Conseil de répartition :_ 
-* _Soit vois dépensez un point dans chaque compétence pour toutes les débloquer et vous dépensez vos 23 points restants comme vous l'entendez (en montant deux compétences à 10 ou une compétence à 20 et une dernière à 6)._ 
-* _Soit vous dépensez 30 points dans une à trois compétences et vous débloquez dix autres compétences avec vos 10 points restants._
-
-> Au cours de son enfance, Yeoun a beaucoup mis à contribution son sens de l'analyse. Par conséquent, elle dispose de 10 points (= un dé de réserve) en Perception et Perception magique. Par ailleurs, en dehors de la magie de l'eau, elle s'est beaucoup intéressée à la botanique, plus particulièrement aux plantes médicinales. Elle dispose également de 10 points en Culture spécifique, avec une spécialisation en herboristerie (ce qui lui permet également de repérer si des plantes sont propres à la consommation ou non).  
-Les domaines où elle ne brille absolument pas en revanche sont la Puissance, l'Escamotage, Convaincre et Psychologie. Toutes les autres compétences sont débloquées avec 1 point attribué.
-
-:sparkles: **À chaque montée de niveau, le personnage gagne un nombre de points de compétence égal à 4 fois son Intelligence.**
+Reste à rédiger
 
 ## Dépenser les points de manoeuvre
 
