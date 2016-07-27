@@ -39,6 +39,7 @@
 
 ## Histoire du jeu
 * [Lore](lore)
+    * [La saga d'Eole](lore_sagadeole)
 * [Livre des sorts](sorts_grimoire)
 * [Précis d'arts martiaux](arts_martiaux_grimoire)
 * [Bestiaire](monstres_grimoire)
