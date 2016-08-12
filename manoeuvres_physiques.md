@@ -18,7 +18,7 @@
  (action simple)
 * Prérequis : aucun
 * Coût : 1 PF
-* Effet : attire la cible sur soi ? fait perdre un tour ?
+* Effet : attire la cible sur soi
 * Condition : la cible doit avoir une conscience
 * Test : test de charisme opposé à la VOL de la cible
 * Bonus : +1 au test par point investi
