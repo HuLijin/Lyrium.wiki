@@ -46,6 +46,8 @@
 * [Palier de camouflage](intensite_paliers_camouflage)
 * [Palier de température](intensite_paliers_temperature)
 * [Palier de manipulation de matière](intensite_paliers_matiere)
+* [Palier de téléportation](intensite_paliers_teleport)
+* [Palier de manœuvres particulières](intensite_paliers_manoeuvres)
 
 ## Modifications apportées par les types de sorts (à réécrire)
 
