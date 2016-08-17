@@ -6,7 +6,9 @@
 
 ### :one: Régénération des réserves
 
-Les personnages  peuvent effectuer autant d’action simples qu’ils ont de lancés de dés pour ces actions, ou une action complexe qui consommera 3 dés. Si le personnage tombe a 0 dés dans une catégorie il fini son tour. 
+Les personnages  peuvent effectuer un certain nombre d’action simples, ou une action complexe qui consommera 3 dés. Si le personnage tombe a 0 dés dans une catégorie il fini son tour. 
+
+1 action simple au niveau 1, une action supplémentaire au niveau 2, 5, 8 et 12.
 
 Récupération des dés d’ADA, de MAE et de POU
 Les dés dépensés par un personnage pendant son tour ne sont pas regagnés à la fin de son tour. Ils sont regagnés seulement une fois que tous les personnages ont fini leur tour.
