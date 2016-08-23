@@ -62,3 +62,5 @@ Lorsque la gemme est sertie, elle confère l’effet du sort à l’équipement.
 
 On augmente la résistance au critiques et non pas les dégats critiques  
 On ne peut pas passer sur un mode magique  
+
+[Table des enchantements](table_enchant)
