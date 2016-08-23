@@ -16,9 +16,9 @@ _Exemple : Une épée courte possède l'enchantement dé supplémentaire, on a r
 
 Armures : 
 
-Amélioration de voyage
+Amélioration de voyage (bottes uniquement) : Augmente le bonus de voyage de 10 points pour 5 points de solidité. 
 
-Amélioration de régénération
+Amélioration de régénération : Augmente la régénération de 10% par heure, diminue la solidité de moitié. Une seule pièce équipée est prise en compte (bien évidement la plus haute régénération). 
 
 Renvois de dégâts
 
