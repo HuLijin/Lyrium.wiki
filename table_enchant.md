@@ -12,7 +12,7 @@ Drain de jauge : Les armes drainantes sont des armes souvent maléfiques, peu de
  
 Dés d'attaque supplémentaire : Pour faire un enchantement qui donne des attaques supplémentaires (Mae) il faut utiliser 5 points de solidité par dé ajouté. Le degré de difficulté est égal a 10 + 4 x dés ajoutés (Pou). On ne peut pas ajouter des dés sur une arme déjà améliorée de cette manière, il faut dépasser le score d'enchantement pour rajouter des dés. 
 
-_Exemple : Une épée courte possède l'enchantement dé supplémentaire, on a rajouté un dé d'attaque. On veut désormais ajouter un autre dé d'attaque, il faut refaire le lancer de dé avec comme degré de difficulté 10 + 4 * 2 = 18, si c'est une réussite alors l'épée aura 2 dés d'attaques supplémentaires _ 
+__Exemple : Une épée courte possède l'enchantement dé supplémentaire, on a rajouté un dé d'attaque. On veut désormais ajouter un autre dé d'attaque, il faut refaire le lancer de dé avec comme degré de difficulté 10 + 4 * 2 = 18, si c'est une réussite alors l'épée aura 2 dés d'attaques supplémentaires __
 
 Armures : 
 
