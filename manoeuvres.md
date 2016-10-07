@@ -16,11 +16,13 @@ Une catégorie regroupe une manoeuvre principale et quatre manoeuvres secondaire
 
 Il n'y a aucun prérequis avec ce nouveau système ! Chaque personnage, joueur ou non joueur, a accès à chacune des six catégories. Au cours de sa progression, il en choisira entre deux et six qu'il souhaitera faire évoluer, au moins deux s'il veut se spécialiser dans un type de combat bien précis et jusqu'à six s'il souhaite être un touche-à-tout.
 
+Cela va même plus loin : chaque personnage sait utiliser la manoeuvre principale de chaque catégorie !
+
 ## Limitations
 
 Acquérir et améliorer au fil du temps sa maîtrise des manoeuvres demande un travail considérable. Par conséquent, le nombre maximal de manoeuvres qu’un personnage peut maîtriser est de dix. 
 
-De plus, pour pouvoir apprendre une manoeuvre secondaire d'une catégorie, il faut avoir appris la manoeuvre principale associée. Par conséquent, un personnage ultra spécialisé choisira de débloquer deux catégories au complet (soit deux manoeuvres principales et huit manoeuvres secondaires) et un personnage touche-à-tout choisira de débloquer les six manoeuvres principales et devra sélectionner quatre manoeuvres secondaires.
+De plus, pour pouvoir apprendre une manoeuvre secondaire d'une catégorie, il faut avoir amélioré sa connaissance de la manoeuvre principale associée. Par conséquent, un personnage ultra spécialisé choisira de débloquer deux catégories au complet (soit deux manoeuvres principales améliorées et huit manoeuvres secondaires maitrisées) et un personnage touche-à-tout choisira d'améliorer les six manoeuvres principales et devra sélectionner quatre manoeuvres secondaires.
 
 ❗️ Aucun personnage n'est tenu d'apprendre dix manoeuvres. S'il souhaite se contenter de moins pour les améliorer plus vite, il en a parfaitement le droit.
 
