@@ -20,15 +20,11 @@ Il est possible d’invoquer des objets, des êtres non magiques (Serviteurs) ou
 
 Pour passer un contrat d’invocation il suffit que les deux partis soient d’accord, signent un contrat, se serrent la main, etc … Qu’importe la forme que prends cet accord, on ne peut pas convoquer un serviteur sans son accord, la confiance est la base de ce genre d’invocation. 
 
-Les intensités de ce genre d’invocation dépends du niveau et de la quantité d'équipement lors de l’invocation : 
+Les intensités de ce genre d’invocation dépends du niveau et de la taille du personnage : 
 * 1 It par niveau de l’invocation ( elle peut etre au choix, du niveau du lanceur de sort ou au niveau du personnage ayant fait le contrat ) 
 * 4 It par catégorie de taille au dessus de Moyenne 
-* 4 It  en tenue de ville
-* 6 It en tenue de combat léger
-* 8 It en tenue de combat lourde
-* 12 It en tenue de combat de tres bonne qualité 
 
-Ci dessus l'échelle d’intensité est a l’appréciation du MdJ, le serviteur ne peut pas transporter d’équipement hors armes et armure et ne possède aucune richesse, ni artefact magique, s’il est révoqué les objets tenu par le serviteur, ceux qui n'étaient pas présent lors de sa convocation, tombent au sol. 
+Le serviteur n'apparait pas avec de l’équipement hors armes et armure et ne possède aucune richesse, ni artefact magique lors de sa convocation, .s’il est révoqué les objets tenu par le serviteur, ceux qui n'étaient pas présent lors de sa convocation, tombent au sol. 
 
 **Les êtres magiques** : Invoquer un être magique consiste a donner un corps a un élément ou a une idée. Pour se faire le convocateur doit sacrifier quelque chose pour servir de noyau a son invocation, cet objet doit etre en accord avec l’élément invoqué et se consume au fur et a mesure que le temps passe. 
 
