@@ -82,14 +82,15 @@ L’apparence des êtres magiques n’a qu'une contrainte, ils doivent être rec
 
 exemple, si je veut invoquer un être magique du domaine du vent qui ressemble a un loup je doit prendre en compte dans son apparence qu’il est constitué de courant d’air. 
 
-Les caractéristiques des êtres magiques sont attribués comme s’il on fabriquait un monstre (voir chapitre création de monstres)
+Les créatures magiques sont créées avec une base de 3 a chacune de leur caractéristiques, ils ne peuvent pas échanger de points mais pour chaque points de pouvoir au dessus de 8 accorde un point de caractéristique a la créature. Lors de l'invocation, si des dés sont sacrifiés on applique le même procédé, 1 point de caractéristique par dé sacrifié. 
+  _Exemple_ si mon convocateur a 12 de pouvoir je peut répartir 4 points pour augmenter ses caractéristiques. 
 
 Les intensités de ce genre d’invocation dépends du niveau et du nombre de pouvoirs de monstres qu’il possède, 
 * 1 It par niveau de l’invocation ( elle peut être au choix, du niveau du lanceur de sort ou a un niveau fixe ) 
 * 4 It par catégorie de taille au dessus de Moyenne 
 * 4 It par pouvoir de monstre supplémentaires ( de base 3 avantages et 3 désavantages, chaque pouvoir de monstre donne un avantage, voir chapitre création de monstres) 
 
-Les noyaux se dégradent a raison d’un point de solidité par tour de jeu, lorsqu’un noyau atteint le niveau de qualité cassé, il n’est plus utilisable en tant que noyau. 
+Les noyaux se dégradent rapidement, les etre magiques sont éphémères et pour représenter cela ils peuvent rester en jeu 1D6 tours multiplié par la qualité de l'objet utilisé pour le noyeau (cassé compte pour 1, médiocre compte pour 2 etc... ). 
 
 ## Pouvoirs de monstres
 
