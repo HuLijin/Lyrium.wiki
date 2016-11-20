@@ -82,7 +82,7 @@ Les créatures magiques sont créées avec une base de 3 a chacune de leur carac
   _Exemple_ si mon convocateur a 12 de pouvoir je peut répartir 4 points pour augmenter ses caractéristiques. 
 
 Les intensités de ce genre d’invocation dépends du niveau et du nombre de pouvoirs de monstres qu’il possède, 
-* 1 It par niveau de l’invocation ( elle peut être au choix, du niveau du lanceur de sort ou a un niveau fixe ) 
+* 4 It par niveau de l’invocation ( elle peut être au choix, du niveau du lanceur de sort ou a un niveau fixe ) 
 * 4 It par catégorie de taille au dessus de Moyenne 
 * 4 It par pouvoir de monstre supplémentaires ( de base 3 avantages et 3 désavantages, chaque pouvoir de monstre donne un avantage, voir chapitre création de monstres) 
 
