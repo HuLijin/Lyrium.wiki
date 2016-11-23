@@ -22,9 +22,14 @@ Un être sur un million est un dormeur. Les dormeurs ont le pouvoir de tous se r
 
 Dans le hall du reve tout le monde parle le langage des rêves ce qui fait que tout le monde se comprends. On reconnait les dormeurs au fait qu'ils ne semblent pas dans le même monde que les autres lorsqu'ils sont éveillés et beaucoups d'entre eux sont narcoleptiques. 
 
-* Les clans du Norde
+* Les Nordes
+Les clans barbares du nord, qui sont appelés les Nordes. ils ont une réputation de gros guerriers idiots prêts a foncer dans la bataille a tout moment, mais en réalité il n'y a qu'une partie de la population qui correspond au stéréotype. D'abbord il faut savoir que les Nordes sont des peuples qui ont de grandes traditions orales, ils ne prennent que rarement le temps d'apprendre a lire et écrire, mais bien souvent ils savent tatouer, car le tatouage est un art de vivre chez eux. les exploits de leurs ancestres sont tatoués sur le corps des guerriers et se transmettent de père en fils et de mère en fille. Si bien souvent les dessins formés par ces tatouages ne veulent rien dire aux yeux des non initiés, ils recèlent d'une multitude de détails qui racontent des histoires mieux qu'aucun mots ne saurait le faire. 
+Les Nordes vivent en milieu hostile, froid, et stérile, heureusement ils peuvent compter sur les nombreux mages de glaces qui naissent dans leurs tribues, ceux ci sont destinés a etre des guides ou des chefs de clan éclairés et les Nordes ne remmetent jamais en doute la parole d'un mage de glace Norde, c'est la pire des insultes. 
 
-* L'archipel du (japon, nom provisoire tkt)
+
+* L'archipel du Chun-gen
+Miriades d'îles au sud du royaume, c'est une des puissance navale majeur du monde connu. Elles abritent une quantité de peuples tout aussi variés, majoritairement influencé par la plus grande des îles. Si souvent on considère que toutes les îles parlent d'une seule voix, ce n'est pas forcément vrai et de nombreuses dissensions internes freinent sa croissance. 
+Cet archipel abrite les plus féroces des guerrier, les Chun-gen, spécialistes des arts martiaux. Ce sont bien souvent des personnes affiliés a la terres qui deviennent des Chun-gen, et ils servent de garde du corps aux riches qui ont les moyens de les entretenir, c'est pourquoi il est courant de voir des chun-gen bien portants voir obèses (ce qui n'enlève rien a leur férocité). 
 
 * Le livre sacré (?) lyrium
 Le livre intitulé "Lyrium" est aux hommes ce que l'or des fous est au chercheurs d'or. Il Permet a celui qui le lit d'assouvir tous ses fantasmes mais conduit inévitablement a la ruine de celui qui l'utilise. Ce point négatif est souvent sous estimé par les nombreuses personnes qui recherchent ce livre car les promesses qu'il possède dépassent tous les rêves les plus fous. Si le grand livre du savoir permet lui aussi d'exaucer tous les rêves que l'homme peut fantasmer ce dernier est sous bonne garde alors que le lyrium est sur terre et sème le chaos partout ou il passe. On ne sait pas avec précision qui l'a écrit mais il est possible que ce soit un esprit tordu, un mage du hasard par exemple. 
