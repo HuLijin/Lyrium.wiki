@@ -12,3 +12,6 @@
 |Création de personnage|Création de sorts|Création d'objets|
 |---|---|---|
 |**Matériel**<br>Guide de création de personnage (imprimable)<br/>Feuille de personnage (imprimable)<br/>Feuille de personnage (tableur)<br/>feuille de rencontre (imprimable)<br/><br/>**Liens**<br/>Caractéristiques (primaires, secondaires, jauges, jauge de corruption)<br/>avantages et inconvénients<br/>manoeuvres<br/>Domaines et sous-domaines de magie<br/>écoles de magie, média, types de sorts, intensités|**Matériel**<br/>Calculateur d'intensités (tableur)|**Matériel**<br/>Calculateur de solidité (tableur)|
+
+
+[Ajout](ajout)
