@@ -66,6 +66,12 @@ Les avantages sont classés par ordre alphabétique.
 ##### **Esprit complet**supr
 
 ---
+##### **Experience** ajout
+* _Coût_ : 1
+* _Modificateur_ : général
+* _Effet_ : gagne la maîtrise d'une manœuvre supplémentaire
+
+---
 ##### **Infatigable** supr
 
 
