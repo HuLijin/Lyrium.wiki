@@ -44,11 +44,10 @@ S’il entre en contact avec, il doit faire un jet de CON contre un DDD de 12. S
 Pauvre
 1
 général
-Le joueur commence la partie avec des équipements qui ne coûtent pas d'argent.
+Le joueur commence la partie avec des équipements de qualité médiocre. incompatible avec l'avantage bibelot magique.
 
 Illettré
 1
 Le personnage ne sais pas ou très peu lire, et est incapable d'écrire.
 S’il doit lire, il doit faire un test de connaissances générales. Le DDD dépend de ses aptitudes. S’il échoue, il perd autant de PM que la marge d’échec.
 
-Peu endurant : Le personnage perds un point de fatigue suplémentaire lors d'échec au attaques avec les armes. 
