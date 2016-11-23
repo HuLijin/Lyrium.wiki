@@ -102,6 +102,13 @@ Les avantages sont classés par ordre alphabétique.
 
 
 ---
+##### **Prévision d'échec** ajout
+* _Coût_ : 1
+* _Modificateur_ : fumble
+* _Effet_ : lors d'un échec de sort, au lieu de relancer 1D10 pour déterminer si le sort évolue en fumble, le personnage peut choisir de sacrifier 1 dé de POU : le sort n'évoluera pas en fumble. (Limité à 1 seule fois par tour d'action en combat.)
+
+
+---
 ##### **Récupération rapide** supr
 
 
