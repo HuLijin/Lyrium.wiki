@@ -7,10 +7,7 @@ Voir aussi [Traits raciaux](traits_raciaux).
 Les avantages sont classés par ordre alphabétique.
 
 ---
-##### **Affinité magique**
-* _Coût_ : 2
-* _Modificateur_ : compétences
-* _Effet_ : un dé de réserve supplémentaire pour les compétences mystiques (même si la compétence n'est pas débloquée) et un emplacement de sort supplémentaire à la création
+##### **Affinité magique** supr
 
 ---
 ##### **Animal de compagnie**
@@ -29,10 +26,7 @@ Les avantages sont classés par ordre alphabétique.
   _À l'exception des tours de passe-passe des Corrompus ou des Coeurs-Purs._
 
 ---
-##### **Athlète**
-* _Coût_ : 2
-* _Modificateur_ : compétences
-* _Effet_ : perte de PF réduite de 50% lors d'échec sur les compétences physiques
+##### **Athlète** supr
 
 ---
 ##### **Beau parleur**
@@ -59,34 +53,21 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : Le personnage connaît un sort supplémentaire à la création
 
 ---
-##### **Débordant d'énergie**
-* _Coût_ : 1
-* _Modificateur_ : jauges
-* _Effet_ : 10 PF suplémentaires
+##### **Débordant d'énergie** supr
+
 
 ---
-##### **Des mains d’or**
-* _Coût_ : 1
-* _Modificateur_ : compétences
-* _Effet_ : un dé de réserve supplémentaire pour les compétences furtives (même si la compétence n'est pas débloquée)
+##### **Des mains d’or** supr
 
 ---
-##### **Don mystique**
-* _Coût_ : 1
-* _Modificateur_ : compétences
-* _Effet_ : perte de PM réduite de 50% lors d'échec sur les compétences mystiques
+##### **Don mystique** supr
 
 ---
-##### **Esprit complet**
-* _Coût_ : 1
-* _Modificateur_ : compétences
-* _Effet_ : perte de PM réduite de 50% lors d'échec sur les compétences intellectuelles
+##### **Esprit complet**supr
 
 ---
-##### **Infatigable**
-* _Coût_ : 2
-* _Modificateur_ : Fatigue
-* _Effet_ : Réduit la perte de fatigue physique lors d'échecs sur les attaques physiques de 1 point.
+##### **Infatigable** supr
+
 
 ---
 ##### **Immunité à l’alcool**
@@ -107,59 +88,40 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : gagne la maîtrise d'un type d'arme supplémentaire
 
 ---
-##### **Maitre des arts martiaux**
-* _Coût_ : 2
-* _Modificateur_ : manoeuvres
-* _Effet_ : a accès a un art martial dès la création
+##### **Maitre des arts martiaux** supr
+
 
 ---
-##### **Mental d'acier**
-* _Coût_ : 1
-* _Modificateur_ : jauges
-* _Effet_ : 10 PM suplémentaires
+##### **Mental d'acier** supr
+
 
 ---
-##### **Récupération rapide**
-* _Coût_ : 1
-* _Modificateur_ : régénération des jauges
-* _Effet_ : augmente la vitesse de récupération : 6h de sommeil au lieu de 8 pour récupérer 80%, 10h de repos au calme au lieu de 12 pour récupérer 100%
+##### **Récupération rapide** supr
+
 
 ---
-##### **Régénénarion améliorée**
-* _Coût_ : 1
-* _Modificateur_ : régénération des juages
-* _Effet_ : 100% de récupération au lieu de 80% sous certaines conditions à discuter avec le MJ
+##### **Régénénarion améliorée** supr
+
 
 ---
-##### **Résistance à l’épuisement**
+##### **Résistance à l’épuisement** Modifier
 * _Coût_ : 2
 * _Modificateur_ : degré de difficulté
-* _Effet_ : réduit la difficulté du test d’épuisement physique de 5 points
+* _Effet_ : réduit la difficulté du test de voyage physique de 10 points
 
 ---
-##### **Résistance aux critiques**
-* _Coût_ : 2
-* _Modificateur_ : résistances
-* _Effet_ : -1 aux marges pour calculer un critique reçu
+##### **Résistance aux critiques** supr
+
 
 ---
-##### **Résistance magique**
-* _Coût_ : 2
-* _Modificateur_ : compétences secondaires
-* _Effet_ : +1 dé pour se défendre contre les modes d’énergie (chaleur, gel, énergie)
+##### **Résistance magique** supr
+
 
 ---
-##### **Résistance physique**
-* _Coût_ :  2
-* _Modificateur_ : compétences secondaires
-* _Effet_ : +1 dé pour se défendre contre les modes physiques
- :  (2 pts)
+##### **Résistance physique** supr
 
 ---
-##### **Résistant aux coups**
-* _Coût_ : 1
-* _Modificateur_ : jauges
-* _Effet_ : 10 PV suplémentaires
+##### **Résistant aux coups** supr
 
 ---
 ##### **Savant**
@@ -171,7 +133,7 @@ Les avantages sont classés par ordre alphabétique.
 ##### **Thèse**
 * _Coût_ : 2
 * _Modificateur_ : général
-* _Effet_ : Grâce a des recherches poussées, le personnage peut se vanter d'avoir fait progressé l'humanité dans un domaine. Il est expert dans un domaine choisi. Il a un passe droit qui lui permet de couvrir ses dépenses pour les besoins courants.
+* _Effet_ : Grâce a des recherches poussées, le personnage peut se vanter d'avoir fait progressé l'humanité dans un domaine. Il est expert dans un domaine choisi et ainsi reconnu par ses pairs. Il a un passe droit qui lui permet de couvrir ses dépenses pour les besoins courants.
 
 ---
 ##### **Touche à tout**
@@ -180,7 +142,7 @@ Les avantages sont classés par ordre alphabétique.
 * _Effet_ : Le personnage ne gagne pas de point de compétence quand il monte de niveau. En revanche, il gagne un dé de réserve pour toutes ses compétences à la création. Il gagne encore un dé supplémentaire aux niveaux 4, 7, 10, 13, 16 et 19.
 
 ---
-##### **Volonté de fer**
+##### **Volonté de fer** modif
 * _Coût_ : 1
 * _Modificateur_ : degré de difficulté
-* _Effet_ : réduit la difficulté du test d’épuisement mental de 5 points
+* _Effet_ : réduit la difficulté du test contre le démon de x points
