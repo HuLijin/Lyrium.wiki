@@ -15,9 +15,12 @@ La haute autorité de la magie est dirigée par les plus grands mages que le roy
 
 * L'ordre de Nolej
 Nolej est l'esprit incarné de l'ordre social et de la justice. Le plus souvent les adorateurs de cet esprit sont des gents droits et intègres, mais comme souvent il y a des extrémistes partout. L'ordre de Nolej est un ordre religieux dont les membres sont persuadés d'etres le bras de Nolej et ainsi ils gagnent le droit de dispenser la justice a travers tout le royaume. Ce qui n'est pas le cas. Mais alors pas du tout. Ce qui fait souvent passer les novices de l'ordre pour des gens ridicules. On les appelle souvent les Juges mais c'est un titre qui vise plus a se moquer. 
-Si la plupart du temps les membres novices sont ridicules, les plus hautes sphères ne font, elles, pas rire. Les Haut-juges sont de puissants mages, voir de redoutables combattants et bien souvent on les craint pour ce qu'il font de mieux, rendre la justice de façon expéditive et implacable. Ils mettent les pieds ou ils 
+Si la plupart du temps les membres novices sont ridicules, les plus hautes sphères ne font, elles, pas rire. Les Haut-juges sont de puissants mages, voir de redoutables combattants et bien souvent on les craint pour ce qu'il font de mieux, rendre la justice de façon expéditive et implacable et violente et irréversible. 
 
 * Les dormeurs 
+Un être sur un million est un dormeur. Les dormeurs ont le pouvoir de tous se rendre au même endroit lorsqu'ils dorment, le hall des rêves. Même les animaux peuvent être des dormeurs, ce qui fait du hall des rêves un lieu extrêmement étrange. Toutes sortes de personnes ont habité ce lieu, il permet a l’âme de rester occupé et donc de progresser rapidement. Tous les rêveurs ont une occupation pendant leur séjour au hall, ce qui leur permet d'exceller dans un domaine, que ce soit le combat, la magie, l'artisanat, les langues etc ... Les objets fabriqués dans le hall des rêves sont toutes de très bonne facture et si un dormeur sort du rêve avec un objet alors il pourra se matérialiser dans le monde physique également, cependant il faut de la pratique pour faire apparaître une arme du hall des rêves, un tel objet n'aura qu'une forme éthérée et aura besoin d'un support physique pour être opérationnel. 
+
+Dans le hall du reve tout le monde parle le langage des rêves ce qui fait que tout le monde se comprends. On reconnait les dormeurs au fait qu'ils ne semblent pas dans le même monde que les autres lorsqu'ils sont éveillés et beaucoups d'entre eux sont narcoleptiques. 
 
 * Les clans du Norde
 
