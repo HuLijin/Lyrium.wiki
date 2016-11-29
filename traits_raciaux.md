@@ -4,7 +4,7 @@
 
 ##### Les Hommes
 Prédominante dans le royaume de Val, les humains se caractérisent par le fait qu'ils peuvent tout faire. 
-A l'origine les hommes étaient les serviteurs des esprits primordiaux, mais libérés par Sol, ils fondèrent des villes et des royaumes. Théoriquement chaque homme peut utiliser la magie, selon les affinités de chacun. En pratique sans une éducation rigoureuse il est tres difficile d'atteindre un niveau correct de magie, c'est pour celà que la plupart des hommes et des femmes de Val ne pratiquent pas (ou peu ) la magie. 
+A l'origine les hommes étaient les serviteurs des esprits primordiaux, mais libérés par Sol, ils fondèrent des villes et des royaumes. Théoriquement chaque homme peut utiliser la magie, selon les affinités de chacun. En pratique sans une éducation rigoureuse ou un certain talent inné il est très difficile d'atteindre un niveau correct de magie, c'est pour celà que la plupart des hommes et des femmes de Val ne pratiquent pas (ou peu ) la magie. 
 
 Avantages :  
 Prérequis :  
@@ -32,11 +32,11 @@ Les fées sont capable de léviter, les légendes racontent qu'elles ont des ail
 
 Avantages :  
 - Lévitation : Les fées peuvent léviter au dessus du sol. Dans certaines condition un test d'endurance ou d'acrobatie peut être demandé. 
-- Sens de la nature : Les fées ressentent naturellement les émotions des animaux, dans certains cas elles peuvent sonder l'esprit d'un animal pour connaitre son état d'esprit. 
+- Sens de la nature : Les fées ressentent naturellement les émotions des animaux, dans certains cas elles peuvent sonder l'esprit d'un animal pour connaitre son état d'esprit. ( tour de passe passe ) 
 Prérequis :  
 - Les fées sont des êtres fragiles, elles commence donc avec 4 en force au lieu de 5
 - Les fées sont très rusées et leur esprit espiègle est bien supérieur aux humains, elles commencent donc avec 6 en intelligence au lieu de 5. 
-- La phobie "peur de la foule" est obligatoire, mais ne s'applique que aux foules d'etres humains. 
+- La phobie "peur de la foule" est obligatoire, mais ne s'applique que aux foules d’êtres humains. 
 - Les fées sont des êtres de petite taille, mesurant entre 50 et 70 cm de haut. 
 
 ##### Les Homoncules
@@ -63,12 +63,23 @@ Avantages :
 
 Prérequis : 
 - Pour devenir un non-mort il faut être humain.
-- Les caractéristiques physiques sont les mêmes que pour les humains.
-- A chaque fois qu'un non-mort doit mourir, il perd un point de mémoire a la place, il perd donc un point de manouevre. De plus il lui est impossible d'augmenter son score de mémoire en montant de niveau.
-- Les non-morts ont mauvaise réputation, ils ne sont pas les bienvenus dans les villes en général. 
+- Les caractéristiques physiques sont les mêmes que pour les humains, même si techniquement ils n'ont pas de besoins physiques, les nouveaux morts vivants ont besoins de se nourrir et de reposer leur âme.
+- A chaque fois qu'un non-mort doit mourir, il perd un point de mémoire a la place, il perd donc un point de manœuvre. De plus il lui est impossible d'augmenter son score de mémoire en montant de niveau.
+- Les non-morts ont mauvaise réputation, ils ne sont pas les bienvenus dans les villes en général. L'état de non-mort est visible, la peau se parchemine, les cheveux tombent, les dents se déchaussent. Un non mort gagne le désavantage "laid"
 
 ##### Les Gobelins
-(peuple shamanique, les chefs de guerre sont appelés Orks) 
+Les gobelins sont, d'apres les livres, des créatures monstrueuses humanoïdes. Ce peuple considéré comme nuisible par les 
+Vallois a été pourchassé pendant les croisades, ce qui en fait des créatures craintives vis a vis de l'homme. Les jeunes sont frèles et bien souvent faibles musculairement, cependant si un gobelin vis suffisamment vieux, c'est a dire dépasse l'age fatidique des 30 ans, il se voit décerner le titre d'Ork, ce qui signifie chef. Les orks sont bien plus intelligents, plus forts et plus expérimentés que les gobelins et certains sont de redoutables combattants ou d’excellents chamans. Ils utilisent souvent le domaine du feu pour se battre mais aussi dans leurs rites religieux.
+
+Avantages : 
+- Vivre a la dure, la vie de gobelin c'est pas facile, ils sont rompus a vivre a l'air libre et chassent souvent pendant des kilomètres pour dénicher de la nourriture. Tous les PJ gobelins ont +10 aux tests de voyage.
+- Ascendance facilitée, le talent ascendant coûte 2 points au lieu de 3. 
+- Domination animique, un Ork peut utiliser ses dés de pouvoirs en plus de ses dés de réserves pour les jets de dominer.
+
+Prérequis : 
+- Les gobelins sont plus endurants que les humains, ils commencent avec un 6 au lieu d'un 5 en constitution
+- Les gobelins sont moins éduqués que les humains, ils commencent avec un 4 au lieu d'un 5 en mémoire
+- Les gobelins ont mauvaise réputation dans les royaumes des hommes, ils ont le désavantage "laid" avec les humains.
 
 ## Les Etnies
 
@@ -81,7 +92,7 @@ Prérequis :
 ##### Les Omadens
 (peuple du désert, origine des assassins)
 
-##### Les Iliens
+##### Les Chun-gen
 (Marchands et navigateurs, mais aussi nobles guerriers)
 
 ##### Les Vallois
