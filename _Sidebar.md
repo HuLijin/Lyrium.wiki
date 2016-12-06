@@ -46,6 +46,7 @@
 
 ## Règles supplémentaires
 * [Règles de jeu](regles_de_jeu)
+* [Mode de jeu](regles_modes_sup)
 
 ## Liens utiles
 
