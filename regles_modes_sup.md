@@ -47,8 +47,8 @@ Les postes clefs d'un navire :
 #### exemple : 
 
 * Nom : Machin ; Equipement : arme d'abordage ; Role : vigie ( 2 )
-* Nom : Trucmuche ; Equipement : arme d'abordage ; Role : canonnier  ( 5 )
+* Nom : Trucmuche ; Equipement : arme d'abordage ; Role : combat  ( 5 )
 * Nom : Machin ; Equipement : Mage ; Role : sur le pont ( 2 )
-* Nom : Machin ; Equipement : arme d'abordage ; Role : aux voiles ( 10 )
-* Nom : Trucmuche ; Equipement : Pistolet ; Role : Capitaine ( 1 ) 
+* Nom : Machin ; Equipement : arme d'abordage ; Role : cordage ( 10 )
+* Nom : Trucmuche ; Equipement : Pistolet ; Role : Gouvernail ( 1 ) 
 
