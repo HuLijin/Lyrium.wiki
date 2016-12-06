@@ -33,5 +33,22 @@ Ar => Av
 * Équipage  
 
 Ici il faut détailler le nom, l'équipement, le role de chaque membre de l'équipage. On pourra regrouper les membres d'équipage a chaque poste en un seul personnage mais il gagnera +1 par membre supplémentaire au poste affecté. 
+
+Les postes clefs d'un navire : 
+
+* Vigie : préviens des dangers de la mer, test d'observation 
+* Gouvernail : Dirige le navire et donne les ordres sur la vitesse, connaissances spécifiques requises "navigation"
+* Cordage : répare le navire, remplace les cordages, augmente la vitesse du navire, test hab. manuelle
+* Combat : utilise les armes du navire, aborde les ennemis,  puissance pour abordage, mae pour utilisation des armes
+* Sur le pont : Équipage non mobilisé
+* Mage : équipage d'appoint, utilise la magie pour aider l'équipage. 
+
+
 #### exemple : 
+
+* Nom : Machin ; Equipement : arme d'abordage ; Role : vigie ( 2 )
+* Nom : Trucmuche ; Equipement : arme d'abordage ; Role : canonnier  ( 5 )
+* Nom : Machin ; Equipement : Mage ; Role : sur le pont ( 2 )
+* Nom : Machin ; Equipement : arme d'abordage ; Role : aux voiles ( 10 )
+* Nom : Trucmuche ; Equipement : Pistolet ; Role : Capitaine ( 1 ) 
 
