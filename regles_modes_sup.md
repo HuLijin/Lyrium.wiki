@@ -16,10 +16,10 @@ Il est possible de perdre des points de coques lors d'un affrontement, lors d'un
 * Encombrement : 
 
 La quantité de marchandises que peut transporter un navire, ne tient pas compte de l'équipage ni des armes sur le pont. 
-plus de 25 % de la capacité d'encombrement : Le bateau est considéré comme encombré ( vitesse max -1 )
-plus de 50 % de la capacité d'encombrement : Le bateau est considéré comme chargé ( vitesse max -2 )
-plus de 75 % de la capacité d'encombrement : Le bateau est considéré comme plein ( vitesse max -4 ), chance supplémentaire de chavirer
-plus de 100 % de la capacité d'encombrement : Le bateau est considéré comme surchargé ( vitesse max -6 ), chance supplémentaire de chavirer  
+* plus de 25 % de la capacité d'encombrement : Le bateau est considéré comme encombré ( vitesse max -1 )
+* plus de 50 % de la capacité d'encombrement : Le bateau est considéré comme chargé ( vitesse max -2 )
+* plus de 75 % de la capacité d'encombrement : Le bateau est considéré comme plein ( vitesse max -4 ), chance supplémentaire de chavirer
+* plus de 100 % de la capacité d'encombrement : Le bateau est considéré comme surchargé ( vitesse max -6 ), chance supplémentaire de chavirer  
 
 * Armement  ( Avant ; Bord ; Arrière ) 
 
