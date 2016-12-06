@@ -42,3 +42,13 @@ Cet archipel abrite les plus féroces des guerrier, les Chun-gen, spécialistes 
 
 Le livre intitulé "Lyrium" est aux hommes ce que l'or des fous est au chercheurs d'or. Il Permet a celui qui le lit d'assouvir tous ses fantasmes mais conduit inévitablement a la ruine de celui qui l'utilise. Ce point négatif est souvent sous estimé par les nombreuses personnes qui recherchent ce livre car les promesses qu'il possède dépassent tous les rêves les plus fous. Si le grand livre du savoir permet lui aussi d'exaucer tous les rêves que l'homme peut fantasmer ce dernier est sous bonne garde alors que le lyrium est sur terre et sème le chaos partout ou il passe. On ne sait pas avec précision qui l'a écrit mais il est possible que ce soit un esprit tordu, un mage du hasard par exemple. 
 Au dernières nouvelles il a été aperçu près d'Epraim, un petit village a quelques kilomètres au nord d'Astos.
+
+2. Les villes de Lyrium
+
+* Val : 
+
+La citée des princes, contient le palais royal. C'est une ville qui rayonne, connaissances, commerce, culture, religion, il y a tout a Val. C'est ici que se prenne les grandes décisions politiques sous l'autorité du roi. 
+
+* Herganon : 
+* Celes : 
+* Astos : 
