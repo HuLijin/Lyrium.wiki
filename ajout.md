@@ -72,21 +72,21 @@ Xenon : Ancienne gardienne de l'arbre des Âmes, elle est devenue complètement 
 
 Nolej : l'esprit de l'ordre social et de la justice. Il aime que tout soit carré, sinon il chie des éclairs jusqu'a ce que le fauteur de trouble soit chatié. Il est très facile a contrarier. 
 
-Alest : L'esprit du voyage, Il aide et guide les voyageurs, ceux qui font du commerce ou ceux qui sont perdus. Ce n'est pas une entité a prendre a la légère même s'il aime incarner des Fées ou des lutins farceurs, il peut mener des caravanes entières a leur perte s'il ne se sent pas pris au sérieux. 
+Alest : L'esprit du voyage, Il aide et guide les voyageurs, ceux qui font du commerce ou ceux qui sont perdus. Ce n'est pas une entité a prendre a la légère même s'il aime incarner des Fées ou des lutins farceurs, il peut mener des caravanes entières a leur perte s'il ne se sent pas pris au sérieux. Il les guides avec les astres c'est pourquoi c'est aussi l'esprit de l'astronomie.  
    
-Bassil : L'esprit des écrits, il aime par dessus tout les belles lettres et les mots d'esprits. Il n'est pas courrant dans la vie de tous les jours mais garre a l'érudit qui détruirais par mégarde un livre car son courroux peut etre terrible ! il peut rendre ceux qui l'ont offensé incapables de lire et d'écrire !    
+Bassil : L'esprit des écrits, il aime par dessus tout les belles lettres et les mots d'esprits. Il n'est pas courant dans la vie de tous les jours mais gare a l'érudit qui détruirais par mégarde un livre car son courroux peut être terrible ! il peut rendre ceux qui l'ont offensé incapables de lire et d'écrire !    
 
 La Dame : L'esprit de la neige dans les royaumes Nordes. Elle est très respectée, car pour la plupart du temps elle est bienveillante, mais si la neige est souillée elle peut entrer dans une colère froide ( ha ha !) et engloutir des villages entier sous la neige. Elle prends souvent la forme d'un lièvre blanc.   
  
 Slejpnir : Esprit du vent glacial dans les royaumes Nordes. Il est craint par beaucoup, car il représente l'inconstance du froid, s'il peut décider de vous laisser entrer sur son territoire, si l'envie l'en prends il peut tout a fait décider de décimer tout ce qu'il trouve sur son chemin. Il prends la forme d'un grand aigle, lui et Ka'art se mènent une bataille sans merci. 
  
-Ka'art : L'esprit du permafrost, de la terre gelée eternellement. Il prend souvent la forme d'un gigantesque sanglier, et est très territorial, s'il vous a à la bonne il se battra même personnellement pour vous sortir du pétrin, mais si vous lui manquez de respect a lui ou a sa harde il n'hésitera pas a tout faire pour vous exterminer.   
+Ka'art : L'esprit du permafrost, de la terre gelée éternellement. Il prend souvent la forme d'un gigantesque sanglier, et est très territorial, s'il vous a à la bonne il se battra même personnellement pour vous sortir du pétrin, mais si vous lui manquez de respect a lui ou a sa harde il n'hésitera pas a tout faire pour vous exterminer.   
   
 Londe : l'esprit de la mer et de la navigation, Il prends la forme d'un très grand serpent marin, il aime que les marins lui fasse des offrandes avant de partir en mer, s'il n'a pas reçu au moins un baril de chair animale il engloutira le bateau et mangera les occupants pour l'affront. S'il est content il pourra lui même pousser le bateau jusqu'à bon port.      
 
 Nimbus : L'esprit capricieux des nuages, on n'est jamais sur de rien avec Nimbus, et même si il réponds parfois aux prières pour donner le temps qu'il fera, peut etre qu'il ne le fera pas, personne ne sait. Il apprécie les offrandes d'encens et les vapeurs des spiritueux.   
 
-Antares : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez. 
+Antares : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez. On trace souvent une rune représentant un marteau a l'entrée des magasins pour porter chance.
    
 Lavant : L'esprit qui tisse le destin, mais aussi l'esprit de la trahison. C'est un esprit schizophrène, et finalement lui vouer un culte est plutôt malsain. Il tisse le destin des gens et est pour cela souvent représenté comme un ver a soie ou une araignée.   
   
@@ -102,7 +102,7 @@ Autres :
 
 Valkyr : L'intendant des dieux, il se charge d'organiser l'approvisionnement de la tour des dieux, bâtiment flottant dans le ciel autour du monde. C'est l'un des premiers héros, et un compagnon d’Éole dans sa saga. ( il ne se lasse pas de la raconter d'ailleurs mais s'il pouvais changer de registre ça pourrais rendre le personnage supportable ). il est entourée de ses Valkyries (quel mégalo celui là ... ) et tout guerrier rêve d'accomplir un grand exploi pour pouvoir avoir l'honneur de dîner a sa table après la mort.   
 
-
+La toile de la réalité : Il faut voir le monde de lyrium comme une immense toile d'araignée très dense ou toutes les choses qui partagent un point commun sont reliées entre eux. Les esprits sont des etres qui peuvent sonder cette toile pour trouver, surveiller, découvrir, appuyer certaines choses qui les interesse, a la manière d'un utilisateur d'internet. Un peut comme si Antares, l'esprit des artisant avait une fenetre internet pour voir les oeuvres d'art ou Nolej recueillais les plaintes des bafoués. Ils peuvent ainsi agir a plusieurs endroits en même temps sans bouger pour autant. En outre, un esprit peut agir ou regarder sur toute la toile mais si ce n'est pas de son domaine cela prends beaucoup plus de temps. C'est Sol, le dieu fondateur qui est a l'origine de la toile, elle a été tissée pour permettre la circulation des energies du calice primordial. 
  
 
 
