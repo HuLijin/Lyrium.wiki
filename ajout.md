@@ -86,7 +86,7 @@ Londe : l'esprit de la mer et de la navigation, Il prends la forme d'un très gr
 
 Nimbus : L'esprit capricieux des nuages, on n'est jamais sur de rien avec Nimbus, et même si il réponds parfois aux prières pour donner le temps qu'il fera, peut etre qu'il ne le fera pas, personne ne sait. Il apprécie les offrandes d'encens et les vapeurs des spiritueux.   
 
-Antares : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez. On trace souvent une rune représentant un marteau a l'entrée des magasins pour porter chance.
+Malleus : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez. On trace souvent une rune représentant un marteau a l'entrée des magasins pour porter chance.
    
 Lavant : L'esprit qui tisse le destin, mais aussi l'esprit de la trahison. C'est un esprit schizophrène, et finalement lui vouer un culte est plutôt malsain. Il tisse le destin des gens et est pour cela souvent représenté comme un ver a soie ou une araignée.   
   
