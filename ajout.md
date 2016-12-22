@@ -52,3 +52,40 @@ La citée des princes, contient le palais royal. C'est une ville qui rayonne, co
 * Herganon : 
 * Celes : 
 * Astos : 
+
+
+3. Les dieux de lyrium : 
+
+Eole : Dieu du vent et de la connaissance, celui qui a offert la connaissance a l'homme, le premier héro, c'est aussi un grand farceur et le dieu des voleurs. Ceux qui volent les riches pour donner aux pauvres, pas ceux qui te plantent une dague rouillée dans le dos pour te piquer ton goûté.     
+Vulcain : Grand maître artisan, il est capable de mettre en forme tout et n'importe quoi, par exemple il peut faire une épée a partir d'un concept.   
+Gaia : Mère nourricière, elle est créatrice de tous les animaux. Elle aime tous ses enfants, même ceux qui ne sont pas sages, même quand elle les punis a grand coup de pluie de pierres ou autre cataclysme magique du même genre.   
+Nepton : Le grand inventeur, cloîtré dans son atelier, il invente des trucs, seul lui sais ce qu'il fait et même Éole n'a aucune idée de ce qu'il fait.    
+
+Xenon : Ancienne gardienne de l'arbre des Âmes, elle est devenue complètement barjo et veux liquider tout le monde. Elle a été bannie dans une prison dimensionnelle ou elle construit une armée de démons, appelés engeances, pour, devinez quoi ? conquérir le monde ( of course ! )    
+
+Nolej : l'esprit de l'ordre social et de la justice. Il aime que tout soit carré, sinon il chie des éclairs jusqu'a ce que le fauteur de trouble soit chatié. Il est très facile a contrarier. 
+Alest : L'esprit du voyage, Il aide et guide les voyageurs, ceux qui font du commerce ou ceux qui sont perdus. Ce n'est pas une entité a prendre a la légère même s'il aime incarner des Fées ou des lutins farceurs, il peut mener des caravanes entières a leur perte s'il ne se sent pas pris au sérieux.    
+Bassil : L'esprit des écrits, il aime par dessus tout les belles lettres et les mots d'esprits. Il n'est pas courrant dans la vie de tous les jours mais garre a l'érudit qui détruirais par mégarde un livre car son courroux peut etre terrible ! il peut rendre ceux qui l'ont offensé incapables de lire et d'écrire !    
+
+La Dame : L'esprit de la neige dans les royaumes Nordes. Elle est très respectée, car pour la plupart du temps elle est bienveillante, mais si la neige est souillée elle peut entrer dans une colère froide ( ha ha !) et engloutir des villages entier sous la neige. Elle prends souvent la forme d'un lièvre blanc.    
+Slejpnir : Esprit du vent glacial dans les royaumes Nordes. Il est craint par beaucoup, car il représente l'inconstance du froid, s'il peut décider de vous laisser entrer sur son territoire, si l'envie l'en prends il peut tout a fait décider de décimer tout ce qu'il trouve sur son chemin. Il prends la forme d'un grand aigle, lui et Ka'art se mènent une bataille sans merci.  
+Ka'art : L'esprit du permafrost, de la terre gelée eternellement. Il prend souvent la forme d'un gigantesque sanglier, et est très territorial, s'il vous a à la bonne il se battra même personnellement pour vous sortir du pétrin, mais si vous lui manquez de respect a lui ou a sa harde il n'hésitera pas a tout faire pour vous exterminer.     
+Londe : l'esprit de la mer et de la navigation, Il prends la forme d'un très grand serpent marin, il aime que les marins lui fasse des offrandes avant de partir en mer, s'il n'a pas reçu au moins un baril de chair animale il engloutira le bateau et mangera les occupants pour l'affront. S'il est content il pourra lui même pousser le bateau jusqu'à bon port.      
+Nimbus : L'esprit capricieux des nuages, on n'est jamais sur de rien avec Nimbus, et même si il réponds parfois aux prières pour donner le temps qu'il fera, peut etre qu'il ne le fera pas, personne ne sait. Il apprécie les offrandes d'encens et les vapeurs des spiritueux.   
+
+Antares : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez.    
+Lavant : L'esprit qui tisse le destin, mais aussi l'esprit de la trahison. C'est un esprit schizophrène, et finalement lui vouer un culte est plutôt malsain. Il tisse le destin des gens et est pour cela souvent représenté comme un ver a soie ou une araignée.     
+Stale : L'esprit du foyer et des auberges, il est le saint patron des cuisiniers puisqu'il est lui même un grand amateur de nourriture. Il apporte la protection aux voyageurs en fin de voyage et aux aubergistes respectueux de ses préceptes. Malheur a celui qui ne respecterais pas ses dogmes, car il est capable d'affamer un village en représailles !     
+
+Golem : L'esprit des joyaux et des pierres précieuses. On le dit friand de roches rares et bien des aventuriers lui vouent un culte. Mais attention a celui qui essayerais de le rouler, il n'est pas facile de tromper un esprit. S'il se rends compte qu'il a été dupé il peut ballayer des montagnes pour détruire ceux qui ont cherché a le tromper.    
+Sylphe : L'esprit des forêts, on la trouve souvent en lisière, prête a défendre ses arbres a la pointe de sa lance. Elle tolère les individus qui ne font pas de dégats a la forêt mais est terrifiante de violence contre ceux qui osent cueillir la moindre fleur sans sa permission.   
+Sangre : L'esprit en charge de l'arbre des âmes. On prie souvent Sangre pour apaiser la peine d'un mourant mais la réalité c'est qu'elle ne peut quitter son arbre et ne peut entendre toutes les âmes en peine. Bien souvent si la personne qui meurt était d'une grande bonté ou qu'elle a accomplie un fait d'arme exceptionnel elle peut envoyer une Valkyrie pour que l'âme soit amenée auprès des héros qui côtoient les dieux dans le Hall des héros.      
+
+Autres : 
+
+Valkyr : L'intendant des dieux, il se charge d'organiser l'approvisionnement de la tour des dieux, bâtiment flottant dans le ciel autour du monde. C'est l'un des premiers héros, et un compagnon d’Éole dans sa saga. ( il ne se lasse pas de la raconter d'ailleurs mais s'il pouvais changer de registre ça pourrais rendre le personnage supportable ). il est entourée de ses Valkyries (quel mégalo celui là ... ) et tout guerrier rêve d'accomplir un grand exploi pour pouvoir avoir l'honneur de dîner a sa table après la mort.   
+
+
+ 
+
+
