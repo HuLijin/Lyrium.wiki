@@ -69,7 +69,9 @@ Cette ville est peuplé de fiers guerriers. Les conditions de vies sont dures, l
 
 L'absence de relief aux alentours d' Herganon en fait la ville la plus plate. Elle a été construite sur d'anciens nids de griffons, ces derniers ont été dressés et servent de montures de guerre. De grandes tours ont été dressés pour faciliter l'envol en pleine ville ainsi que l’élevage des petits griffons. Cet animal est naturellement l'emblème d'Herganon, Les écus des cavaliers sont rouges avec un griffon noir. 
 
+La ville est une cité médiévale classique, un château construit sur les bords du fleuve, une muraille qui enserre la haute ville et la basse ville qui déborde de la muraille extérieure. Les maisons sont toutes construites en bois et en chaume et ce qui permet de distinguer les riches des pauvres tient seulement aux sculptures et bas reliefs que l'on trouve sur les devantures. Ces sculptures représentent souvent la famille propriétaire de la maison et son appartenance a un des différents clans. 
 
+Il y a douze tours de griffons, chacune placée a égale distance et ce pour deux raisons : 1) les griffons ont besoins d'espace pour se développer 2) cela permet une intervention rapide des chevaucheurs de griffons. ces derniers servent également l'ordre et il ne fait pas bon être un voleur sous les griffes d'un griffon.     
 
 * Celes : 
 
