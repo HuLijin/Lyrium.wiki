@@ -47,9 +47,28 @@ Au dernières nouvelles il a été aperçu près d'Epraim, un petit village a qu
 
 * Val : 
 
-La citée des princes, contient le palais royal. C'est une ville qui rayonne, connaissances, commerce, culture, religion, il y a tout a Val. C'est ici que se prenne les grandes décisions politiques sous l'autorité du roi. 
+La citée des princes, contient le palais royal. C'est une ville qui rayonne, connaissances, commerce, culture, religion, il y a tout a Val. C'est ici que se prenne les grandes décisions politiques sous l'autorité du roi. Val aborde un écusson blanc avec un soleil jaune d'or qui contient un dragon marine, le dragon est l'emblème de Val puisque c'est ici que sont élevés les rares dragons, c'est un symbole de la force du guerrier plein de sagesse, il exprime le fait qu'avant de prendre une décision il vaut mieux réfléchir et pondérer.
+
+Tout d’abord il y a le palais royal, un gigantesque édifice en l'honneur des rois qui se sont succédé. Construit entièrement de marbre blanc, il est visible depuis les plus bas quartiers, il abrite bien sur la famille royale, mais possède également une garnison complète. Les dragonniers logent dans la garnison du palais, ils servent de messagers, d'émissaires, et de gardes personnels pour les princes lors de cérémonies. Pour s’occuper des dragons, le palais emploie les garde-drakes, un ordre qui assiste les dragonniers dans les taches les moins reluisantes (nettoyer les écuries, occuper des armes et armures etc) ce sont plus que de simples écuyers, ils sont reconnus dans la ville et jouissent d'une bonne réputation, Ils ont cependant une espérance de vie faible car les accidents avec les drakes sont courants. 
+Le palais possède également une serre qui recense les espèces végétales du monde entier. Construit par le roi Exceltion, le dernier roi en date, elle s'est remplie grâce aux efforts de la guilde des aventuriers qui a su rapporter de ses voyages une foultitude de plantes, tropicales ou non, si bien que l'on peut dénombrer pas loin de 5 000 espèces différentes. 
+
+Ensuite les temples dédiés aux esprits et aux dieux, ils sont souvent fabriqués de marbres blancs eux aussi mais les décorations sont plus communes, les temples sont souvent couverts de décorations, de prières, de banderoles. La tradition veux que pour que les prières soient exaucées il faut l'écrire ( ou le dessiner ) sur un objet qui a un lien avec l'esprit a joindre, si l'objet en question disparaît alors la prière s’exaucera. Les rues entre les différents temples sont bien souvent bondés et cela même après la tombée de la nuit.  
+
+La Haute ville est peuplée par les hommes et les femmes les plus riches du royaume de Val. Ils possèdent le plus souvent de somptueuses villas avec d'immenses jardins, construites pour les plus grandes dans le même marbre que le palais royal, pour les plus modestes on préférera une pierre plus grise mais tout de même taillée avec soins. Les toits sont en tuiles et quelques places vendent des articles de luxe. Les villas sont protégées des passants par de hauts murs et souvent des milices privées montent la garde dans les rues. Une artère principale relie le quartier des temples a la basse ville.
+
+La basse ville est peuplée des gens ordinaires, ceux qui ont assez d'argent pour s'acheter une maison, ce qui est bien souvent le cas a Val. Ce sont souvent des maisons simples en pierres pour les plus riches, le bois et la chaume est plutôt utilisé pour les maisons plus pauvres.  
+C'est aussi ici que l'on retrouve les différents commerces et autres auberges. On notera les auberges bien connues "l'aiguille d'or" et "le sphèrier" qui sont les auberges les plus renommées, mais aussi "le bouge infâme" qui a aquis une bonne réputation malgré son nom, et "le pub" une auberge pour les gens qui ont moins de moyens. 
+
+Une muraille ceinture la ville, elle a été utilisée lors d'anciennes guerres mais aujourd'hui elle n'est qu'a peine entretenue. Il y a des rumeurs qui prétendent que des tunnels qui permettraient de traverser la ville entière débouchent ici. D'autres rumeurs disent que ces tunnels seraient peuplés de bandits, de monstres ou de gobelins, mais la vérité est ailleurs. 
+
+Le mur d'Alexander est un gigantesque édifice qui clos les frontières de Val, tout ce que protège ce mur est sous protection du palais, c'est a dire la ville, bien sur mais aussi les exploitations minières et les fermes. 
 
 * Herganon : 
+
+Cette ville est peuplé de fiers guerriers. Les conditions de vies sont dures, les précipitations sont plutôt rares et les récoltes sont rarement énormes. La région élève plutôt des chèvres, des aurochs ou des moutons. 
+
+L'absence de relief aux alentours d' Herganon en fait la ville la plus plate. Elle a été construite sur d'anciens nids de griffons, ces derniers ont été dressés et servent de montures de guerre. De grandes tours ont été dressés pour faciliter l'envol en pleine ville ainsi que l’élevage des petits griffons. Cet animal est naturellement l'emblème d'Herganon, Les écus des cavaliers sont rouges avec un griffon noir. 
+
 
 
 * Celes : 
