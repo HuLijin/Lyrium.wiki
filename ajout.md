@@ -126,4 +126,8 @@ Valkyr : L'intendant des dieux, il se charge d'organiser l'approvisionnement de 
 La toile de la réalité : Il faut voir le monde de lyrium comme une immense toile d'araignée très dense ou toutes les choses qui partagent un point commun sont reliées entre eux. Les esprits sont des etres qui peuvent sonder cette toile pour trouver, surveiller, découvrir, appuyer certaines choses qui les interesse, a la manière d'un utilisateur d'internet. Un peut comme si Antares, l'esprit des artisant avait une fenetre internet pour voir les oeuvres d'art ou Nolej recueillais les plaintes des bafoués. Ils peuvent ainsi agir a plusieurs endroits en même temps sans bouger pour autant. En outre, un esprit peut agir ou regarder sur toute la toile mais si ce n'est pas de son domaine cela prends beaucoup plus de temps. C'est Sol, le dieu fondateur qui est a l'origine de la toile, elle a été tissée pour permettre la circulation des energies du calice primordial. 
  
 
-
+Glace primordiale : ne font pas
+Flamme primordiale : ne s'éteint pas
+Emeraude primordial : ne se casse pas
+Souffle primordial : ne sesse jamais de souffler
+Chariot solaire : acier qui peut changer de forme et qui peut canaliser les pouvoirs du porteur
