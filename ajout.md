@@ -33,10 +33,9 @@ Les clans barbares du nord, qui sont appelés les Nordes. ils ont une réputatio
 Les Nordes vivent en milieu hostile, froid, et stérile, heureusement ils peuvent compter sur les nombreux mages de glaces qui naissent dans leurs tribues, ceux ci sont destinés a etre des guides ou des chefs de clan éclairés et les Nordes ne remmetent jamais en doute la parole d'un mage de glace Norde, c'est la pire des insultes. 
 
 
-* L'archipel du Chun-gen
+* L'archipel du Chun-gen (partie carto FAIT)
 
-Miriades d'îles au sud du royaume, c'est une des puissance navale majeur du monde connu. Elles abritent une quantité de peuples tout aussi variés, majoritairement influencé par la plus grande des îles. Si souvent on considère que toutes les îles parlent d'une seule voix, ce n'est pas forcément vrai et de nombreuses dissensions internes freinent sa croissance. 
-Cet archipel abrite les plus féroces des guerrier, les Chun-gen, spécialistes des arts martiaux. Ce sont bien souvent des personnes affiliés a la terres qui deviennent des Chun-gen, et ils servent de garde du corps aux riches qui ont les moyens de les entretenir, c'est pourquoi il est courant de voir des chun-gen bien portants voir obèses (ce qui n'enlève rien a leur férocité). 
+Ce sont bien souvent des personnes affiliés a la terres qui deviennent des Chun-gen, et ils servent de garde du corps aux riches qui ont les moyens de les entretenir, c'est pourquoi il est courant de voir des chun-gen bien portants voir obèses (ce qui n'enlève rien a leur férocité). 
 
 * Le livre sacré (?) lyrium
 
@@ -45,33 +44,9 @@ Au dernières nouvelles il a été aperçu près d'Epraim, un petit village a qu
 
 2. Les villes de Lyrium
 
-* Val : 
+* Val : FAIT
 
-La citée des princes, contient le palais royal. C'est une ville qui rayonne, connaissances, commerce, culture, religion, il y a tout a Val. C'est ici que se prenne les grandes décisions politiques sous l'autorité du roi. Val aborde un écusson blanc avec un soleil jaune d'or qui contient un dragon marine, le dragon est l'emblème de Val puisque c'est ici que sont élevés les rares dragons, c'est un symbole de la force du guerrier plein de sagesse, il exprime le fait qu'avant de prendre une décision il vaut mieux réfléchir et pondérer.
-
-Tout d’abord il y a le palais royal, un gigantesque édifice en l'honneur des rois qui se sont succédé. Construit entièrement de marbre blanc, il est visible depuis les plus bas quartiers, il abrite bien sur la famille royale, mais possède également une garnison complète. Les dragonniers logent dans la garnison du palais, ils servent de messagers, d'émissaires, et de gardes personnels pour les princes lors de cérémonies. Pour s’occuper des dragons, le palais emploie les garde-drakes, un ordre qui assiste les dragonniers dans les taches les moins reluisantes (nettoyer les écuries, occuper des armes et armures etc) ce sont plus que de simples écuyers, ils sont reconnus dans la ville et jouissent d'une bonne réputation, Ils ont cependant une espérance de vie faible car les accidents avec les drakes sont courants. 
-Le palais possède également une serre qui recense les espèces végétales du monde entier. Construit par le roi Exceltion, le dernier roi en date, elle s'est remplie grâce aux efforts de la guilde des aventuriers qui a su rapporter de ses voyages une foultitude de plantes, tropicales ou non, si bien que l'on peut dénombrer pas loin de 5 000 espèces différentes. 
-
-Ensuite les temples dédiés aux esprits et aux dieux, ils sont souvent fabriqués de marbres blancs eux aussi mais les décorations sont plus communes, les temples sont souvent couverts de décorations, de prières, de banderoles. La tradition veux que pour que les prières soient exaucées il faut l'écrire ( ou le dessiner ) sur un objet qui a un lien avec l'esprit a joindre, si l'objet en question disparaît alors la prière s’exaucera. Les rues entre les différents temples sont bien souvent bondés et cela même après la tombée de la nuit.  
-
-La Haute ville est peuplée par les hommes et les femmes les plus riches du royaume de Val. Ils possèdent le plus souvent de somptueuses villas avec d'immenses jardins, construites pour les plus grandes dans le même marbre que le palais royal, pour les plus modestes on préférera une pierre plus grise mais tout de même taillée avec soins. Les toits sont en tuiles et quelques places vendent des articles de luxe. Les villas sont protégées des passants par de hauts murs et souvent des milices privées montent la garde dans les rues. Une artère principale relie le quartier des temples a la basse ville.
-
-La basse ville est peuplée des gens ordinaires, ceux qui ont assez d'argent pour s'acheter une maison, ce qui est bien souvent le cas a Val. Ce sont souvent des maisons simples en pierres pour les plus riches, le bois et la chaume est plutôt utilisé pour les maisons plus pauvres.  
-C'est aussi ici que l'on retrouve les différents commerces et autres auberges. On notera les auberges bien connues "l'aiguille d'or" et "le sphèrier" qui sont les auberges les plus renommées, mais aussi "le bouge infâme" qui a aquis une bonne réputation malgré son nom, et "le pub" une auberge pour les gens qui ont moins de moyens. 
-
-Une muraille ceinture la ville, elle a été utilisée lors d'anciennes guerres mais aujourd'hui elle n'est qu'a peine entretenue. Il y a des rumeurs qui prétendent que des tunnels qui permettraient de traverser la ville entière débouchent ici. D'autres rumeurs disent que ces tunnels seraient peuplés de bandits, de monstres ou de gobelins, mais la vérité est ailleurs. 
-
-Le mur d'Alexander est un gigantesque édifice qui clos les frontières de Val, tout ce que protège ce mur est sous protection du palais, c'est a dire la ville, bien sur mais aussi les exploitations minières et les fermes. 
-
-* Herganon : 
-
-Cette ville est peuplé de fiers guerriers. Les conditions de vies sont dures, les précipitations sont plutôt rares et les récoltes sont rarement énormes. La région élève plutôt des chèvres, des aurochs ou des moutons. 
-
-L'absence de relief aux alentours d' Herganon en fait la ville la plus plate. Elle a été construite sur d'anciens nids de griffons, ces derniers ont été dressés et servent de montures de guerre. De grandes tours ont été dressés pour faciliter l'envol en pleine ville ainsi que l’élevage des petits griffons. Cet animal est naturellement l'emblème d'Herganon, Les écus des cavaliers sont rouges avec un griffon noir. 
-
-La ville est une cité médiévale classique, un château construit sur les bords du fleuve, une muraille qui enserre la haute ville et la basse ville qui déborde de la muraille extérieure. Les maisons sont toutes construites en bois et en chaume et ce qui permet de distinguer les riches des pauvres tient seulement aux sculptures et bas reliefs que l'on trouve sur les devantures. Ces sculptures représentent souvent la famille propriétaire de la maison et son appartenance a un des différents clans. 
-
-Il y a douze tours de griffons, chacune placée a égale distance et ce pour deux raisons : 1) les griffons ont besoins d'espace pour se développer 2) cela permet une intervention rapide des chevaucheurs de griffons. ces derniers servent également l'ordre et il ne fait pas bon être un voleur sous les griffes d'un griffon.     
+* Herganon : FAIT   
 
 * Celes : 
 
@@ -79,49 +54,11 @@ Il y a douze tours de griffons, chacune placée a égale distance et ce pour deu
 * Astos : 
 
 
-3. Les dieux de lyrium : 
-
-Eole : Dieu du vent et de la connaissance, celui qui a offert la connaissance a l'homme, le premier héro, c'est aussi un grand farceur et le dieu des voleurs. Ceux qui volent les riches pour donner aux pauvres, pas ceux qui te plantent une dague rouillée dans le dos pour te piquer ton goûté.  
-   
-Vulcain : Grand maître artisan, il est capable de mettre en forme tout et n'importe quoi, par exemple il peut faire une épée a partir d'un concept.  
- 
-Gaia : Mère nourricière, elle est créatrice de tous les animaux. Elle aime tous ses enfants, même ceux qui ne sont pas sages, même quand elle les punis a grand coup de pluie de pierres ou autre cataclysme magique du même genre.   
-
-Nepton : Le grand inventeur, cloîtré dans son atelier, il invente des trucs, seul lui sais ce qu'il fait et même Éole n'a aucune idée de ce qu'il fait.    
-
-Xenon : Ancienne gardienne de l'arbre des Âmes, elle est devenue complètement barjo et veux liquider tout le monde. Elle a été bannie dans une prison dimensionnelle ou elle construit une armée de démons, appelés engeances, pour, devinez quoi ? conquérir le monde ( of course ! )    
-
-Nolej : l'esprit de l'ordre social et de la justice. Il aime que tout soit carré, sinon il chie des éclairs jusqu'a ce que le fauteur de trouble soit chatié. Il est très facile a contrarier. 
-
-Alest : L'esprit du voyage, Il aide et guide les voyageurs, ceux qui font du commerce ou ceux qui sont perdus. Ce n'est pas une entité a prendre a la légère même s'il aime incarner des Fées ou des lutins farceurs, il peut mener des caravanes entières a leur perte s'il ne se sent pas pris au sérieux. Il les guides avec les astres c'est pourquoi c'est aussi l'esprit de l'astronomie.  
-   
-Bassil : L'esprit des écrits, il aime par dessus tout les belles lettres et les mots d'esprits. Il n'est pas courant dans la vie de tous les jours mais gare a l'érudit qui détruirais par mégarde un livre car son courroux peut être terrible ! il peut rendre ceux qui l'ont offensé incapables de lire et d'écrire !    
-
-La Dame : L'esprit de la neige dans les royaumes Nordes. Elle est très respectée, car pour la plupart du temps elle est bienveillante, mais si la neige est souillée elle peut entrer dans une colère froide ( ha ha !) et engloutir des villages entier sous la neige. Elle prends souvent la forme d'un lièvre blanc.   
- 
-Slejpnir : Esprit du vent glacial dans les royaumes Nordes. Il est craint par beaucoup, car il représente l'inconstance du froid, s'il peut décider de vous laisser entrer sur son territoire, si l'envie l'en prends il peut tout a fait décider de décimer tout ce qu'il trouve sur son chemin. Il prends la forme d'un grand aigle, lui et Ka'art se mènent une bataille sans merci. 
- 
-Ka'art : L'esprit du permafrost, de la terre gelée éternellement. Il prend souvent la forme d'un gigantesque sanglier, et est très territorial, s'il vous a à la bonne il se battra même personnellement pour vous sortir du pétrin, mais si vous lui manquez de respect a lui ou a sa harde il n'hésitera pas a tout faire pour vous exterminer.   
-  
-Londe : l'esprit de la mer et de la navigation, Il prends la forme d'un très grand serpent marin, il aime que les marins lui fasse des offrandes avant de partir en mer, s'il n'a pas reçu au moins un baril de chair animale il engloutira le bateau et mangera les occupants pour l'affront. S'il est content il pourra lui même pousser le bateau jusqu'à bon port.      
-
-Nimbus : L'esprit capricieux des nuages, on n'est jamais sur de rien avec Nimbus, et même si il réponds parfois aux prières pour donner le temps qu'il fera, peut etre qu'il ne le fera pas, personne ne sait. Il apprécie les offrandes d'encens et les vapeurs des spiritueux.   
-
-Malleus : C'est un esprit un peu particulier, il s'agit en réalité du marteau de vulcain, doué d'une volonté propre, il est l'esprit des artisans et saint patron des œuvres manuelles. Lui manquer de respect équivaux le plus souvent a s’asseoir sur tout objet de valeurs, puisque ces derniers vous brûlerons littéralement les mains lorsque vous les toucherez. On trace souvent une rune représentant un marteau a l'entrée des magasins pour porter chance.
-   
-Lavant : L'esprit qui tisse le destin, mais aussi l'esprit de la trahison. C'est un esprit schizophrène, et finalement lui vouer un culte est plutôt malsain. Il tisse le destin des gens et est pour cela souvent représenté comme un ver a soie ou une araignée.   
-  
-Stale : L'esprit du foyer et des auberges, il est le saint patron des cuisiniers puisqu'il est lui même un grand amateur de nourriture. Il apporte la protection aux voyageurs en fin de voyage et aux aubergistes respectueux de ses préceptes. Malheur a celui qui ne respecterais pas ses dogmes, car il est capable d'affamer un village en représailles !     
-
-Golem : L'esprit des joyaux et des pierres précieuses. On le dit friand de roches rares et bien des aventuriers lui vouent un culte. Mais attention a celui qui essayerais de le rouler, il n'est pas facile de tromper un esprit. S'il se rends compte qu'il a été dupé il peut ballayer des montagnes pour détruire ceux qui ont cherché a le tromper. 
-   
-Sylphe : L'esprit des forêts, on la trouve souvent en lisière, prête a défendre ses arbres a la pointe de sa lance. Elle tolère les individus qui ne font pas de dégats a la forêt mais est terrifiante de violence contre ceux qui osent cueillir la moindre fleur sans sa permission.   
-
-Sangre : L'esprit en charge de l'arbre des âmes. On prie souvent Sangre pour apaiser la peine d'un mourant mais la réalité c'est qu'elle ne peut quitter son arbre et ne peut entendre toutes les âmes en peine. Bien souvent si la personne qui meurt était d'une grande bonté ou qu'elle a accomplie un fait d'arme exceptionnel elle peut envoyer une Valkyrie pour que l'âme soit amenée auprès des héros qui côtoient les dieux dans le Hall des héros.      
+3. Les dieux de lyrium : FAIT  
 
 Autres : 
 
-Valkyr : L'intendant des dieux, il se charge d'organiser l'approvisionnement de la tour des dieux, bâtiment flottant dans le ciel autour du monde. C'est l'un des premiers héros, et un compagnon d’Éole dans sa saga. ( il ne se lasse pas de la raconter d'ailleurs mais s'il pouvais changer de registre ça pourrais rendre le personnage supportable ). il est entourée de ses Valkyries (quel mégalo celui là ... ) et tout guerrier rêve d'accomplir un grand exploi pour pouvoir avoir l'honneur de dîner a sa table après la mort.   
+Valkyr : FAIT
 
 La toile de la réalité : Il faut voir le monde de lyrium comme une immense toile d'araignée très dense ou toutes les choses qui partagent un point commun sont reliées entre eux. Les esprits sont des etres qui peuvent sonder cette toile pour trouver, surveiller, découvrir, appuyer certaines choses qui les interesse, a la manière d'un utilisateur d'internet. Un peut comme si Antares, l'esprit des artisant avait une fenetre internet pour voir les oeuvres d'art ou Nolej recueillais les plaintes des bafoués. Ils peuvent ainsi agir a plusieurs endroits en même temps sans bouger pour autant. En outre, un esprit peut agir ou regarder sur toute la toile mais si ce n'est pas de son domaine cela prends beaucoup plus de temps. C'est Sol, le dieu fondateur qui est a l'origine de la toile, elle a été tissée pour permettre la circulation des energies du calice primordial. 
  
