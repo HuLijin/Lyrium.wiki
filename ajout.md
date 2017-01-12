@@ -53,21 +53,31 @@ Magie et technologie
 
 Toile de la réalité  
 
+La magie dans ce monde s'appuie sur le principe de "si on pense que ça existe alors ça existe", c'est un peu plus complexe que ça en réalité mais dans la pratique c'est ainsi que ça se passe. Chaque idée, chaque objet et chaque etre vivant est une pièce d'un immense puzzle d’énergies magiques, tous reliés par des points communs,( par exemple deux objets fabriqués par la même personne auront un lien ). Les mages qui étudient la magie appellent les particules qui transmettent cette énergie les Thaums, et les réseaux que les thaums tissent entre les différents objets constituent la toile de la réalité. 
+
+Les esprits et les dieux peuvent parcourir cette toile, ils peuvent voir les objets ou les êtres qui sont reliés entre eux et qui partagent une affinité avec. Un exemple concret, Malleus, l'esprit des artisans peut aider quelqu'un a fabriquer un objet s'il le souhaite, et ce sans se déplacer.  
+
+
 Pole technologique d'Astos :   
-Les inventeurs sont tres bons pour inventer des trucs, pas pour les vendre ou même les faire partager au public. c'est tellement compliqué/dangereux/aléatoire de travailler avec un inventeur que même le plus fous des marchands ne s'y risque pas. Il faut dire que les inventions des inventeurs sont le plus souvent instables et explosent. Le pôle technologique est un endroit dynami(t)que, des inventions et des découvertes se font tous les jours. 
+Les inventeurs sont très bons pour inventer des trucs, pas pour les vendre ou même les faire partager au public. c'est tellement compliqué/dangereux/aléatoire de travailler avec un inventeur que même le plus fous des marchands ne s'y risque pas. Il faut dire que les inventions des inventeurs sont le plus souvent instables et explosent. Le pôle technologique est un endroit dynami(t)que, des inventions et des découvertes se font tous les jours. 
 En outre, il y a des ballons a hydrogène, des mousquets a barillets multiples, des systèmes de captation de son et d'image, des machines a vapeur, des bobines qui stockent électricité, mais toutes ces inventions on une mauvaise réputation ( justifiée ), celle de raccourcir drastiquement la vie de leurs utilisateurs et/ou de l'entourage immédiat. 
- 
+
+Le niveau technologique dans le royaume est a peu près similaire a celui du 11em-12em siècle en Europe, alors qu'a Astos il y a deux siècles de plus, réservé aux riches marchands. 
+
+
 Hautes instances magiques de Celes 
+Si la magie est quelque chose de banal elle n'est pas pour autant accessible a tout le monde. Certaines personnes sont plus douée que d'autres pour manier les énergies magiques, ce peut être un don inné ou bien une pratique assidue. Le royaume a bien compris qu'il était dans son intérêt de posséder le plus de mages possibles, d'où la création d'une Université a Celes chargée de recruter des jeunes doués pour la magie et d'en faire des mages compétents pour aider dans divers domaines de la vie courante. On trouve des mages formés par l'université dans des domaines divers, de la construction de bâtiment a l'administration, en passant par l'armée, mais aussi des postes modestes comme préfet en dans un petit village ( le préfet se charge de faire le lien entre le roi et les petits villages, il se charge de l'administratif en général, voir de l'éducation ), éducateur, voir tout simplement paysan. 
 
-
+La haute instance de la magie recrute les jeunes mages, les forme, mais elle étudie aussi les énergies magiques pour comprendre comment cela fonctionne. C'est aussi a la haute instance de magie que sont inventé la plupart des sortilèges standards.    
+Globalement la magie est omniprésente mais n'a un impact que très léger sur le monde, pas de téléportation, ni de machines volantes.C'est du au fait qu'elle est absolument instable et parfois imprévisible, utiliser la magie c'est jouer a la roulette russe, en un peu moins dangereux tout de même.  
 
 Us et coutumes
 
 Hommes :  
 - Vallois :  
-- Nordes
-- Chun-gen
-- Omaden
+- Nordes :  
+- Chun-gen :  
+- Omaden :  
 
 Nains :  
 Non-morts :  
@@ -95,9 +105,9 @@ Aventuriers
 Génies du mal
 Mendiants
 Ordre des Assassins
-Tribues Norde
-Tribues d' Hergannon
+Tribus Norde
+Tribus d' Hergannon
 Inventeurs
-Grande bibliotheque  
-
+Grande bibliothèque  
+Médecins 
 Ménagerie de Gaia :  
