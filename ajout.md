@@ -57,6 +57,7 @@ La magie dans ce monde s'appuie sur le principe de "si on pense que ça existe a
 
 Les esprits et les dieux peuvent parcourir cette toile, ils peuvent voir les objets ou les êtres qui sont reliés entre eux et qui partagent une affinité avec. Un exemple concret, Malleus, l'esprit des artisans peut aider quelqu'un a fabriquer un objet s'il le souhaite, et ce sans se déplacer.  
 
+Lorsqu'un mage lance un sort il influe sur les thaums et modifie la réalité pour faire l'effet de son sort, plus le sort est puissant plus il demande une compréhension des énergies et donc des thaums. ( ce peut etre de manière instinctive ou réfléchie )
 
 Pole technologique d'Astos :   
 Les inventeurs sont très bons pour inventer des trucs, pas pour les vendre ou même les faire partager au public. c'est tellement compliqué/dangereux/aléatoire de travailler avec un inventeur que même le plus fous des marchands ne s'y risque pas. Il faut dire que les inventions des inventeurs sont le plus souvent instables et explosent. Le pôle technologique est un endroit dynami(t)que, des inventions et des découvertes se font tous les jours. 
