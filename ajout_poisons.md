@@ -6,18 +6,12 @@ Indicateur de temps pour agir :
 
 Immédiat   
 
-1d3 tours  
-
-1d6 tours  
-
-1 heure  
-
-1 jour  
-
-1 mois  
-
-1 an  
-
+*1d3 tours  
+*1d6 tours  
+*1 heure  
+*1 jour  
+*1 mois  
+*1 an  
 
 Indicateur de dégat/soins :  
 
