@@ -28,8 +28,7 @@ Ajout : il y a 6 clans qui regrouppent l'enssemble de la population d'Herganon, 
 
 
 * Celes :  
-La grande ville de la magie, Celes était autrefois plus étendue qu'elle ne l'est actuellement, elle etait si vaste qu'avant elle s'étendait jusqu'a un mur situé a une trentaine de kilomètres de son emplacement actuel et beaucoup de villages dans cette zone attestent de son étendue. 
-
+La grande ville de la magie, Celes était autrefois plus étendue qu'elle ne l'est actuellement, elle etait si vaste qu'avant elle s'étendait jusqu'a un mur situé a une trentaine de kilomètres de son emplacement actuel et beaucoup de villages dans cette zone attestent de son étendue.  
 La ville est construite a partir de roches calcaires et a une tres belle couleur blanche que les habitants revendiquent. Le blanc est une couleur tres appréciée dans le centre ville, près de la tour des hautes instances de la magie et près du quartier marchand  
 
 
