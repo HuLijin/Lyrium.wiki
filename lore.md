@@ -36,7 +36,7 @@ Pendant le règne de ces différents souverains ils eurent tous a coeur d’**am
 
 Le dernier de la lignée des grand roi se nomme **Exceltion**, **le plus apprécié** des monarques. Il a oeuvré pour mettre en place un **ordre de médecins** qui soignerait gratuitement les plus pauvres comme les plus riches, financé avec les impôts sur la vente de produits de loisirs. Il a également fait construire à **Val** une **immense serre** où sont stockées toutes sortes de plantes, des plus communes aux plus insolites. Ce bâtiment exceptionnel a été construit conjointement au **palais royal** respectant fidèlement l’architecture du bâtiment tout en permettant un maximum de surface et de lumière. 
 
-Exceltion possède deux fils, jumeaux mais diamétralement opposés au niveau comportement. L’un est un beau parleur, un homme de cour, ainsi qu’un homme d’affaire d'exception. Il se nomme **Delmétir**. l’autre est taciturne, un homme d’action et d’exterieur, un meneur d’homme.  
+Exceltion possède deux fils, jumeaux mais diamétralement opposés au niveau comportement. L’un est un beau parleur, un homme de cour, ainsi qu’un homme d’affaire d'exception. Il se nomme **Amar**. l’autre est taciturne, un homme d’action et d’exterieur, un meneur d’homme. Il se nomme **Delmet**.   
 
 ### La guerre Fratricide
 
@@ -46,6 +46,6 @@ Delmétir, bien décidé à prendre le trône, même par la force, trouva refuge
 
 Il va alors déclarer l’**indépendance d’Herganon**, suivi par toutes les plus grandes familles et **fermera les frontières** empêchant tout commerce.
 
-Parmis les fidèles de Delmétir qui l’ont suivis il y a **Marhen, l’assassin**. Marhen est très certainement l’assassin le plus redoutable que le royaume ait jamais connu, mais c’est aussi le plus cruel et il a très vite oublié le code des assassins. 
+Parmis les fidèles de Amar qui l’ont suivis il y a **Marhen, l’assassin**. Marhen est très certainement l’assassin le plus redoutable que le royaume ait jamais connu, mais c’est aussi le plus cruel et il a très vite oublié le code des assassins. 
 
-Pendant quelques mois il fera infiltrer des cavaliers qui auront pour but de piller les villages aux alentours de **Célès**. Ne pouvant rester impassible Celes envoya une délégation de diplomates qui ne revirent jamais le jour, enfermés dans les geôles obscures d'Herganon sous prétexte d'espionnage, Delmétir avais réellement l’intention de faire basculer le royaume dans un conflit. 
+Pendant quelques mois il infiltre des cavaliers qui auront pour but de piller les villages aux alentours de **Célès**. Ne pouvant rester impassible, Val, avec l'accord le soutient de Célès, envoie une délégation de diplomates qui ne revirent jamais le jour, enfermés dans les geôles obscures d'Herganon sous prétexte d'espionnage, Amar a réellement l’intention de faire basculer le royaume dans un conflit. 
