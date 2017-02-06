@@ -95,25 +95,42 @@ Economie
 
 Routes commerciales majeures :  
 
-Personnages emblematiques
+Personnages emblématiques
 
-Le roi
+Le roi :  Le roi Exceltion est un roi adoré par ses sujets, il est perçu comme juste et il a fait beaucoup pour son peuple. C'est lui qui a instauré l'ordre des Médecins et qui a permi l’essor de beaucoup de guildes. Cependant il a quand même des opposants, car en favorisant le peuple il s'est fait quelques ennemis auprès des nobles. Aujourd'hui Exceltion est très vieux et est sur la fin de sa vie. il est très souvent malade et sait qu'il ne lui reste que quelques années a vivre. 
+
 Les contes :  
-- Astos
-- Celes
-- Hergannon
-Les princes jumeaux
-Hauts dignitaires (Religion, Guildes, militaire )
+
+- Astos : Reinart est un homme très occupé, après tout certains quartiers de sa ville explosent tous les jours, sans parler de la récente, mais néamoins active, guilde des génies du mal qui cause des catastrophe magiques. On ne sais pas comment il fait pour que tout n'explose pas, mais ce qui est sur c'est que personne ne veut etre a sa place. ce doit etre un génie de l'organisation. Reinart est un mage de glace et comme tout mage de glace il adore l'ordre, il ne supporte pas le désordre causé par tous ces alchimistes et autres savants, mais il sait aussi que c'est ce qu'il fait vivre le comté, alors il fait des compromis, mais en temps qu'alchimiste ou vapomancien il est inutile de venir lui demander quelque chose. 
+
+- Celes : Darin est un vieil homme apathique. Le Comte de Célès ne possède finalement pas beaucoup de pouvoirs politiques, son seul rôle est d'arbitrer le parlement. S'il est si blasé c'est que chaque loi, chaque décision qui est discuté au parlement met souvent des mois avant d'aboutir a quelque chose de concret, en periode de conflict ce système est très inefficace car il rends les décisions politiques très lentes. Darin autrefois plein d'entrain et de fougue politique est aujourd'hui résigné, toutes ces années a lutter contre un systême qui se bat pour le prix des chaussettes et la taxe sur les ordures peut venir a bout de n'importe quel esprit, même tres aiguisé.  
+
+- Herganon : Kargan, le chef de guerre d'un des clans est désigné comme Comte, mais ces derniers temps il est vrai que ça a beaucoup bougé. Pour choisir un Comte a Herganon il faut que les clans se mettent d'accord par un vote, mais les votes sont pondérées en fonction de l'importance des clans.   
+
+- Les princes : Amar, Delmet, Domus
+
+- Hauts dignitaires (Religion, Guildes, militaire )
+  + Goldur (aventuriers)
+  + Lavian (Religion)
 
 factions et guildes majeures
 
 Aventuriers
+
 Génies du mal
+
 Mendiants
+
 Ordre des Assassins
+
 Tribus Norde
+
 Tribus d' Hergannon
+
 Inventeurs
+
 Grande bibliothèque  
+
 Médecins 
+
 Ménagerie de Gaia :  
