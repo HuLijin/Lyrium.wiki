@@ -40,9 +40,9 @@ Exceltion possède deux fils, jumeaux mais diamétralement opposés au niveau co
 
 ### La guerre Fratricide
 
-La fin du règne d’Exceltion approche, ce dernier se fait vieux et est mourant. Comme le veut la tradition il convient que l'aîné des fils hérite du trône, mais lors d’un repas Delmétir, **le premier fils**, se montra tellement arrogant qu’il **fut chassé du palais**. 
+La fin du règne d’Exceltion approche, ce dernier se fait vieux et est mourant. Comme le veut la tradition il convient que l'aîné des fils hérite du trône, mais lors d’un repas Amar, **le premier fils**, se montra tellement arrogant qu’il **fut chassé du palais**. 
 
-Delmétir, bien décidé à prendre le trône, même par la force, trouva refuge avec quelques un de ses plus fidèles suivants à **Herganon**. Ses talents d’orateurs et ses origines lui donnèrent une légitimité et il fut bientôt a la tête du comté après quelques affaires un peu louches. 
+Amar, bien décidé à prendre le trône, même par la force, trouve refuge avec quelques un de ses plus fidèles suivants à **Herganon**. Ses talents d’orateurs et ses origines lui donne une légitimité et il fut bientôt a la tête du comté après quelques affaires un peu louches. 
 
 Il va alors déclarer l’**indépendance d’Herganon**, suivi par toutes les plus grandes familles et **fermera les frontières** empêchant tout commerce.
 
