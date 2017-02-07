@@ -6,12 +6,17 @@ Peut etre exception pour recharge rapide
 Action simple : attaquer, lancer un sort, manœuvres spécifique 
 Action de déplacement : se déplacer (lol), monter sur une table etc ... 
 
-Rework frappe puissante => Frappe multiples, au lieu de faire une attaque, le personnage en fait n ( le nombre de points investi dans la manoeuvre ), il perds ainsi n PF, si plusieurs attaques sont effectuées l'action devient complexe. Pour chaque parade le défenseur perd un dé de défense. 
+Rework frappe puissante => Frappe multiples, au lieu de faire une attaque, le personnage en fait n ( le nombre de points investi dans la manoeuvre ), il perds ainsi n PF, si plusieurs attaques sont effectuées l'action devient complexe. Pour chaque parade le défenseur perd un dé de défense. Pour 3 points dépensés dans cette manoeuvre le personnage peut faire une attaque de zone a la place avec n le bonus pour toucher. 
 
-Rework focalisation => Focalisation, permet de faire appel a l’expérience n fois pour relancer un sort qui aurais du échouer, il ne dépense pas de PM supplémentaire pour les sorts qui auraient du rater. de plus, s'il le souhaite le lanceur de sort peut augmenter son résultat en ajoutant n PM blablabla. 
+Rework focalisation => Focalisation, permet de faire appel a l’expérience n fois pour relancer un sort qui aurais du échouer, il ne dépense pas de PM supplémentaire pour les sorts qui auraient du rater. de plus, s'il le souhaite le lanceur de sort peut augmenter son résultat en ajoutant n PM blablabla. Pour 4 points investis un deuxième sort peut etre lancé par tour si le premier sort est une réussite. 
 Ne se combine pas avec des manœuvres comme attaque/ défense magique ou duel de flux. 
 
-Rework aura => Aura 
+Rework aura => Aura ( duh ! super utile ! ) 
+- Visibilité magique ( 1 point ) 
+- résiste a la douleur auto ( 2 points ) sauf crit majeur
+- évasion avec pouvoir ( 3 points )
+- resistance crit magiques +1 par points au dessus de ce palier ( 4 points )
+- resistance physique +1 par point au dessus de ce palier ( 5 points ) 
 
 Ajout volonté : La résistance aux critiques magique augmente +1 pour 7 en VOL,  +2 pour 9 en VOL 
 
