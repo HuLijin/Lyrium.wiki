@@ -12,11 +12,12 @@ Rework focalisation => Focalisation, permet de faire appel a l’expérience n f
 Ne se combine pas avec des manœuvres comme attaque/ défense magique ou duel de flux. 
 
 Rework aura => Aura ( duh ! super utile ! ) 
-- Visibilité magique ( 1 point ) 
-- résiste a la douleur auto ( 2 points ) sauf crit majeur
-- évasion avec pouvoir ( 3 points )
-- resistance crit magiques +1 par points au dessus de ce palier ( 4 points )
-- resistance physique +1 par point au dessus de ce palier ( 5 points ) 
+- Visibilité magique ( 1 point ) compte comme un taunt vis a vis de certains monstres 
+- évasion avec pouvoir ( 2 points )
+
+Lors d'une défense
+- si pris par surprise +1 au score de Mae par points au dessus de ce palier ( 3 points )
+- si pris par surprise +1 au score de Pou par point au dessus de ce palier ( 4 points ) 
 
 Ajout volonté : La résistance aux critiques magique augmente +1 pour 7 en VOL,  +2 pour 9 en VOL 
 
