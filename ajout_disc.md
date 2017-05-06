@@ -24,3 +24,4 @@ Ajout volonté : La résistance aux critiques magique augmente +1 pour 7 en VOL,
 Ajout constitution : La résistance aux critiques physique est augmenté +1 pour 7 en CON, +2 pour 9 en CON . De plus l'endurance sert également pour la résistance a la douleur, si un mage lance un sort alors qu'il a subit un critique ce tour ci alors il doit passer un test de résistance a la douleur de 10 pour lancer son sort. Ce test peut être remplacé par un test de Volonté 12.  
 
 Rework rituel rapide => Rituel : Pour chaque point investi dans la manoeuvre l'it bonus est de 2 ( il est de 2 sans points investis +2 par point ), Tracer un cercle de rituel est une action complexe, le test pour réussir le tracer est de 12 en habilité manuelle ( hab manuelle ) la difficulté du test est réduit de un point jusqu'a 8 a chaque point investi dans la manoeuvre. 
+
