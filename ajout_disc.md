@@ -25,3 +25,6 @@ Ajout constitution : La résistance aux critiques physique est augmenté +1 pour
 
 Rework rituel rapide => Rituel : Pour chaque point investi dans la manoeuvre l'it bonus est de 2 ( il est de 2 sans points investis +2 par point ), Tracer un cercle de rituel est une action complexe, le test pour réussir le tracer est de 12 en habilité manuelle ( hab manuelle ) la difficulté du test est réduit de un point jusqu'a 8 a chaque point investi dans la manoeuvre. 
 
+Mourir dans lyrium : 
+
+Un personnage meurt quand une des jauges passe en dessous de 2 fois la valeur de constitution (PV/PF) ou de volonté (PM)
