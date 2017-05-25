@@ -12,4 +12,11 @@ Les fiches standard, il est conseillé de ne pas en mettre plus de 5.
 
 + Les boss
 
-Les boss ont un bonus a la parade et encaissent tout le temps, ils ont un nombre de PV égal au nombre de membre du groupe multiplié par leur niveau multiplié par 10
+Les boss ont un bonus a la parade et encaissent tout le temps, ils ont un nombre de PV égal au nombre de membre du groupe multiplié par leur niveau multiplié par un indice de PV de 10 à plus, de plus pour la plupart ils sont insensible à certains critiques ou ont une résistance plus élevé ou ont une immunité un mode.
+
+On peut faire des catégories de monstres pour les catégoriser selon leurs résistance : 
+
+Animal: craint feu résiste physique
+Morts vivants
+Esprit
+Être magique
