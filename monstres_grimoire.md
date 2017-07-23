@@ -20,7 +20,75 @@ Chimère : Le passage de petite chimère a chimère est assez vague, mais on peu
 
 Ultra Chimère : Le processus de transformation en ultra chimère est lent, il faut pour cela qu'une chimère rencontre un homme. Elle copie alors ses facultés mentales et devient un adversaire redoutable, elle peut également utiliser de puissants sortilèges. 
 
+Les morts vivants : 
 
+Errant
+
+Vampire
+
+Liche
+
+Goule
+
+Squelette
+
+Spectre
+
+Les animaux : 
+
+Loup
+
+Cerf
+
+Crabe de terre
+
+Machefer
+
+Les créatures humanoïdes : 
+
+Gobelins
+
+Lutins 
+
+Huissier
+
+Les monstres fantastiques : 
+
+Minotaure
+
+Centaure
+
+Ravadent
+
+Chérubin
+
+Udon
+
+Enfant du chaos
+
+Les créatures anciennes : 
+
+Dragon ( Anciens gardiens, on dit qu'ils sont les premiers de la ménagerie de Gaia )
+
+Lamia ( chanteuse et mangeuse de rêve ) 
+
+Les esprits incarnés ( ascendants ) : 
+
+Nymphe ( gardienne des forêts )
+
+Sanglier de Kaart
+
+Aigle de Slejpnir
+
+Lapin ( mais c'est pas un lapin, enfin si mais c'est compliqué ) 
+
+Golem ( le père des golems ) 
+
+Les êtres magiques : 
+
+Dindenbois ( un jouet qui est devenu une créature magique apres avoir été trop exposé a des émanations magiques ) 
+
+Golem ( les fils de Golem )
 
 
 
