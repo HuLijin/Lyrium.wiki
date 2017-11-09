@@ -10,6 +10,7 @@
 
 * [Caractéristiques](perso_carac)
 * [Talents](perso_talents) et [défauts](perso_defauts)
+* [Races jouables](perso_races)
 * Comment créer un personnage ?
 * Comment faire monter de niveau son personnage ?
 * Recueil de personnages créés lors des tests
