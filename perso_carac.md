@@ -2,10 +2,10 @@
 
 ## Listing des carcatéristiques
 
-* Caractéristiques primaires
-* Caractéristiques secondaires
-* Jauges
-* Caractéristiques de combat
+* [Caractéristiques primaires](perso_carac_I)
+* [Caractéristiques secondaires](perso_carac_II)
+* [Jauges](perso_carac_jauges)
+* [Caractéristiques de combat](perso_carac_combat)
 
 ## Que signifient les caractéristiques dans Lyrium ?
 
