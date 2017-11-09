@@ -11,7 +11,7 @@
 
 |Création|Règles de jeu|Univers|Téléchargements|
 |---|---|---|---|
-|[Personnage](idx_perso)<br/>[Magie](idx_magie)<br/>[Artisanat](idx_obj)|Lancers de dés<br/>Combat<br/>Voyage|Histoire<br/>Géographie<br/>Religion|Campagnes<br/>Bestiaire<br/>Autres ressources|
+|[Personnage](idx_perso)<br/>[Magie](idx_magie)<br/>[Artisanat](idx_obj)|[Lancers de dés](idx_tests)<br/>[Combat](idx_combat)<br/>[Voyage](idx_voyage)|[Histoire](idx_hist)<br/>[Géographie](idx_geo)<br/>[Religion](idx_religion)|[Campagnes](idx_campagnes)<br/>[Bestiaire](idx_bestiaire)<br/>[Autres ressources](idx_dl)|
 
 ## Pré-rédaction de l'index du site web
 
