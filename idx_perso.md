@@ -7,9 +7,11 @@
 * Comment le personnage gagne de l'expérience ?
 * [Caractéristiques](perso_carac)
 * [Talents](perso_talents) et [défauts](perso_defauts)
-* Créer un personnage
-* Faire monter de niveau son personnage
+* Comment créer un personnage ?
+* Comment faire monter de niveau son personnage ?
 * Recueil de personnages créés lors des tests
+* Comment créer un monstre ?
+* Bestiaire (lien vers la section **Matériel additionnel**)
 
 ## Que veut dire "incarner un personnage" ?
 
