@@ -18,10 +18,6 @@
 
 ## À garder dans un coin
 
-[Ajout](ajout)
-
-[Ajout Poisons](ajout_poisons)
-
-[Ajout Monstres](ajout_crea_monstres)
-
-[Ajout Modification a discuter](ajout_disc)
+* [Ajout](ajout)
+* [Ajout Monstres](ajout_crea_monstres)
+* [Ajout Modification a discuter](ajout_disc)
