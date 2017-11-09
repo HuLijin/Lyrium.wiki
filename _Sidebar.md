@@ -1,7 +1,9 @@
 # Lyrium - JdR papier
 
 Travail à faire **09/11/2017** <br/>
-Centraliser toutes les infos à nouveau sur le wiki, dans les futures nouvelles sections du site. Puis refaire les sections du site, nettoyer le CSS, préparer les textes et les illustrations. Le site va temporairement conserver uniquement les différents calculateurs et les ressources à télécharger.
+* Centraliser toutes les infos à nouveau sur le wiki, dans les futures nouvelles sections du site. 
+* Puis refaire les sections du site, nettoyer le CSS, préparer les textes et les illustrations. 
+* Le site va temporairement conserver uniquement les différents calculateurs et les ressources à télécharger.
 
 ## Navigation rapide
 
