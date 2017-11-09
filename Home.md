@@ -11,12 +11,12 @@
 
 |Création|Règles de jeu|Univers|Matériel additionnel|
 |---|---|---|---|
-|Personnage<br/>Magie<br/>Artisanat|Lancers de dés<br/>Combat<br/>Voyage|Histoire<br/>Géographie<br/>Religion|Campagnes<br/>Bestiaire<br/>Téléchargements|
+|[Personnage](idx_perso)<br/>[Magie](idx_magie)<br/>[Artisanat](idx_obj)|Lancers de dés<br/>Combat<br/>Voyage|Histoire<br/>Géographie<br/>Religion|Campagnes<br/>Bestiaire<br/>Téléchargements|
 
 ## Pré-rédaction de l'index du site web
 
 
-## À garder dnas un coin
+## À garder dans un coin
 
 [Ajout](ajout)
 
