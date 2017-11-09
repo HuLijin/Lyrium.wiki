@@ -16,6 +16,10 @@
 * Comment créer un monstre ?
 * Bestiaire (lien vers la section **Matériel additionnel**)
 
+
+***
+
+
 ## Que veut dire "incarner un personnage" ?
 
 *Description du texte et de l'illustration présents sur la page du site*
