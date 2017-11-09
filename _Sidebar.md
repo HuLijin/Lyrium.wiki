@@ -1,4 +1,4 @@
-# Lyrium - JdR papier
+# Lyrium
 
 Travail à faire **09/11/2017** <br/>
 * Centraliser toutes les infos à nouveau sur le wiki, dans les futures nouvelles sections du site. 
