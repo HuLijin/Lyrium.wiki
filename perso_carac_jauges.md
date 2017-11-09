@@ -1,0 +1,1 @@
+# [Lyrium](home) > [Personnage](idx_perso) > [Caractéristiques](perso_carac) > Jauges
