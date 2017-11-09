@@ -9,9 +9,9 @@
 
 ## Liens
 
-|Création|Règles de jeu|Univers|Matériel additionnel|
+|Création|Règles de jeu|Univers|Téléchargements|
 |---|---|---|---|
-|[Personnage](idx_perso)<br/>[Magie](idx_magie)<br/>[Artisanat](idx_obj)|Lancers de dés<br/>Combat<br/>Voyage|Histoire<br/>Géographie<br/>Religion|Campagnes<br/>Bestiaire<br/>Téléchargements|
+|[Personnage](idx_perso)<br/>[Magie](idx_magie)<br/>[Artisanat](idx_obj)|Lancers de dés<br/>Combat<br/>Voyage|Histoire<br/>Géographie<br/>Religion|Campagnes<br/>Bestiaire<br/>Autres ressources|
 
 ## Pré-rédaction de l'index du site web
 
