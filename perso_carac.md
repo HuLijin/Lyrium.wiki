@@ -9,4 +9,4 @@
 
 ## Que signifient les caractéristiques dans Lyrium ?
 
-## Comment utiliser les caractéristiques dnas Lyrium ?
+## Comment utiliser les caractéristiques dans Lyrium ?
