@@ -9,7 +9,7 @@
 
 ### Liens associés
 
-*
+* [Fonctionnement de la royauté à Val](geo_royaute)
 *
 *
 
