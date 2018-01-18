@@ -48,4 +48,15 @@ La première étape pour déterminer le degré de difficulté d'un sort est de l
 
 *Connaitre la localisation veut dire que le lanceur de sort s'y est rendu personnellement et s'en souvient très bien ou qu'il a une carte précise de la zone qu'il veut viser et une très très bonne vision 3D.
 
+|Difficulté|Distance (lanceur et/ou cible en mouvement)|
+|---|---|
+|Inratable|sort lancé sur soi|
+|Très facile (TF)| |
+|Facile (F)|sort nécessitant un contact|
+|Normal (N)|distance <4m|
+|Difficile (D)|distance <16m|
+|Très difficile (TD)|distance <32m|
+|Impossible (I)|distance <100m|
+|Divin|nécessite une ligne de vue, mais pas de distance maximale|
+
 La seconde étape est de classer les difficultés des composantes de la plus faible à la plus forte.
