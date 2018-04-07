@@ -2,7 +2,7 @@
 
 ## Sommaire
 
-* Deux types de magie coexistent dans Lyrium
+* [Deux types de magie coexistent dans Lyrium](idx_magie#deux-types-de-magie-coexistent-dans-lyrium)
 * La théorie des éléments qui façonnent le comportement
 * Comment lancer un sort ?
 * Comment créer un sort ?
@@ -21,15 +21,16 @@
 
 ## Deux types de magie coexistent dans Lyrium
 
-* Description d'ambiance sur la magie dans Lyrium
+* Description d'ambiance sur la magie dans Lyrium.*
 
 ### La magie élémentaire
 
-* Description des 4 éléments, de la manière dont sont lancés les sorts, d'un point de vue RP. Parler ici des ascendants élémentaires, du fait que la magie façonne les caractères.
+* Description des 4 éléments, de la manière dont sont lancés les sorts, d'un point de vue RP. Parler ici des ascendants élémentaires, du fait que la magie façonne les caractères.*
 
 ### La magie profane
 
-* Description des deux derniers "éléments", de l'importance du focus et du fait que c'est la forme de magie la plus répandue.
+* Description des deux derniers "éléments", de l'importance du focus et du fait que c'est la forme de magie la plus répandue.*
+
 ***
 
 ***
