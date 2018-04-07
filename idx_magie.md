@@ -49,6 +49,44 @@ Les élémentaires de **foudre** sont souvent des personnes droites et intègres
 
 Les élémentaires de la **connaissance** sont souvent des personnes très studieuses, qui prennent les connaissances très au sérieux et qui ne supporte pas de voir un livre brûler ou un parchemin souillé. La connaissance sous toutes ses formes est sacrée pour eux.
 
+###### [Retour en haut de page](idx_magie#lyrium--magie)
+
+### Domaine de l'Eau
+
+Les mages de l’eau sont souvent des personnes souples, fines mais musclées, possédant un esprit affûté bien que de nature très calme. Les mages de l’eau sont très appréciés de la population en général, même si ces mages préfèrent qu’on les laisse tranquille.
+
+Les élémentaires de **vapeur** sont tous l’esprit scientifique. Le Vaporicien est tenu par on ne sais quoi de faire progresser l’humanité dans le domaine des sciences. Avec plus ou moins de succès, ce qui les intéresse c’est de chercher, pas de trouver. Ils sont précis, méthodiques et n’ont souvent pas froid au yeux.
+
+Les élémentaire de l’**eau** sont souvent des médecins, ils ont un rapport au corps particulier et en général ils se laissent pousser les cheveux pour que ceux ci atteignent une bonne longueur. Ce sont souvent des administrateurs ou des politiciens.
+
+Les élémentaires de **glace** sont plutôt réservés et distants, ils sont parfois froids mais ne refusent jamais d’aider les autres. Malgré leur aspect un peu grognon, ils possèdent en réalité un grand coeur, c’est la face caché de l’iceberg.
+
+###### [Retour en haut de page](idx_magie#lyrium--magie)
+
+### Domaine du Feu
+
+Les mages de feu sont souvent des personnes dotées d’un grand esprit, mais sont plein de contradictions. Très souvent d’un tempérament bagarreur, ils ont bien des soucis avec la justice, c’est pourquoi la plupart sont des vagabonds, ou des brigands. Il arrive que les mage de feu se rangent, dans ce cas ils font d’excellents artisans.
+
+Les élémentaires de la **chaleur** sont des têtes brûlées par excellence, pour la plupart se sont des vagabonds qui arpentent les routes, même si l’ont peut parfois en trouver aux poste clefs de certaines villes. Ils sont ambitieux, ils ont une volonté de fer et peu de choses peut les arrêter.
+
+Les élémentaires de l’**esprit** sont de grands shamanes d’une spiritualité hors du commun, ils vivent souvent en périphéries des grandes villes et sont mal vus. L’écart entre le shamane et le nécromancien est très ténu, et il arrive souvent qu’a force d’être exclu certains shamanes sautent le pas. Ils sont très respectés dans les petits villages de campagnes ou ils officient en tant que prêtres ou conseillers.
+
+Il existe deux types de **nécromanciens**, ceux qui en étudiant le domaine de l’esprit ont basculé dans le domaine de la nécromancie, ceux qui ont le don depuis leur naissance. Les premiers sont bien souvent d’horribles psychopathes qui aiment tuer et torturer pour le plaisir et ne se soucient pas de leur condition, même si certains peuvent rechercher la rédemption. Les seconds ont conscience de la malfaisance de leur pouvoirs mais se refusent a les utiliser, ce sont le plus souvent des personnes discrètes.
+
+###### [Retour en haut de page](idx_magie#lyrium--magie)
+
+### Domaine de la Terre
+
+Les mages de la terre sont des gens robustes, amoureux de la nature et très souvent d’une générosité débordante. Très peu de mages de la terre atteignent un niveau de magie élevé, bien souvent ils sont des bâtisseurs ou des paysans.
+
+Les élémentaires du **minéral** sont les plus solides gaillards qui existent, se sont principalement des hommes, ceux ci se consacrent aux constructions mais peuvent devenir de grands chefs militaires s’ils sont nés dans des familles aisées.
+
+Les élémentaires du **végétal** sont des gens filiformes, ils adorent le plein air et sont très souvent claustrophobe. Ils sont souvent mal considérés par leur entourage car ce sont plutôt des personnes solitaires et qui aiment se la couler douce.
+
+Les élémentaires de la **vie** sont très rares, tout le monde les estimes beaucoup car ce sont très souvent des personnes au coeur pur ou de très grands bienfaiteurs.
+
+###### [Retour en haut de page](idx_magie#lyrium--magie)
+
 ***
 
 ***
