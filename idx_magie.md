@@ -3,7 +3,7 @@
 ## Sommaire
 
 * [Deux types de magie coexistent dans Lyrium](idx_magie#deux-types-de-magie-coexistent-dans-lyrium)
-* La théorie des éléments qui façonnent le comportement
+* [Les éléments façonnent le comportement](idx_magie#les-%C3%A9l%C3%A9ments-fa%C3%A7onnent-le-comportement)
 * Comment lancer un sort ?
 * Comment créer un sort ?
 
@@ -32,6 +32,22 @@
 *Description des deux derniers "éléments", de l'importance du focus et du fait que c'est la forme de magie la plus répandue.*
 
 ###### [Retour en haut de page](idx_magie#lyrium--magie)
+
+***
+
+## Les éléments façonnent le comportement
+
+*Description RP. Différences entre personnes lambdas et élémentaires, conséquences sur une modification plus profonde du comportement. L'intégralité de cette section est à réécrire pour que ce soit plus clair. Sous forme de liste après un petit texte d'ambiance ? Du style mots-clés : x - x - x ?*
+
+### Domaine de l'Air
+
+Les mages de l’Air sont souvent des personnes fluettes, agiles et curieuses. Les gens voient les mages de l’air soit comme des personnes immensément sages, soit comme d’affreux chapardeurs qui viennent fourrer leurs nez là ou il ne faut pas. Souvent les deux a la fois.
+
+Les élémentaires du **vent** sont souvent des personnes qui aiment voyager, qui ne supportent pas d'être enfermées dans des cages et rêvent souvent d’aventure.
+
+Les élémentaires de **foudre** sont souvent des personnes droites et intègres, ce sont souvent des juges ou des représentants de la loi, même s’ils sont plutôt souples avec les petites infractions, ils savent très souvent faire la part des choses.
+
+Les élémentaires de la **connaissance** sont souvent des personnes très studieuses, qui prennent les connaissances très au sérieux et qui ne supporte pas de voir un livre brûler ou un parchemin souillé. La connaissance sous toutes ses formes est sacrée pour eux.
 
 ***
 
