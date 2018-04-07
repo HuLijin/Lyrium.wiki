@@ -2,8 +2,10 @@
 
 ## Sommaire
 
-*
-*
+* Deux types de magie
+* La théorie des éléments qui façonnent le comportement
+* Comment lancer un sort ?
+* Comment créer un sort ?
 
 ### Liens associés
 
@@ -11,6 +13,7 @@
 * arbre des arcanes
 * arbre des dimensions
 * recueil de sorts
+* recueil des échelles d'intensité
 
 ***
 
