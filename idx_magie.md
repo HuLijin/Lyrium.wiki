@@ -31,7 +31,7 @@
 
 *Description des deux derniers "éléments", de l'importance du focus et du fait que c'est la forme de magie la plus répandue.*
 
-###### [Retour en haut de page](idx_magie#sommaire)
+###### [Retour en haut de page](idx_magie#lyrium--magie)
 
 ***
 
