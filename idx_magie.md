@@ -13,7 +13,7 @@
 * arbre des arcanes
 * arbre des dimensions
 * recueil de sorts
-* recueil des échelles d'intensité
+* recueil des composantes
 
 ***
 
