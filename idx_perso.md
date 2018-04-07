@@ -2,7 +2,7 @@
 
 ## Sommaire
 
-* Que veut dire "incarner un personnage" ?
+* [Que veut dire "incarner un personnage" ?](idx_perso#que-veut-dire-incarner-un-personnage-)
 * Qu'est ce que le personnage peut faire dans Lyrium ?
 * Comment le personnage gagne de l'expérience ?
 
