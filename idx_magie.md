@@ -13,7 +13,7 @@
 * arbre des dimensions
 * Comment créer un sort pour son personnage ?
 * recueil de sorts
-* recueil des composantes
+* [Recueil des composantes](magie_composantes)
 
 
 ***
