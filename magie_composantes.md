@@ -1,8 +1,4 @@
-***
-
-***
-
-*Tout ceci sera à dépalcer dans sa propre section plus tard.*
+*Tout ceci sera à réaménager.*
 
 ## Déterminer le degré de difficulté d'un sort
 
@@ -23,7 +19,7 @@ La première étape pour déterminer le degré de difficulté d'un sort est de l
 ### Tables des difficultés par composante
 
 |Difficulté|Distance (immobile)|
-|---|---|
+|:---:|---|
 |Inratable|sort lancé sur soi|
 |Très facile (TF)|sort nécessitant un contact|
 |Facile (F)|distance <4m|
