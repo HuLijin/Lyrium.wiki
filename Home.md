@@ -7,6 +7,8 @@
 * Combats tactiques basés sur la gestion de coups critiques
 * Un monde complet en construction
 
+L'univers (au sens le plus large possible) du jeu, c'est : médiéval high (voire très high) fantasy, où tout le monde sait manipuler la magie et est partiellement façonné par elle, peuplé de plein de bestioles toutes plus improbables les unes que les autres.
+
 ## Liens
 
 |Création|Règles de jeu|Univers|Téléchargements|
