@@ -23,3 +23,4 @@ L'univers (au sens le plus large possible) du jeu, c'est : médiéval high (voir
 * [Ajout](ajout)
 * [Ajout Monstres](ajout_crea_monstres)
 * [Ajout Modification a discuter](ajout_disc)
+* pour un forum : https://stileex.xyz/flarum-vs-discourse/
